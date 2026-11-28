@@ -20,6 +20,16 @@ import Footer from '../../../src/components/Footer';
 // ==========================================
 const posts = [
   {
+    slug: 'indian-streetwear-cyber-monday-december-deals-2026',
+    title: 'Best Indian Streetwear Brands: Cyber Monday & December Deals 2026',
+    category: 'Shopping Guide',
+    image: 'https://res.cloudinary.com/dqjlffxja/image/upload/v1795889933/indian-streetwear-cyber-monday-december-deals-2026_pzrrb9.webp',
+    date: 'Nov 28, 2026',
+    readTime: '7 min read',
+    excerpt: "Underrated Club, Bewakoof & Snitch are running Cyber Monday sales through December. Up to 65–80% off on streetwear — here's what to buy and where to save most.",
+    tags: ['Streetwear', 'Cyber Monday', 'Shopping Guide'],
+  },
+  {
     slug: 'black-friday-india-2026-best-deals',
     title: 'Black Friday India 2026: Best Deals on Tech, Fashion & More',
     category: 'Festival Offers',

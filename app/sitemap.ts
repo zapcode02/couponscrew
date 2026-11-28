@@ -156,6 +156,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${baseUrl}/blog/bhai-dooj-2026-best-gift-ideas`, lastModified: new Date('2026-11-09'), changeFrequency: 'monthly', priority: 0.5 },
     { url: `${baseUrl}/blog/myntra-grand-wedding-sale-2026`, lastModified: new Date('2026-11-15'), changeFrequency: 'monthly', priority: 0.5 },
     { url: `${baseUrl}/blog/him-science-ranveer-singh-aman-gupta-launch-2026`, lastModified: new Date('2026-11-17'), changeFrequency: 'monthly', priority: 0.5 },
+    { url: `${baseUrl}/blog/indian-streetwear-cyber-monday-december-deals-2026`, lastModified: new Date('2026-11-28'), changeFrequency: 'weekly', priority: 0.6 },
     { url: `${baseUrl}/blog/black-friday-india-2026-best-deals`, lastModified: new Date('2026-11-24'), changeFrequency: 'weekly', priority: 0.6 },
     { url: `${baseUrl}/faqs`, lastModified: now, changeFrequency: 'weekly', priority: 0.6 },
     { url: `${baseUrl}/feedback`, lastModified: now, changeFrequency: 'monthly', priority: 0.5 },
