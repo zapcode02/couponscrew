@@ -34,7 +34,7 @@ export const metadata: Metadata = {
     title: 'Amazon Great Indian Festival Sale Offers 2026 | CouponsCrew',
     description:
       'Find the best Amazon Great Indian Festival Sale offers 2026. Get verified deals on electronics, mobiles, fashion & more on CouponsCrew.',
-    url: 'https://www.couponscrew.com/festival-offers/amazongreatindiansale-offers/',
+    url: 'https://www.couponscrew.com/festival-offers/amazongreatindiansale-offers',
     siteName: 'CouponsCrew',
     type: 'website',
     locale: 'en_IN',

@@ -42,7 +42,7 @@ export const metadata: Metadata = {
     title: 'Festival Offers 2026 — Diwali, Big Billion Day, Black Friday & More | CouponsCrew',
     description:
       'Every major Indian and global festival sale in one place. Diwali, Flipkart Big Billion Day, Amazon Great Indian Sale, Black Friday, Holi, Onam and 20+ more. Verified deals, updated before every sale.',
-    url: 'https://www.couponscrew.com/festival-offers/',
+    url: 'https://www.couponscrew.com/festival-offers',
     siteName: 'CouponsCrew',
     type: 'website',
     locale: 'en_IN',

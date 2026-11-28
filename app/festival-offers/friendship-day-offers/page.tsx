@@ -33,7 +33,7 @@ export const metadata: Metadata = {
     title: 'Friendship Day Deals & Offers 2027 – Sale Coupon Codes for August 1',
     description:
       'Find the best Friendship Day 2027 deals, discount offers, and coupon codes. Shop Friendship Day sales on gifting, fashion, dining, accessories, and more — updated for Friendship Day Sunday August 1, 2027.',
-    url: 'https://www.couponscrew.com/festival-offers/friendship-day-offers/',
+    url: 'https://www.couponscrew.com/festival-offers/friendship-day-offers',
     siteName: 'CouponsCrew',
     type: 'website',
     locale: 'en_IN',

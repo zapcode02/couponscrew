@@ -32,7 +32,7 @@ export const metadata: Metadata = {
     title: 'Black Friday Coupons & Deals 2026: Save Up to 84% on Amazon Footwear',
     description:
       'Grab the best Black Friday coupons and Black Friday deals with up to 84% off Amazon footwear. Shop verified offers on shoes and sandals in Nov 2026.',
-    url: 'https://www.couponscrew.com/festival-offers/black-friday-offers/',
+    url: 'https://www.couponscrew.com/festival-offers/black-friday-offers',
     siteName: 'CouponsCrew',
     type: 'website',
     locale: 'en_US',

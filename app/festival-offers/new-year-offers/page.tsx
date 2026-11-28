@@ -40,7 +40,7 @@ export const metadata: Metadata = {
     title: 'New Year Offers 2027 — Up to 80% OFF Coupons, Bank Deals & Festive Discounts | CouponsCrew',
     description:
       'Save big this New Year 2027 with verified coupon codes, bank discount offers, and festive sales from Amazon, Flipkart, Myntra, Nykaa, and 500+ top brands on CouponsCrew.',
-    url: 'https://www.couponscrew.com/festival-offers/new-year-offers/',
+    url: 'https://www.couponscrew.com/festival-offers/new-year-offers',
     siteName: 'CouponsCrew',
     type: 'website',
     locale: 'en_IN',

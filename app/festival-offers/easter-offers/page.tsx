@@ -33,7 +33,7 @@ export const metadata: Metadata = {
     title: 'Easter Deals & Offers 2027 – Easter Sale Coupon Codes for March 28',
     description:
       'Find the best Easter 2027 deals, discount offers, and coupon codes. Shop Easter Sunday sales on fashion, food, gifting, travel, and more — updated for Easter weekend March 26–29, 2027.',
-    url: 'https://www.couponscrew.com/festival-offers/easter-offers/',
+    url: 'https://www.couponscrew.com/festival-offers/easter-offers',
     siteName: 'CouponsCrew',
     type: 'website',
     locale: 'en_IN',

@@ -33,7 +33,7 @@ export const metadata: Metadata = {
     title: 'Memorial Day Deals & Offers 2027 – Sale Coupon Codes for May 31" description',
     description:
       'Find the best Memorial Day 2027 deals, discount offers, and coupon codes. Shop Memorial Day weekend sales on mattresses, furniture, fashion, electronics, and more — updated for Memorial Day Monday May 31, 2027.',
-    url: 'https://www.couponscrew.com/festival-offers/memorial-day-offers/',
+    url: 'https://www.couponscrew.com/festival-offers/memorial-day-offers',
     siteName: 'CouponsCrew',
     type: 'website',
     locale: 'en_IN',

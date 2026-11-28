@@ -35,7 +35,7 @@ export const metadata: Metadata = {
     title: "Children's Day Offers 2026 — Up to 80% OFF Coupons, Bank Deals & Festive Discounts | CouponsCrew",
     description:
       "Save big this Children's Day 2026 with verified coupon codes, bank discount offers, and festive sales from Amazon, Flipkart, Myntra, FirstCry, and 500+ top brands on CouponsCrew.",
-    url: 'https://www.couponscrew.com/festival-offers/childrens-day-offers/',
+    url: 'https://www.couponscrew.com/festival-offers/childrens-day-offers',
     siteName: 'CouponsCrew',
     type: 'website',
     locale: 'en_IN',

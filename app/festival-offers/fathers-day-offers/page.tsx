@@ -33,7 +33,7 @@ export const metadata: Metadata = {
     title: "Father's Day Deals & Offers 2027 – Sale Coupon Codes for June 20",
     description:
       "Find the best Father's Day 2027 deals, discount offers, and coupon codes. Shop Father's Day sales on gadgets, fashion, grooming, sports, and more — updated for Father's Day Sunday June 20, 2027.",
-    url: "https://www.couponscrew.com/festival-offers/fathers-day-offers/",
+    url: "https://www.couponscrew.com/festival-offers/fathers-day-offers",
     siteName: 'CouponsCrew',
     type: 'website',
     locale: 'en_IN',

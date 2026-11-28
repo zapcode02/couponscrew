@@ -40,7 +40,7 @@ export const metadata: Metadata = {
     title: 'Diwali Offers 2026 — Up to 80% OFF Coupons, Bank Deals & Festive Discounts | CouponsCrew',
     description:
       'Save big this Diwali 2026 with verified coupon codes, bank discount offers, and festive sales from Amazon, Flipkart, Myntra, Nykaa, and 500+ top brands on CouponsCrew.',
-    url: 'https://www.couponscrew.com/festival-offers/diwali-offers/',
+    url: 'https://www.couponscrew.com/festival-offers/diwali-offers',
     siteName: 'CouponsCrew',
     type: 'website',
     locale: 'en_IN',

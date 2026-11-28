@@ -33,7 +33,7 @@ export const metadata: Metadata = {
     title: 'MLK Day Deals & Offers 2027 – Martin Luther King Day Sale Coupon Codes',
     description:
       'Find the best MLK Day 2027 deals, discount offers, and coupon codes. Shop Martin Luther King Day sales on fashion, electronics, travel, and more — updated for January 18, 2027.',
-    url: 'https://www.couponscrew.com/festival-offers/mlk-day-offers/',
+    url: 'https://www.couponscrew.com/festival-offers/mlk-day-offers',
     siteName: 'CouponsCrew',
     type: 'website',
     locale: 'en_IN',

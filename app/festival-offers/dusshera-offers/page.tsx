@@ -36,7 +36,7 @@ export const metadata: Metadata = {
     title: 'Dusshera Offers 2026 — Up to 80% OFF Coupons, Bank Deals & Festive Discounts | CouponsCrew',
     description:
       'Save big this Dusshera 2026 with verified coupon codes, bank discount offers, and festive sales from Amazon, Flipkart, Myntra, Nykaa, and 500+ top brands on CouponsCrew.',
-    url: 'https://www.couponscrew.com/festival-offers/dusshera-offers/',
+    url: 'https://www.couponscrew.com/festival-offers/dusshera-offers',
     siteName: 'CouponsCrew',
     type: 'website',
     locale: 'en_IN',

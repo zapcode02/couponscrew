@@ -33,7 +33,7 @@ export const metadata: Metadata = {
     title: '4th of July Deals & Offers 2027 – Independence Day Sale Coupon Codes',
     description:
       'Find the best 4th of July 2027 deals, discount offers, and coupon codes. Shop Independence Day sales on fashion, electronics, home, outdoor gear, and more — updated for July 4, 2027.',
-    url: 'https://www.couponscrew.com/festival-offers/4th-of-july-offers/',
+    url: 'https://www.couponscrew.com/festival-offers/4th-of-july-offers',
     siteName: 'CouponsCrew',
     type: 'website',
     locale: 'en_IN',

@@ -33,7 +33,7 @@ export const metadata: Metadata = {
     title: "Mother's Day Deals & Offers 2027 – Sale Coupon Codes for May 9",
     description:
       "Find the best Mother's Day 2027 deals, discount offers, and coupon codes. Shop Mother's Day sales on flowers, gifting, fashion, beauty, dining, and more — updated for Mother's Day Sunday May 9, 2027.",
-    url: 'https://www.couponscrew.com/festival-offers/mothers-day-offers/',
+    url: 'https://www.couponscrew.com/festival-offers/mothers-day-offers',
     siteName: 'CouponsCrew',
     type: 'website',
     locale: 'en_IN',

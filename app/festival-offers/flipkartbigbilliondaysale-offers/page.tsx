@@ -34,7 +34,7 @@ export const metadata: Metadata = {
     title: 'Flipkart Big Billion Days Sale Offers 2026 | CouponsCrew',
     description:
       'Find the best Flipkart Big Billion Days Sale offers 2026. Get verified deals on mobiles, electronics, fashion & more on CouponsCrew.',
-    url: 'https://www.couponscrew.com/festival-offers/flipkartbigbilliondaysale-offers/',
+    url: 'https://www.couponscrew.com/festival-offers/flipkartbigbilliondaysale-offers',
     siteName: 'CouponsCrew',
     type: 'website',
     locale: 'en_IN',

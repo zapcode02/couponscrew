@@ -32,7 +32,7 @@ export const metadata: Metadata = {
     title: 'Cyber Monday Offers 2026 — Up to 80% OFF Coupons, Tech Deals & Online Discounts | CouponsCrew',
     description:
       'Save big on Cyber Monday 2026 with verified coupon codes, bank discount offers, and the best online tech deals from Amazon, Flipkart, Lenovo, Dell, and 500+ top brands on CouponsCrew.',
-    url: 'https://www.couponscrew.com/festival-offers/cyber-monday-offers/',
+    url: 'https://www.couponscrew.com/festival-offers/cyber-monday-offers',
     siteName: 'CouponsCrew',
     type: 'website',
     locale: 'en_IN',

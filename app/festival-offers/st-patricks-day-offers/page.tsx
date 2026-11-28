@@ -33,7 +33,7 @@ export const metadata: Metadata = {
     title: "St. Patrick's Day Deals & Offers 2027 – Sale Coupon Codes for March 17",
     description:
       "Find the best St. Patrick's Day 2027 deals, discount offers, and coupon codes. Shop St. Paddy's Day sales on fashion, food, lifestyle, and more — updated for March 17, 2027.",
-    url: 'https://www.couponscrew.com/festival-offers/st-patricks-day-offers/',
+    url: 'https://www.couponscrew.com/festival-offers/st-patricks-day-offers',
     siteName: 'CouponsCrew',
     type: 'website',
     locale: 'en_IN',

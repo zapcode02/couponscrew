@@ -33,7 +33,7 @@ export const metadata: Metadata = {
     title: "Women's Day Offers 2027 – Best Deals, Discounts & Coupon Codes",
     description:
       "Find the best Women's Day 2027 deals and discount offers on fashion, beauty, wellness, and more. Verified coupon codes from top Indian brands — updated for International Women's Day 2027.",
-    url: 'https://www.couponscrew.com/festival-offers/womens-day-offers/',
+    url: 'https://www.couponscrew.com/festival-offers/womens-day-offers',
     siteName: 'CouponsCrew',
     type: 'website',
     locale: 'en_IN',
