@@ -155,7 +155,7 @@ const jsonLd = {
       description:
         'Complete list of top stores and brands with verified coupon codes on CouponsCrew.',
       url: 'https://www.couponscrew.com/stores',
-      numberOfItems: 34,
+      numberOfItems: 36,
       itemListOrder: 'https://schema.org/ItemListOrderAscending',
       itemListElement: [
         {
@@ -361,6 +361,18 @@ const jsonLd = {
           position: 34,
           name: 'boAt Coupon Code',
           url: 'https://www.couponscrew.com/stores/boat-coupon-code',
+        },
+        {
+          '@type': 'ListItem',
+          position: 35,
+          name: 'QNT Sport Coupon Code',
+          url: 'https://www.couponscrew.com/stores/qntsport-coupon-code',
+        },
+        {
+          '@type': 'ListItem',
+          position: 36,
+          name: 'Vaybrox Coupon Code',
+          url: 'https://www.couponscrew.com/stores/vaybrox-coupon-code',
         },
       ],
     },

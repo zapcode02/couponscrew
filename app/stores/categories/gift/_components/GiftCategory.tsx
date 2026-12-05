@@ -258,7 +258,7 @@ export default function GiftCategory() {
                   <span className="text-xs font-black text-[#5B4FBE] uppercase tracking-widest">Gifting Hub</span>
                 </div>
                 <h2 className="text-2xl font-black text-[#1A1A2E] leading-tight">
-                  Gift Coupon Codes: Save on Online Gifts, Flowers, Cakes and More in India (November 2026)
+                  Gift Coupon Codes: Save on Online Gifts, Flowers, Cakes and More in India (December 2026)
                 </h2>
                 <div className="mt-4 space-y-3 text-sm text-[#4A4A6A] leading-relaxed">
                   <p>

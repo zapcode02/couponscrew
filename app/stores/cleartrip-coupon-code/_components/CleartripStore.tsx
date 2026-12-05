@@ -76,7 +76,7 @@ export default function CleartripStore() {
                 <div className="flex-1 space-y-4">
                   <h1 className="text-3xl font-black text-[#1A1A2E] tracking-tight">Cleartrip Coupon Codes</h1>
                   <p className="text-sm md:text-base leading-relaxed text-[#4A4A6A]">
-                    Travel smarter with a Cleartrip coupon code and unlock exclusive savings in Nov 2026. Verified offers include up to 50% off IndiGo add-ons, up to 40% off hotel bookings, and up to 20% off Akasa Air flights. Looking for a discount code? You can also enjoy up to 21% off international flights, 15% off domestic flights, and bank offers from HDFC, SBI, and Axis on eligible bookings. Regularly updated deals help you save on flights, hotels, and bus travel with confidence.
+                    Travel smarter with a Cleartrip coupon code and unlock exclusive savings in Dec 2026. Verified offers include up to 50% off IndiGo add-ons, up to 40% off hotel bookings, and up to 20% off Akasa Air flights. Looking for a discount code? You can also enjoy up to 21% off international flights, 15% off domestic flights, and bank offers from HDFC, SBI, and Axis on eligible bookings. Regularly updated deals help you save on flights, hotels, and bus travel with confidence.
                   </p>
                 </div>
               </div>
@@ -273,7 +273,7 @@ export default function CleartripStore() {
         
         {/* Main Title - Top Heading in H2 */}
         <h2 className="text-3xl font-black text-black mb-10 leading-tight italic">
-          Cleartrip Coupon Code: Save on Flights, Hotels and Buses in India (November 2026)
+          Cleartrip Coupon Code: Save on Flights, Hotels and Buses in India (December 2026)
         </h2>
 
         <div className="text-gray-600 font-normal leading-relaxed space-y-6">
@@ -284,7 +284,7 @@ export default function CleartripStore() {
           <div>
             <div className="space-y-4 text-slate-700">
               <h3 className="text-xl font-black text-[#5B4FBE] mb-4">
-                Cleartrip Coupon Codes — November 2026
+                Cleartrip Coupon Codes — December 2026
               </h3>
 
               <div className="overflow-x-auto my-8">

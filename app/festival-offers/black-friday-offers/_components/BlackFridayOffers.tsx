@@ -105,7 +105,7 @@ export default function BlackFridayOffers() {
                       Black Friday Coupons & Deals 2026: Save Up to 84% on Amazon Footwear
                     </h1>
                     <p className="text-sm md:text-base leading-relaxed text-[#4A4A6A]">
-                      Shop the biggest Black Friday coupons and unlock unbeatable Black Friday deals in Nov 2026. Verified offers include up to 84% off BRUTON EVA Lite Running Shoes, 84% off BlueBlaze Running Shoes, and 83% off BRUTON Wedge Sandals on Amazon. Looking for the best Black Friday savings? These regularly updated promotions cover running shoes, casual footwear, and women's sandals, helping you find limited-time discounts on popular styles before they sell out.
+                      Shop the biggest Black Friday coupons and unlock unbeatable Black Friday deals in Dec 2026. Verified offers include up to 84% off BRUTON EVA Lite Running Shoes, 84% off BlueBlaze Running Shoes, and 83% off BRUTON Wedge Sandals on Amazon. Looking for the best Black Friday savings? These regularly updated promotions cover running shoes, casual footwear, and women's sandals, helping you find limited-time discounts on popular styles before they sell out.
                     </p>
                   </div>
                 </div>

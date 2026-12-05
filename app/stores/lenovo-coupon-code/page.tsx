@@ -5,14 +5,14 @@ import { LENOVO_COUPONS } from './_components/lenovoCoupons'
 
 export const metadata: Metadata = {
   metadataBase: new URL('https://www.couponscrew.com'),
-  title: 'Lenovo Coupon Code – 55% Off IdeaPad Slim 3 | Nov 2026',
+  title: 'Lenovo Coupon Code – 55% Off IdeaPad Slim 3 | Dec 2026',
   description:
     'Find the latest Lenovo coupon code and Lenovo discount code to save 55% OFF IdeaPad Slim 3 and 50% OFF LOQ Gaming Laptop. Verified November 2026 deals.',
   alternates: {
     canonical: 'https://www.couponscrew.com/stores/lenovo-coupon-code',
   },
   openGraph: {
-    title: 'Lenovo Coupon Code – 55% Off IdeaPad Slim 3 | Nov 2026',
+    title: 'Lenovo Coupon Code – 55% Off IdeaPad Slim 3 | Dec 2026',
     description:
       'Find the latest Lenovo coupon code and Lenovo discount code to save 55% OFF IdeaPad Slim 3 and 50% OFF LOQ Gaming Laptop. Verified November 2026 deals.',
     url: 'https://www.couponscrew.com/stores/lenovo-coupon-code',
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Lenovo Coupon Code – 55% Off IdeaPad Slim 3 | Nov 2026',
+    title: 'Lenovo Coupon Code – 55% Off IdeaPad Slim 3 | Dec 2026',
     description:
       'Find the latest Lenovo coupon code and Lenovo discount code to save 55% OFF IdeaPad Slim 3 and 50% OFF LOQ Gaming Laptop. Verified November 2026 deals.',
     site: '@couponscrew',
@@ -61,7 +61,7 @@ const schema = {
       '@type': 'WebPage',
       '@id': 'https://www.couponscrew.com/stores/lenovo-coupon-code/#webpage',
       url: 'https://www.couponscrew.com/stores/lenovo-coupon-code',
-      name: 'Lenovo Coupon Code – 55% Off IdeaPad Slim 3 | Nov 2026',
+      name: 'Lenovo Coupon Code – 55% Off IdeaPad Slim 3 | Dec 2026',
       description:
         'Find the latest Lenovo coupon code and Lenovo discount code to save 55% OFF IdeaPad Slim 3 and 50% OFF LOQ Gaming Laptop. Verified November 2026 deals.',
       isPartOf: { '@type': 'WebSite', '@id': 'https://www.couponscrew.com/#website', name: 'CouponsCrew', url: 'https://www.couponscrew.com' },
@@ -92,7 +92,7 @@ const schema = {
           name: 'What is the best Lenovo coupon code for laptops in India right now?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'As of November 2026, CUSTOMOFF (₹7,500 off custom PCs, valid till December 31) is the highest-value code currently active. For gaming laptops, EXTRASAVINGS gives ₹1,500 off LOQ models. For tablet buyers, PAMU20 gives up to 70% off. Beyond codes, check the sitewide credit card cashback — at 10% on Legion and Yoga, it often saves more than a flat code.',
+            text: 'As of December 2026, CUSTOMOFF (₹7,500 off custom PCs, valid till December 31) is the highest-value code currently active. For gaming laptops, EXTRASAVINGS gives ₹1,500 off LOQ models. For tablet buyers, PAMU20 gives up to 70% off. Beyond codes, check the sitewide credit card cashback — at 10% on Legion and Yoga, it often saves more than a flat code.',
           },
         },
         {

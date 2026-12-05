@@ -3,8 +3,8 @@ import { Suspense } from 'react'
 import FnpStore from './_components/FnpStore'
 import { FNP_COUPONS } from './_components/fnpCoupons'
 
-const TITLE = 'FNP Coupon Code: Up to 70% Off Gifts & Hampers | Nov 2026'
-const DESCRIPTION = 'Use an FNP coupon code to save up to 70% on festive hampers and 50% on plants. Find the latest discount code deals with verified offers in Nov 2026.'
+const TITLE = 'FNP Coupon Code: Up to 70% Off Gifts & Hampers | Dec 2026'
+const DESCRIPTION = 'Use an FNP coupon code to save up to 70% on festive hampers and 50% on plants. Find the latest discount code deals with verified offers in Dec 2026.'
 
 export const metadata: Metadata = {
   metadataBase: new URL('https://www.couponscrew.com'),

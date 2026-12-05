@@ -5,14 +5,14 @@ import { GNC_COUPONS } from './_components/gncCoupons'
 
 export const metadata: Metadata = {
   metadataBase: new URL('https://www.couponscrew.com'),
-  title: 'GNC Coupon Code – Get 80% Off Creatine | Nov 2026',
+  title: 'GNC Coupon Code – Get 80% Off Creatine | Dec 2026',
   description:
     'Find the latest GNC coupon code and GNC discount code to save 80% OFF Creatine and 59% OFF Whey Protein. Verified November 2026 deals.',
   alternates: {
     canonical: 'https://www.couponscrew.com/stores/gnc-coupon-code',
   },
   openGraph: {
-    title: 'GNC Coupon Code – Get 80% Off Creatine | Nov 2026',
+    title: 'GNC Coupon Code – Get 80% Off Creatine | Dec 2026',
     description:
       'Find the latest GNC coupon code and GNC discount code to save 80% OFF Creatine and 59% OFF Whey Protein. Verified November 2026 deals.',
     url: 'https://www.couponscrew.com/stores/gnc-coupon-code',
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'GNC Coupon Code – Get 80% Off Creatine | Nov 2026',
+    title: 'GNC Coupon Code – Get 80% Off Creatine | Dec 2026',
     description:
       'Find the latest GNC coupon code and GNC discount code to save 80% OFF Creatine and 59% OFF Whey Protein. Verified November 2026 deals.',
     site: '@couponscrew',
@@ -61,7 +61,7 @@ const schema = {
       '@type': 'WebPage',
       '@id': 'https://www.couponscrew.com/stores/gnc-coupon-code/#webpage',
       url: 'https://www.couponscrew.com/stores/gnc-coupon-code',
-      name: 'GNC Coupon Code – Get 80% Off Creatine | Nov 2026',
+      name: 'GNC Coupon Code – Get 80% Off Creatine | Dec 2026',
       description:
         'Find the latest GNC coupon code and GNC discount code to save 80% OFF Creatine and 59% OFF Whey Protein. Verified November 2026 deals.',
       isPartOf: { '@type': 'WebSite', '@id': 'https://www.couponscrew.com/#website', name: 'CouponsCrew', url: 'https://www.couponscrew.com' },

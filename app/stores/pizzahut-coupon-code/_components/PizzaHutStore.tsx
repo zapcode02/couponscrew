@@ -788,7 +788,7 @@ export default function PizzaHutStore() {
           <tr>
             <td className="border border-slate-200 p-2 font-medium">Starts</td>
             <td className="border border-slate-200 p-2">9 Oct 2026 (early access 8 Oct)</td>
-            <td className="border border-slate-200 p-2">30 Nov 2026</td>
+            <td className="border border-slate-200 p-2">31 Dec 2026</td>
             <td className="border border-slate-200 p-2">Offers change regularly in the app</td>
           </tr>
           <tr>

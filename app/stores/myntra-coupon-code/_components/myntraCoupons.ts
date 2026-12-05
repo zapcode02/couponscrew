@@ -27,7 +27,7 @@ export const MYNTRA_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '31 Dec 2026',
     bullets: [
       'Save up to 80% on fashion, footwear, accessories and beauty products.',
       'Find special Grand Wedding Sale deals for a limited time.',
@@ -47,7 +47,7 @@ export const MYNTRA_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'New Users',
-    validTill: '30 Nov 2026',
+    validTill: '31 Dec 2026',
     bullets: [
       'Get a flat ₹300 discount on your first purchase through the Myntra app.',
       'The offer is for eligible first-time app users.',

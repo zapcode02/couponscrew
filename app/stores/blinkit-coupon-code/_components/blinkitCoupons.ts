@@ -214,7 +214,7 @@ export const BLINKIT_COUPONS: Coupon[] = [
     code: 'PAYTMUPI',
     verified: 'Verified',
     userType: 'Existing Users',
-    validTill: '30 Nov 2026'
+    validTill: '31 Dec 2026'
   },
   {
     id: 'coupon-11',
@@ -234,7 +234,7 @@ export const BLINKIT_COUPONS: Coupon[] = [
     code: 'AUCC30',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026'
+    validTill: '31 Dec 2026'
   },
   {
     id: 'coupon-12',
@@ -254,7 +254,7 @@ export const BLINKIT_COUPONS: Coupon[] = [
     code: 'BHIMRUPAYCC',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026'
+    validTill: '31 Dec 2026'
   },
   {
     id: 'coupon-13',

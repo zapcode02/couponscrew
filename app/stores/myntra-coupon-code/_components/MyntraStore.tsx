@@ -129,7 +129,7 @@ export default function MyntraStore() {
                   </div>
 
                   <p className="text-sm md:text-base leading-relaxed text-[#4A4A6A]">
-                    Use a Myntra Coupon Code or Myntra Discount Code to save on fashion, footwear, beauty, and accessories this Nov 2026. Our regularly updated offers include <strong>up to 80% off during the Grand Wedding Sale</strong> and a <strong>flat ₹300 off your first app purchase for new users</strong>. Whether you're refreshing your wardrobe or shopping for wedding styles, these verified deals help you spend less. Wondering how much you can save at Myntra? Check our latest offers before placing your order.
+                    Use a Myntra Coupon Code or Myntra Discount Code to save on fashion, footwear, beauty, and accessories this Dec 2026. Our regularly updated offers include <strong>up to 80% off during the Grand Wedding Sale</strong> and a <strong>flat ₹300 off your first app purchase for new users</strong>. Whether you're refreshing your wardrobe or shopping for wedding styles, these verified deals help you spend less. Wondering how much you can save at Myntra? Check our latest offers before placing your order.
                   </p>
                 </div>
               </div>
@@ -454,7 +454,7 @@ export default function MyntraStore() {
 
               {/* Main Section Header */}
               <h2 className="text-3xl font-black text-black mb-10 leading-tight italic">
-                Myntra Coupon Code & Discount Deals — Verified for November 2026
+                Myntra Coupon Code & Discount Deals — Verified for December 2026
               </h2>
 
               <div className="overflow-x-auto my-6">
@@ -585,7 +585,7 @@ export default function MyntraStore() {
 
                 {/* Sub-header: Today's Best Offers */}
                 <h3 className="text-xl font-black text-[#5B4FBE] mb-4">
-                  Today's Best Myntra Coupon Codes (November 2026)
+                  Today's Best Myntra Coupon Codes (December 2026)
                 </h3>
 
                 <p>

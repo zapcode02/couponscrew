@@ -34,7 +34,7 @@ export const ADIDAS_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026'
+    validTill: '31 Dec 2026'
   },
   {
     id: 'coupon-2',
@@ -54,7 +54,7 @@ export const ADIDAS_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026'
+    validTill: '31 Dec 2026'
   },
   {
     id: 'coupon-3',
@@ -74,7 +74,7 @@ export const ADIDAS_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'New & Existing Users',
-    validTill: '30 Nov 2026'
+    validTill: '31 Dec 2026'
   },
   {
     id: 'coupon-4',
@@ -154,7 +154,7 @@ export const ADIDAS_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'Students Only',
-    validTill: '30 Nov 2026'
+    validTill: '31 Dec 2026'
   },
   {
     id: 'coupon-8',
@@ -174,7 +174,7 @@ export const ADIDAS_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026'
+    validTill: '31 Dec 2026'
   },
   {
     id: 'coupon-9',
@@ -194,7 +194,7 @@ export const ADIDAS_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'New Users',
-    validTill: '30 Nov 2026'
+    validTill: '31 Dec 2026'
   },
   {
     id: 'coupon-10',
@@ -214,7 +214,7 @@ export const ADIDAS_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'New Users',
-    validTill: '30 Nov 2026'
+    validTill: '31 Dec 2026'
   },
   {
     id: 'coupon-11',
@@ -234,7 +234,7 @@ export const ADIDAS_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026'
+    validTill: '31 Dec 2026'
   },
   {
     id: 'coupon-12',
@@ -254,7 +254,7 @@ export const ADIDAS_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026'
+    validTill: '31 Dec 2026'
   },
   {
     id: 'coupon-13',
@@ -274,6 +274,6 @@ export const ADIDAS_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026'
+    validTill: '31 Dec 2026'
   }
 ];

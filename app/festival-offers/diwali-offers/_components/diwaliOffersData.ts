@@ -41,7 +41,7 @@ export const DIWALI_OFFERS_DATA: Offer[] = [
     ],
     isVerified: true,
     usedCount: '3.1k',
-    validTill: '30 Nov 2026',
+    validTill: '31 Dec 2026',
     isExpiringSoon: false,
     code: '',
     userType: 'All Users'
@@ -66,7 +66,7 @@ export const DIWALI_OFFERS_DATA: Offer[] = [
     ],
     isVerified: true,
     usedCount: '2.8k',
-    validTill: '30 Nov 2026',
+    validTill: '31 Dec 2026',
     isExpiringSoon: false,
     code: '',
     userType: 'All Users'
@@ -93,7 +93,7 @@ export const DIWALI_OFFERS_DATA: Offer[] = [
     ],
     isVerified: true,
     usedCount: '3.2k',
-    validTill: '30 Nov 2026',
+    validTill: '31 Dec 2026',
     isExpiringSoon: false,
     code: '',
     userType: 'All Users'
@@ -118,7 +118,7 @@ export const DIWALI_OFFERS_DATA: Offer[] = [
     ],
     isVerified: true,
     usedCount: '2.9k',
-    validTill: '30 Nov 2026',
+    validTill: '31 Dec 2026',
     isExpiringSoon: false,
     code: '',
     userType: 'All Users'
@@ -143,7 +143,7 @@ export const DIWALI_OFFERS_DATA: Offer[] = [
     ],
     isVerified: true,
     usedCount: '2.5k',
-    validTill: '30 Nov 2026',
+    validTill: '31 Dec 2026',
     isExpiringSoon: false,
     code: '',
     userType: 'All Users'
@@ -246,7 +246,7 @@ export const DIWALI_OFFERS_DATA: Offer[] = [
     ],
     isVerified: true,
     usedCount: '3.4k',
-    validTill: '30 Nov 2026',
+    validTill: '31 Dec 2026',
     isExpiringSoon: false,
     code: '',
     userType: 'First Time Users'
@@ -270,7 +270,7 @@ export const DIWALI_OFFERS_DATA: Offer[] = [
     ],
     isVerified: true,
     usedCount: '2.1k',
-    validTill: '30 Nov 2026',
+    validTill: '31 Dec 2026',
     isExpiringSoon: false,
     code: '',
     userType: 'All Users'
@@ -294,7 +294,7 @@ export const DIWALI_OFFERS_DATA: Offer[] = [
     ],
     isVerified: true,
     usedCount: '2.9k',
-    validTill: '30 Nov 2026',
+    validTill: '31 Dec 2026',
     isExpiringSoon: false,
     code: '',
     userType: 'All Users'
@@ -318,7 +318,7 @@ export const DIWALI_OFFERS_DATA: Offer[] = [
     ],
     isVerified: true,
     usedCount: '2.5k',
-    validTill: '30 Nov 2026',
+    validTill: '31 Dec 2026',
     isExpiringSoon: false,
     code: '',
     userType: 'All Users'
@@ -345,7 +345,7 @@ export const DIWALI_OFFERS_DATA: Offer[] = [
     ],
     isVerified: true,
     usedCount: '4.1k',
-    validTill: '30 Nov 2026',
+    validTill: '31 Dec 2026',
     isExpiringSoon: false,
     code: '',
     userType: 'New Users'
@@ -370,7 +370,7 @@ export const DIWALI_OFFERS_DATA: Offer[] = [
     ],
     isVerified: true,
     usedCount: '2.8k',
-    validTill: '30 Nov 2026',
+    validTill: '31 Dec 2026',
     isExpiringSoon: false,
     code: '',
     userType: 'All Users'
@@ -395,7 +395,7 @@ export const DIWALI_OFFERS_DATA: Offer[] = [
     ],
     isVerified: true,
     usedCount: '2.2k',
-    validTill: '30 Nov 2026',
+    validTill: '31 Dec 2026',
     isExpiringSoon: false,
     code: '',
     userType: 'All Users'
@@ -420,7 +420,7 @@ export const DIWALI_OFFERS_DATA: Offer[] = [
     ],
     isVerified: true,
     usedCount: '3.1k',
-    validTill: '30 Nov 2026',
+    validTill: '31 Dec 2026',
     isExpiringSoon: false,
     code: '',
     userType: 'All Users'

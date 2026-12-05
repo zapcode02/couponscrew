@@ -76,7 +76,7 @@ export default function AsicsStore() {
                 <div className="flex-1 space-y-4">
                   <h1 className="text-3xl font-black text-[#1A1A2E] tracking-tight">Asics Coupon Codes</h1>
                   <p className="text-sm md:text-base leading-relaxed text-[#4A4A6A]">
-                    Save more on premium performance footwear with an ASICS coupon code in Nov 2026. Verified offers include up to 50% off the JOLT 4, GEL-EXCITE 10, TRABUCO 14, and TIGER RUNNER II, plus 40% off the GEL-VENTURE 11 and GEL-KAYANO 20. Wondering if ASICS has a discount code? Yes, you can also unlock savings on running shoes, trail shoes, sportstyle sneakers, and training footwear through regularly updated promotions. Compare the latest deals before checkout to maximize your savings.
+                    Save more on premium performance footwear with an ASICS coupon code in Dec 2026. Verified offers include up to 50% off the JOLT 4, GEL-EXCITE 10, TRABUCO 14, and TIGER RUNNER II, plus 40% off the GEL-VENTURE 11 and GEL-KAYANO 20. Wondering if ASICS has a discount code? Yes, you can also unlock savings on running shoes, trail shoes, sportstyle sneakers, and training footwear through regularly updated promotions. Compare the latest deals before checkout to maximize your savings.
                   </p>
                 </div>
               </div>
@@ -225,7 +225,7 @@ export default function AsicsStore() {
 
 <div className="bg-white border border-[#E8E8F0] rounded-3xl p-6 shadow-xs text-left max-w-3xl mx-auto my-6">
   <h3 className="font-extrabold text-[#1A1A2E] text-lg mb-4 tracking-tight border-b border-[#E8E8F0] pb-3 select-none">
-    ASICS Offers — November 2026
+    ASICS Offers — December 2026
   </h3>
 
   <p className="text-xs font-semibold text-[#2C2C40] leading-relaxed mb-4">
@@ -324,7 +324,7 @@ export default function AsicsStore() {
         
         {/* Main Title - Top Heading in H2 */}
         <h2 className="text-3xl font-black text-black mb-10 leading-tight italic">
-          ASICS Coupon Code: Save on Running Shoes and Sportswear in India (November 2026)
+          ASICS Coupon Code: Save on Running Shoes and Sportswear in India (December 2026)
         </h2>
 
         <div className="text-gray-600 font-normal leading-relaxed space-y-6">
@@ -493,7 +493,7 @@ export default function AsicsStore() {
                 What is the best ASICS coupon code for India right now?
               </h3>
               <p className="text-gray-600 text-sm leading-relaxed">
-                As of November 2026, the most broadly useful code-based offer is flat 10% off for first-time buyers (valid till November 30, 2026). For larger first orders, flat 12% off applies on carts above ₹5,999. The sitewide sale (up to 60% off) and the bestseller extra 10% offer are automatic — no code needed. Check CouponsCrew for the latest active codes before checkout.
+                As of December 2026, the most broadly useful code-based offer is flat 10% off for first-time buyers (valid till November 30, 2026). For larger first orders, flat 12% off applies on carts above ₹5,999. The sitewide sale (up to 60% off) and the bestseller extra 10% offer are automatic — no code needed. Check CouponsCrew for the latest active codes before checkout.
               </p>
             </div>
 

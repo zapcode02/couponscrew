@@ -40,7 +40,7 @@ export const CYBER_MONDAY_OFFERS_DATA: Offer[] = [
     ],
     isVerified: true,
     usedCount: '3.2k',
-    validTill: '30 Nov 2026',
+    validTill: '31 Dec 2026',
     isExpiringSoon: false,
     code: '',
     userType: 'All Users'
@@ -65,7 +65,7 @@ export const CYBER_MONDAY_OFFERS_DATA: Offer[] = [
     ],
     isVerified: true,
     usedCount: '2.9k',
-    validTill: '30 Nov 2026',
+    validTill: '31 Dec 2026',
     isExpiringSoon: false,
     code: '',
     userType: 'All Users'
@@ -90,7 +90,7 @@ export const CYBER_MONDAY_OFFERS_DATA: Offer[] = [
     ],
     isVerified: true,
     usedCount: '2.5k',
-    validTill: '30 Nov 2026',
+    validTill: '31 Dec 2026',
     isExpiringSoon: false,
     code: '',
     userType: 'All Users'
@@ -115,7 +115,7 @@ export const CYBER_MONDAY_OFFERS_DATA: Offer[] = [
     ],
     isVerified: true,
     usedCount: '2.1k',
-    validTill: '30 Nov 2026',
+    validTill: '31 Dec 2026',
     isExpiringSoon: false,
     code: '',
     userType: 'All Users'
@@ -140,7 +140,7 @@ export const CYBER_MONDAY_OFFERS_DATA: Offer[] = [
     ],
     isVerified: true,
     usedCount: '2.4k',
-    validTill: '30 Nov 2026',
+    validTill: '31 Dec 2026',
     isExpiringSoon: false,
     code: '',
     userType: 'All Users'
@@ -165,7 +165,7 @@ export const CYBER_MONDAY_OFFERS_DATA: Offer[] = [
     ],
     isVerified: true,
     usedCount: '1.9k',
-    validTill: '30 Nov 2026',
+    validTill: '31 Dec 2026',
     isExpiringSoon: false,
     code: '',
     userType: 'All Users'
@@ -190,7 +190,7 @@ export const CYBER_MONDAY_OFFERS_DATA: Offer[] = [
     ],
     isVerified: true,
     usedCount: '1.2k',
-    validTill: '30 Nov 2026',
+    validTill: '31 Dec 2026',
     isExpiringSoon: false,
     code: '',
     userType: 'All Users'
@@ -215,7 +215,7 @@ export const CYBER_MONDAY_OFFERS_DATA: Offer[] = [
     ],
     isVerified: true,
     usedCount: '1.6k',
-    validTill: '30 Nov 2026',
+    validTill: '31 Dec 2026',
     isExpiringSoon: false,
     code: '',
     userType: 'All Users'
@@ -240,7 +240,7 @@ export const CYBER_MONDAY_OFFERS_DATA: Offer[] = [
     ],
     isVerified: true,
     usedCount: '1.1k',
-    validTill: '30 Nov 2026',
+    validTill: '31 Dec 2026',
     isExpiringSoon: false,
     code: '',
     userType: 'All Users'
@@ -265,7 +265,7 @@ export const CYBER_MONDAY_OFFERS_DATA: Offer[] = [
     ],
     isVerified: true,
     usedCount: '1.4k',
-    validTill: '30 Nov 2026',
+    validTill: '31 Dec 2026',
     isExpiringSoon: false,
     code: '',
     userType: 'All Users'
@@ -290,7 +290,7 @@ export const CYBER_MONDAY_OFFERS_DATA: Offer[] = [
     ],
     isVerified: true,
     usedCount: '1.7k',
-    validTill: '30 Nov 2026',
+    validTill: '31 Dec 2026',
     isExpiringSoon: false,
     code: '',
     userType: 'All Users'
@@ -315,7 +315,7 @@ export const CYBER_MONDAY_OFFERS_DATA: Offer[] = [
     ],
     isVerified: true,
     usedCount: '950',
-    validTill: '30 Nov 2026',
+    validTill: '31 Dec 2026',
     isExpiringSoon: false,
     code: '',
     userType: 'All Users'

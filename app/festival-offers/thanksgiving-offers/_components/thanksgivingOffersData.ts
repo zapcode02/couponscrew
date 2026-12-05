@@ -40,7 +40,7 @@ export const THANKSGIVING_OFFERS_DATA: Offer[] = [
     ],
     isVerified: true,
     usedCount: '4.5k',
-    validTill: '30 Nov 2026',
+    validTill: '31 Dec 2026',
     isExpiringSoon: false,
     code: 'PIZZAPARTY',
     userType: 'Existing Users'
@@ -64,7 +64,7 @@ export const THANKSGIVING_OFFERS_DATA: Offer[] = [
     ],
     isVerified: true,
     usedCount: '3.9k',
-    validTill: '30 Nov 2026',
+    validTill: '31 Dec 2026',
     isExpiringSoon: false,
     code: 'PARTY200',
     userType: 'Existing Users'
@@ -88,7 +88,7 @@ export const THANKSGIVING_OFFERS_DATA: Offer[] = [
     ],
     isVerified: true,
     usedCount: '2.8k',
-    validTill: '30 Nov 2026',
+    validTill: '31 Dec 2026',
     isExpiringSoon: false,
     code: 'PARTY500',
     userType: 'Existing Users'
@@ -112,7 +112,7 @@ export const THANKSGIVING_OFFERS_DATA: Offer[] = [
     ],
     isVerified: true,
     usedCount: '3.1k',
-    validTill: '30 Nov 2026',
+    validTill: '31 Dec 2026',
     isExpiringSoon: false,
     code: 'NEW90',
     userType: 'All Users'
@@ -136,7 +136,7 @@ export const THANKSGIVING_OFFERS_DATA: Offer[] = [
     ],
     isVerified: true,
     usedCount: '2.4k',
-    validTill: '30 Nov 2026',
+    validTill: '31 Dec 2026',
     isExpiringSoon: false,
     code: 'GRAB0539',
     userType: 'Existing Users'
@@ -160,7 +160,7 @@ export const THANKSGIVING_OFFERS_DATA: Offer[] = [
     ],
     isVerified: true,
     usedCount: '4.1k',
-    validTill: '30 Nov 2026',
+    validTill: '31 Dec 2026',
     isExpiringSoon: false,
     code: 'CART125',
     userType: 'Existing Users'
@@ -184,7 +184,7 @@ export const THANKSGIVING_OFFERS_DATA: Offer[] = [
     ],
     isVerified: true,
     usedCount: '2.2k',
-    validTill: '30 Nov 2026',
+    validTill: '31 Dec 2026',
     isExpiringSoon: false,
     code: 'PIZZA250',
     userType: 'Existing Users'
@@ -208,7 +208,7 @@ export const THANKSGIVING_OFFERS_DATA: Offer[] = [
     ],
     isVerified: true,
     usedCount: '3.6k',
-    validTill: '30 Nov 2026',
+    validTill: '31 Dec 2026',
     isExpiringSoon: false,
     code: 'NEWBIE100',
     userType: 'All Users'
@@ -232,7 +232,7 @@ export const THANKSGIVING_OFFERS_DATA: Offer[] = [
     ],
     isVerified: true,
     usedCount: '1.9k',
-    validTill: '30 Nov 2026',
+    validTill: '31 Dec 2026',
     isExpiringSoon: false,
     code: 'TREAT100',
     userType: 'Existing Users'
@@ -256,7 +256,7 @@ export const THANKSGIVING_OFFERS_DATA: Offer[] = [
     ],
     isVerified: true,
     usedCount: '2.7k',
-    validTill: '30 Nov 2026',
+    validTill: '31 Dec 2026',
     isExpiringSoon: false,
     code: 'WELCOME90',
     userType: 'Existing Users'
@@ -500,7 +500,7 @@ export const THANKSGIVING_OFFERS_DATA: Offer[] = [
     ],
     isVerified: true,
     usedCount: '4.6k',
-    validTill: '30 Nov 2026',
+    validTill: '31 Dec 2026',
     isExpiringSoon: false,
     code: 'GET200',
     userType: 'All Users'
@@ -524,7 +524,7 @@ export const THANKSGIVING_OFFERS_DATA: Offer[] = [
     ],
     isVerified: true,
     usedCount: '3.8k',
-    validTill: '30 Nov 2026',
+    validTill: '31 Dec 2026',
     isExpiringSoon: false,
     code: 'GET150',
     userType: 'All Users'
@@ -548,7 +548,7 @@ export const THANKSGIVING_OFFERS_DATA: Offer[] = [
     ],
     isVerified: true,
     usedCount: '3.2k',
-    validTill: '30 Nov 2026',
+    validTill: '31 Dec 2026',
     isExpiringSoon: false,
     code: 'GET125',
     userType: 'All Users'
@@ -572,7 +572,7 @@ export const THANKSGIVING_OFFERS_DATA: Offer[] = [
     ],
     isVerified: true,
     usedCount: '5.1k',
-    validTill: '30 Nov 2026',
+    validTill: '31 Dec 2026',
     isExpiringSoon: false,
     code: 'GET100',
     userType: 'All Users'
@@ -596,7 +596,7 @@ export const THANKSGIVING_OFFERS_DATA: Offer[] = [
     ],
     isVerified: true,
     usedCount: '6.4k',
-    validTill: '30 Nov 2026',
+    validTill: '31 Dec 2026',
     isExpiringSoon: false,
     code: '',
     userType: 'All Users'
@@ -620,7 +620,7 @@ export const THANKSGIVING_OFFERS_DATA: Offer[] = [
     ],
     isVerified: true,
     usedCount: '1.8k',
-    validTill: '30 Nov 2026',
+    validTill: '31 Dec 2026',
     isExpiringSoon: false,
     code: 'IDFCSWYP',
     userType: 'Existing Users'
@@ -644,7 +644,7 @@ export const THANKSGIVING_OFFERS_DATA: Offer[] = [
     ],
     isVerified: true,
     usedCount: '1.5k',
-    validTill: '30 Nov 2026',
+    validTill: '31 Dec 2026',
     isExpiringSoon: false,
     code: 'DIGISMART',
     userType: 'Existing Users'
@@ -668,7 +668,7 @@ export const THANKSGIVING_OFFERS_DATA: Offer[] = [
     ],
     isVerified: true,
     usedCount: '2.9k',
-    validTill: '30 Nov 2026',
+    validTill: '31 Dec 2026',
     isExpiringSoon: false,
     code: 'TASTY',
     userType: 'All Users'
@@ -692,7 +692,7 @@ export const THANKSGIVING_OFFERS_DATA: Offer[] = [
     ],
     isVerified: true,
     usedCount: '3.5k',
-    validTill: '30 Nov 2026',
+    validTill: '31 Dec 2026',
     isExpiringSoon: false,
     code: 'MUNCHBLISS',
     userType: 'All Users'
@@ -716,7 +716,7 @@ export const THANKSGIVING_OFFERS_DATA: Offer[] = [
     ],
     isVerified: true,
     usedCount: '2.7k',
-    validTill: '30 Nov 2026',
+    validTill: '31 Dec 2026',
     isExpiringSoon: false,
     code: 'PAYTMUPI',
     userType: 'Existing Users'

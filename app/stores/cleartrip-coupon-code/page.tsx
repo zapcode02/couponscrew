@@ -3,8 +3,8 @@ import { Suspense } from 'react'
 import CleartripStore from './_components/CleartripStore'
 import { CLEARTRIP_COUPONS } from './_components/cleartripCoupons'
 
-const TITLE = 'Cleartrip Coupon Code: Up to 50% Off Flights & Hotels | Nov 2026'
-const DESCRIPTION = 'Use a Cleartrip coupon code to save up to 50% on IndiGo add-ons and 40% on hotels. Find the latest discount code offers for Nov 2026.'
+const TITLE = 'Cleartrip Coupon Code: Up to 50% Off Flights & Hotels | Dec 2026'
+const DESCRIPTION = 'Use a Cleartrip coupon code to save up to 50% on IndiGo add-ons and 40% on hotels. Find the latest discount code offers for Dec 2026.'
 
 export const metadata: Metadata = {
   metadataBase: new URL('https://www.couponscrew.com'),

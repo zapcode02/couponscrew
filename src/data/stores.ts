@@ -1155,5 +1155,39 @@ export const STORES_DATA: Store[] = [
     isPopular: false,
     isFeatured: false,
     description: 'Shop earbuds, headphones, Bluetooth speakers & smartwatches with the best boAt offers'
+  },
+  {
+    id: 'store-83',
+    slug: 'qntsport-coupon-code',
+    name: 'QNT Sport',
+    logo: 'qntsport',
+    logoImage: 'https://res.cloudinary.com/dqjlffxja/image/upload/v1796484509/qnt-sports-logo_rfvhro.webp',
+    logoColor: '#5B4FBE',
+    logoBg: '#F0EEFF',
+    category: 'Health',
+    categories: ['Health', 'Exercise & Fitness', 'Sports'],
+    offerCount: 16,
+    maxDiscount: 55,
+    discountLabel: 'Up to 55% OFF',
+    isPopular: false,
+    isFeatured: false,
+    description: 'Shop whey protein, pre-workout blends, creatine & wellness supplements with the best QNT Sport offers'
+  },
+  {
+    id: 'store-84',
+    slug: 'vaybrox-coupon-code',
+    name: 'Vaybrox',
+    logo: 'vaybrox',
+    logoImage: 'https://res.cloudinary.com/dqjlffxja/image/upload/v1796484509/vaybrox-logo_rj5niq.webp',
+    logoColor: '#5B4FBE',
+    logoBg: '#F0EEFF',
+    category: 'Electronics',
+    categories: ['Electronics'],
+    offerCount: 10,
+    maxDiscount: 10,
+    discountLabel: 'Up to 10% OFF',
+    isPopular: false,
+    isFeatured: false,
+    description: 'Shop certified refurbished phones and electronics with the best Vaybrox offers'
   }
 ];

@@ -6,7 +6,7 @@ export const metadata: Metadata = {
 
   title: 'Black Friday Coupons & Deals 2026: Save Up to 84% on Amazon Footwear',
   description:
-    'Grab the best Black Friday coupons and Black Friday deals with up to 84% off Amazon footwear. Shop verified offers on shoes and sandals in Nov 2026.',
+    'Grab the best Black Friday coupons and Black Friday deals with up to 84% off Amazon footwear. Shop verified offers on shoes and sandals in Dec 2026.',
 
   keywords: [
     'Black Friday offers 2026',
@@ -31,7 +31,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'Black Friday Coupons & Deals 2026: Save Up to 84% on Amazon Footwear',
     description:
-      'Grab the best Black Friday coupons and Black Friday deals with up to 84% off Amazon footwear. Shop verified offers on shoes and sandals in Nov 2026.',
+      'Grab the best Black Friday coupons and Black Friday deals with up to 84% off Amazon footwear. Shop verified offers on shoes and sandals in Dec 2026.',
     url: 'https://www.couponscrew.com/festival-offers/black-friday-offers',
     siteName: 'CouponsCrew',
     type: 'website',
@@ -82,7 +82,7 @@ const jsonLd = {
       '@id': 'https://www.couponscrew.com/festival-offers/black-friday-offers/#webpage',
       'url': 'https://www.couponscrew.com/festival-offers/black-friday-offers/',
       'name': 'Black Friday Coupons & Deals 2026: Save Up to 84% on Amazon Footwear',
-      'description': 'Grab the best Black Friday coupons and Black Friday deals with up to 84% off Amazon footwear. Shop verified offers on shoes and sandals in Nov 2026.',
+      'description': 'Grab the best Black Friday coupons and Black Friday deals with up to 84% off Amazon footwear. Shop verified offers on shoes and sandals in Dec 2026.',
       'inLanguage': 'en-US',
       'isPartOf': { '@type': 'WebSite', '@id': 'https://www.couponscrew.com/#website', 'name': 'CouponsCrew', 'url': 'https://www.couponscrew.com' },
       'datePublished': '2026-09-22',
@@ -93,7 +93,7 @@ const jsonLd = {
       '@id': 'https://www.couponscrew.com/festival-offers/black-friday-offers/',
       'url': 'https://www.couponscrew.com/festival-offers/black-friday-offers/',
       'name': 'Black Friday Coupons & Deals 2026: Save Up to 84% on Amazon Footwear',
-      'description': 'Grab the best Black Friday coupons and Black Friday deals with up to 84% off Amazon footwear. Shop verified offers on shoes and sandals in Nov 2026.',
+      'description': 'Grab the best Black Friday coupons and Black Friday deals with up to 84% off Amazon footwear. Shop verified offers on shoes and sandals in Dec 2026.',
       'inLanguage': 'en-IN',
       'datePublished': '2026-09-22',
       'dateModified': '2026-09-22',

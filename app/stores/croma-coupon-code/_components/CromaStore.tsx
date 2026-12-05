@@ -79,7 +79,7 @@ export default function CromaStore() {
                 <div className="flex-1 space-y-4">
                   <h1 className="text-3xl font-black text-[#1A1A2E] tracking-tight">Croma Coupon Codes</h1>
                   <p className="text-sm md:text-base leading-relaxed text-[#4A4A6A]">
-                    Upgrade your home and tech for less with a Croma coupon code in Nov 2026. Verified offers include up to 73% off selected keyboards and mice, up to 60% off TVs, laptops, and home appliances, plus up to 51% off gaming laptops. Looking for a discount code? You can also save up to 30% on home appliances, earn up to 10% back in NeuCoins, and unlock extra bank offers on eligible purchases with regularly updated deals.
+                    Upgrade your home and tech for less with a Croma coupon code in Dec 2026. Verified offers include up to 73% off selected keyboards and mice, up to 60% off TVs, laptops, and home appliances, plus up to 51% off gaming laptops. Looking for a discount code? You can also save up to 30% on home appliances, earn up to 10% back in NeuCoins, and unlock extra bank offers on eligible purchases with regularly updated deals.
                   </p>
                 </div>
               </div>
@@ -260,7 +260,7 @@ export default function CromaStore() {
           
           {/* Main Title - H2 */}
           <h2 className="text-3xl font-black text-black mb-10 leading-tight italic">
-            Croma Coupon Code: Save on Electronics, Appliances and Smartphones in India (November 2026)
+            Croma Coupon Code: Save on Electronics, Appliances and Smartphones in India (December 2026)
           </h2>
 
           <div className="text-gray-600 font-normal leading-relaxed space-y-6">

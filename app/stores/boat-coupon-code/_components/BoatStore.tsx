@@ -76,7 +76,7 @@ export default function BoatStore() {
                 <div className="flex-1 space-y-4">
                   <h1 className="text-3xl font-black text-[#1A1A2E] tracking-tight">boAt Coupon Codes</h1>
                   <p className="text-sm md:text-base leading-relaxed text-[#4A4A6A]">
-                    Upgrade your tech for less with a boAt coupon code and unlock huge savings in Nov 2026. Verified offers include up to 87% off the boAt Nirvana Ivy, 86% off the Storm Call 3 smartwatch, and 82% off the Nirvana Ion ANC earbuds. Looking for a discount code? You'll also find deals on Airdopes earbuds, Rockerz neckbands, Bluetooth speakers, soundbars, power banks, and smartwatches, with prices starting from ₹799 through regularly updated promotions.
+                    Upgrade your tech for less with a boAt coupon code and unlock huge savings in Dec 2026. Verified offers include up to 87% off the boAt Nirvana Ivy, 86% off the Storm Call 3 smartwatch, and 82% off the Nirvana Ion ANC earbuds. Looking for a discount code? You'll also find deals on Airdopes earbuds, Rockerz neckbands, Bluetooth speakers, soundbars, power banks, and smartwatches, with prices starting from ₹799 through regularly updated promotions.
                   </p>
                 </div>
               </div>
@@ -266,7 +266,7 @@ export default function BoatStore() {
           
           {/* Main Title - H2 */}
           <h2 className="text-3xl font-black text-black mb-10 leading-tight italic">
-            boAt Coupon Code: Save on Earphones, Headphones and Smartwatches in India (November 2026)
+            boAt Coupon Code: Save on Earphones, Headphones and Smartwatches in India (December 2026)
           </h2>
 
           <div className="text-gray-600 font-normal leading-relaxed space-y-6">

@@ -3,8 +3,8 @@ import { Suspense } from 'react'
 import AsicsStore from './_components/AsicsStore'
 import { ASICS_COUPONS } from './_components/asicsCoupons'
 
-const TITLE = 'ASICS Coupon Code: Up to 50% Off Running Shoes | Nov 2026'
-const DESCRIPTION = 'Use an ASICS coupon code to save up to 50% on JOLT 4, TRABUCO 14, and more. Find the latest discount code offers on running and lifestyle shoes in Nov 2026.'
+const TITLE = 'ASICS Coupon Code: Up to 50% Off Running Shoes | Dec 2026'
+const DESCRIPTION = 'Use an ASICS coupon code to save up to 50% on JOLT 4, TRABUCO 14, and more. Find the latest discount code offers on running and lifestyle shoes in Dec 2026.'
 
 export const metadata: Metadata = {
   metadataBase: new URL('https://www.couponscrew.com'),
@@ -83,7 +83,7 @@ const schema = {
       name: 'What is the best ASICS coupon code for India right now?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'As of November 2026, the most broadly useful code-based offer is flat 10% off for first-time buyers (valid till November 30, 2026). For larger first orders, flat 12% off applies on carts above ₹5,999. The sitewide sale (up to 60% off) and the bestseller extra 10% offer are automatic — no code needed. Check CouponsCrew for the latest active codes before checkout.',
+        text: 'As of December 2026, the most broadly useful code-based offer is flat 10% off for first-time buyers (valid till November 30, 2026). For larger first orders, flat 12% off applies on carts above ₹5,999. The sitewide sale (up to 60% off) and the bestseller extra 10% offer are automatic — no code needed. Check CouponsCrew for the latest active codes before checkout.',
       },
     },
     {

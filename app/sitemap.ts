@@ -70,6 +70,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${baseUrl}/stores/cleartrip-coupon-code`, lastModified: now, changeFrequency: 'daily', priority: 0.8 },
     { url: `${baseUrl}/stores/fnp-coupon-code`, lastModified: now, changeFrequency: 'daily', priority: 0.8 },
     { url: `${baseUrl}/stores/boat-coupon-code`, lastModified: now, changeFrequency: 'daily', priority: 0.8 },
+    { url: `${baseUrl}/stores/qntsport-coupon-code`, lastModified: now, changeFrequency: 'daily', priority: 0.8 },
+    { url: `${baseUrl}/stores/vaybrox-coupon-code`, lastModified: now, changeFrequency: 'daily', priority: 0.8 },
     { url: `${baseUrl}/stores/categories`, lastModified: now, changeFrequency: 'weekly', priority: 0.7 },
     { url: `${baseUrl}/stores/categories/fashion`, lastModified: now, changeFrequency: 'weekly', priority: 0.6 },
     { url: `${baseUrl}/stores/categories/beauty`, lastModified: now, changeFrequency: 'weekly', priority: 0.6 },

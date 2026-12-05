@@ -5,14 +5,14 @@ import { NAMECHEAP_COUPONS } from './_components/namecheapCoupons'
 
 export const metadata: Metadata = {
   metadataBase: new URL('https://www.couponscrew.com'),
-  title: 'Namecheap Coupon Code – 95% Off .health Domains | Nov 2026',
+  title: 'Namecheap Coupon Code – 95% Off .health Domains | Dec 2026',
   description:
     'Find the latest Namecheap coupon code and Namecheap discount code to save 95% OFF .health and 91% OFF .best domains. Verified November 2026 deals.',
   alternates: {
     canonical: 'https://www.couponscrew.com/stores/namecheap-coupon-code',
   },
   openGraph: {
-    title: 'Namecheap Coupon Code – 95% Off .health Domains | Nov 2026',
+    title: 'Namecheap Coupon Code – 95% Off .health Domains | Dec 2026',
     description:
       'Find the latest Namecheap coupon code and Namecheap discount code to save 95% OFF .health and 91% OFF .best domains. Verified November 2026 deals.',
     url: 'https://www.couponscrew.com/stores/namecheap-coupon-code',
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Namecheap Coupon Code – 95% Off .health Domains | Nov 2026',
+    title: 'Namecheap Coupon Code – 95% Off .health Domains | Dec 2026',
     description:
       'Find the latest Namecheap coupon code and Namecheap discount code to save 95% OFF .health and 91% OFF .best domains. Verified November 2026 deals.',
     site: '@couponscrew',
@@ -61,7 +61,7 @@ const schema = {
       '@type': 'WebPage',
       '@id': 'https://www.couponscrew.com/stores/namecheap-coupon-code/#webpage',
       url: 'https://www.couponscrew.com/stores/namecheap-coupon-code',
-      name: 'Namecheap Coupon Code – 95% Off .health Domains | Nov 2026',
+      name: 'Namecheap Coupon Code – 95% Off .health Domains | Dec 2026',
       description:
         'Find the latest Namecheap coupon code and Namecheap discount code to save 95% OFF .health and 91% OFF .best domains. Verified November 2026 deals.',
       isPartOf: { '@type': 'WebSite', '@id': 'https://www.couponscrew.com/#website', name: 'CouponsCrew', url: 'https://www.couponscrew.com' },

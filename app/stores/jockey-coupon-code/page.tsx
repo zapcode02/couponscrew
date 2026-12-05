@@ -5,14 +5,14 @@ import { JOCKEY_COUPONS } from './_components/jockeyCoupons'
 
 export const metadata: Metadata = {
   metadataBase: new URL('https://www.couponscrew.com'),
-  title: 'Jockey Coupon Codes – Cotton T-Shirts From ₹599 | Nov 2026',
+  title: 'Jockey Coupon Codes – Cotton T-Shirts From ₹599 | Dec 2026',
   description:
     'Find the latest Jockey coupon codes and Jockey discount code to shop T-Shirts from ₹599 and Bras from ₹639 with verified November 2026 deals.',
   alternates: {
     canonical: 'https://www.couponscrew.com/stores/jockey-coupon-code',
   },
   openGraph: {
-    title: 'Jockey Coupon Codes – Cotton T-Shirts From ₹599 | Nov 2026',
+    title: 'Jockey Coupon Codes – Cotton T-Shirts From ₹599 | Dec 2026',
     description:
       'Find the latest Jockey coupon codes and Jockey discount code to shop T-Shirts from ₹599 and Bras from ₹639 with verified November 2026 deals.',
     url: 'https://www.couponscrew.com/stores/jockey-coupon-code',
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Jockey Coupon Codes – Cotton T-Shirts From ₹599 | Nov 2026',
+    title: 'Jockey Coupon Codes – Cotton T-Shirts From ₹599 | Dec 2026',
     description:
       'Find the latest Jockey coupon codes and Jockey discount code to shop T-Shirts from ₹599 and Bras from ₹639 with verified November 2026 deals.',
     site: '@couponscrew',
@@ -61,7 +61,7 @@ const schema = {
       '@type': 'WebPage',
       '@id': 'https://www.couponscrew.com/stores/jockey-coupon-code/#webpage',
       url: 'https://www.couponscrew.com/stores/jockey-coupon-code',
-      name: 'Jockey Coupon Codes – Cotton T-Shirts From ₹599 | Nov 2026',
+      name: 'Jockey Coupon Codes – Cotton T-Shirts From ₹599 | Dec 2026',
       description:
         'Find the latest Jockey coupon codes and Jockey discount code to shop T-Shirts from ₹599 and Bras from ₹639 with verified November 2026 deals.',
       isPartOf: { '@type': 'WebSite', '@id': 'https://www.couponscrew.com/#website', name: 'CouponsCrew', url: 'https://www.couponscrew.com' },
@@ -92,7 +92,7 @@ const schema = {
           name: 'What is the best Jockey coupon code in India right now?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: "As of November 2026, FLATRS.23OFF gives a flat ₹23 off on a minimum cart of ₹199 at jockeyindia.com — valid until 27 October 2026. For bigger savings, HDFC cardholders get 20% off on carts above ₹3,999, and ICICI cardholders get ₹500 off sitewide — neither requires a code. If you're a new user on Myntra, the extra 30% first-order discount may save more than any available code.",
+            text: "As of December 2026, FLATRS.23OFF gives a flat ₹23 off on a minimum cart of ₹199 at jockeyindia.com — valid until 27 October 2026. For bigger savings, HDFC cardholders get 20% off on carts above ₹3,999, and ICICI cardholders get ₹500 off sitewide — neither requires a code. If you're a new user on Myntra, the extra 30% first-order discount may save more than any available code.",
           },
         },
         {

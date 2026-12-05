@@ -6,7 +6,7 @@ import { MYNTRA_COUPONS } from './_components/myntraCoupons'
 export const metadata: Metadata = {
   metadataBase: new URL('https://www.couponscrew.com'),
 
-  title: 'Myntra Coupon Code: Up to 80% Off + ₹300 Off | Nov 2026',
+  title: 'Myntra Coupon Code: Up to 80% Off + ₹300 Off | Dec 2026',
 
   description:
     'Use a Myntra Coupon Code and Myntra Discount Code to get up to 80% off the Grand Wedding Sale plus ₹300 off your first app order. Verified Nov 2026.',
@@ -16,7 +16,7 @@ export const metadata: Metadata = {
   },
 
   openGraph: {
-    title: 'Myntra Coupon Code: Up to 80% Off + ₹300 Off | Nov 2026  ',
+    title: 'Myntra Coupon Code: Up to 80% Off + ₹300 Off | Dec 2026  ',
     description:
       'Use a Myntra Coupon Code and Myntra Discount Code to get up to 80% off the Grand Wedding Sale plus ₹300 off your first app order. Verified Nov 2026.',
     url: 'https://www.couponscrew.com/stores/myntra-coupon-code',
@@ -35,7 +35,7 @@ export const metadata: Metadata = {
 
   twitter: {
     card: 'summary_large_image',
-    title: 'Myntra Coupon Code: Up to 80% Off + ₹300 Off | Nov 2026  ',
+    title: 'Myntra Coupon Code: Up to 80% Off + ₹300 Off | Dec 2026  ',
     description:
       'Use a Myntra Coupon Code and Myntra Discount Code to get up to 80% off the Grand Wedding Sale plus ₹300 off your first app order. Verified Nov 2026.',
     site: '@couponscrew',
@@ -85,7 +85,7 @@ const schema = {
       '@type': 'WebPage',
       '@id': 'https://www.couponscrew.com/stores/myntra-coupon-code/#webpage',
       url: 'https://www.couponscrew.com/stores/myntra-coupon-code',
-      name: 'Myntra Coupon Code: Up to 80% Off + ₹300 Off | Nov 2026  ',
+      name: 'Myntra Coupon Code: Up to 80% Off + ₹300 Off | Dec 2026  ',
       description: 'Use a Myntra Coupon Code and Myntra Discount Code to get up to 80% off the Grand Wedding Sale plus ₹300 off your first app order. Verified Nov 2026.',
       isPartOf: {
         '@type': 'WebSite',

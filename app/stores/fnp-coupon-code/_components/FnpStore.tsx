@@ -76,7 +76,7 @@ export default function FnpStore() {
                 <div className="flex-1 space-y-4">
                   <h1 className="text-3xl font-black text-[#1A1A2E] tracking-tight">FNP Coupon Codes</h1>
                   <p className="text-sm md:text-base leading-relaxed text-[#4A4A6A]">
-                    Celebrate every occasion for less with an FNP coupon code in Nov 2026. Verified offers include up to 70% off the Shubh Diwali Silver Gift Hamper, 50% off the Snake Plant with Gold Tone Metal Pot, and 44% off personalised couple mugs. Looking for an FNP discount code? You'll also find savings on flowers, cakes, chocolates, personalised gifts, festive hampers, spa gift boxes, and plants with regularly updated deals to help you send thoughtful gifts at better prices.
+                    Celebrate every occasion for less with an FNP coupon code in Dec 2026. Verified offers include up to 70% off the Shubh Diwali Silver Gift Hamper, 50% off the Snake Plant with Gold Tone Metal Pot, and 44% off personalised couple mugs. Looking for an FNP discount code? You'll also find savings on flowers, cakes, chocolates, personalised gifts, festive hampers, spa gift boxes, and plants with regularly updated deals to help you send thoughtful gifts at better prices.
                   </p>
                 </div>
               </div>
@@ -266,7 +266,7 @@ export default function FnpStore() {
           
           {/* Main Title - H2 as requested */}
           <h2 className="text-3xl font-black text-black mb-10 leading-tight italic">
-            FNP Coupon Code: Save on Flowers, Cakes and Gifts at Ferns N Petals (November 2026)
+            FNP Coupon Code: Save on Flowers, Cakes and Gifts at Ferns N Petals (December 2026)
           </h2>
 
           <div className="text-gray-600 font-normal leading-relaxed space-y-6">

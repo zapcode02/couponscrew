@@ -3,8 +3,8 @@ import { Suspense } from 'react'
 import CromaStore from './_components/CromaStore'
 import { CROMA_COUPONS } from './_components/cromaCoupons'
 
-const TITLE = 'Croma Coupon Code: Up to 73% Off Electronics | Nov 2026'
-const DESCRIPTION = 'Use a Croma coupon code to save up to 73% on keyboards and mice, plus 60% off TVs and appliances. Find the latest discount code deals in Nov 2026.'
+const TITLE = 'Croma Coupon Code: Up to 73% Off Electronics | Dec 2026'
+const DESCRIPTION = 'Use a Croma coupon code to save up to 73% on keyboards and mice, plus 60% off TVs and appliances. Find the latest discount code deals in Dec 2026.'
 
 export const metadata: Metadata = {
   metadataBase: new URL('https://www.couponscrew.com'),

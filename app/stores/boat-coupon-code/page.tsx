@@ -3,8 +3,8 @@ import { Suspense } from 'react'
 import BoatStore from './_components/BoatStore'
 import { BOAT_COUPONS } from './_components/boatCoupons'
 
-const TITLE = 'boAt Coupon Code: Up to 87% Off Audio & Smartwatches | Nov 2026'
-const DESCRIPTION = 'Use a boAt coupon code to save up to 87% on earbuds, smartwatches, and speakers. Find the latest discount code deals with verified offers in Nov 2026.'
+const TITLE = 'boAt Coupon Code: Up to 87% Off Audio & Smartwatches | Dec 2026'
+const DESCRIPTION = 'Use a boAt coupon code to save up to 87% on earbuds, smartwatches, and speakers. Find the latest discount code deals with verified offers in Dec 2026.'
 
 export const metadata: Metadata = {
   metadataBase: new URL('https://www.couponscrew.com'),

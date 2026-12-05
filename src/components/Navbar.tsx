@@ -251,7 +251,7 @@ export default function Navbar({ onCategorySelect, setSearchQuery }: NavbarProps
 
       <div className="p-3 space-y-1">
         <Link
-          href="/stores/amazon-coupon-code"
+          href="/festival-offers/christmas-offers"
           onClick={() => setNotificationsOpen(false)}
           className="flex gap-3 p-3 rounded-xl hover:bg-[#F0EEFF] transition-colors group"
         >
@@ -271,7 +271,7 @@ export default function Navbar({ onCategorySelect, setSearchQuery }: NavbarProps
           <div className="flex-1 min-w-0 space-y-1.5">
             <div className="flex items-start justify-between gap-2">
               <p className="text-sm font-bold text-[#1A1A2E] leading-snug">
-                Amazon Diwali Sale deals &amp; festive discounts are LIVE now!
+                Amazon Christmas Sale deals &amp; festive discounts are LIVE now!
               </p>
               <span className="w-2 h-2 rounded-full bg-emerald-500 shrink-0 mt-1.5" />
             </div>
@@ -302,7 +302,7 @@ export default function Navbar({ onCategorySelect, setSearchQuery }: NavbarProps
           <div className="flex-1 min-w-0 space-y-1.5">
             <div className="flex items-start justify-between gap-2">
               <p className="text-sm font-bold text-[#1A1A2E] leading-snug">
-                Myntra Diwali festive offers on ethnic wear &amp; fashion are LIVE!
+                Myntra Christmas festive offers on fashion &amp; style are LIVE!
               </p>
               <span className="w-2 h-2 rounded-full bg-emerald-500 shrink-0 mt-1.5" />
             </div>
@@ -333,7 +333,7 @@ export default function Navbar({ onCategorySelect, setSearchQuery }: NavbarProps
           <div className="flex-1 min-w-0 space-y-1.5">
             <div className="flex items-start justify-between gap-2">
               <p className="text-sm font-bold text-[#1A1A2E] leading-snug">
-                Flipkart Big Diwali Sale offers &amp; electronics deals are LIVE!
+                Flipkart Christmas Sale offers &amp; electronics deals are LIVE!
               </p>
               <span className="w-2 h-2 rounded-full bg-emerald-500 shrink-0 mt-1.5" />
             </div>

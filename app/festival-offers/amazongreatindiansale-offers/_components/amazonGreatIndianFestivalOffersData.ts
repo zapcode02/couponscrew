@@ -40,7 +40,7 @@ export const AMAZON_GREAT_INDIAN_FESTIVAL_OFFERS_DATA: Offer[] = [
     ],
     isVerified: true,
     usedCount: '4.8k',
-    validTill: '30 Nov 2026',
+    validTill: '31 Dec 2026',
     isExpiringSoon: false,
     code: '',
     userType: 'All Users'
@@ -65,7 +65,7 @@ export const AMAZON_GREAT_INDIAN_FESTIVAL_OFFERS_DATA: Offer[] = [
     ],
     isVerified: true,
     usedCount: '3.9k',
-    validTill: '30 Nov 2026',
+    validTill: '31 Dec 2026',
     isExpiringSoon: false,
     code: '',
     userType: 'All Users'
@@ -90,7 +90,7 @@ export const AMAZON_GREAT_INDIAN_FESTIVAL_OFFERS_DATA: Offer[] = [
     ],
     isVerified: true,
     usedCount: '5.2k',
-    validTill: '30 Nov 2026',
+    validTill: '31 Dec 2026',
     isExpiringSoon: false,
     code: '',
     userType: 'All Users'
@@ -115,7 +115,7 @@ export const AMAZON_GREAT_INDIAN_FESTIVAL_OFFERS_DATA: Offer[] = [
     ],
     isVerified: true,
     usedCount: '2.7k',
-    validTill: '30 Nov 2026',
+    validTill: '31 Dec 2026',
     isExpiringSoon: false,
     code: '',
     userType: 'All Users'
@@ -140,7 +140,7 @@ export const AMAZON_GREAT_INDIAN_FESTIVAL_OFFERS_DATA: Offer[] = [
     ],
     isVerified: true,
     usedCount: '4.1k',
-    validTill: '30 Nov 2026',
+    validTill: '31 Dec 2026',
     isExpiringSoon: false,
     code: '',
     userType: 'All Users'
@@ -165,7 +165,7 @@ export const AMAZON_GREAT_INDIAN_FESTIVAL_OFFERS_DATA: Offer[] = [
     ],
     isVerified: true,
     usedCount: '3.4k',
-    validTill: '30 Nov 2026',
+    validTill: '31 Dec 2026',
     isExpiringSoon: false,
     code: '',
     userType: 'All Users'
@@ -190,7 +190,7 @@ export const AMAZON_GREAT_INDIAN_FESTIVAL_OFFERS_DATA: Offer[] = [
     ],
     isVerified: true,
     usedCount: '2.9k',
-    validTill: '30 Nov 2026',
+    validTill: '31 Dec 2026',
     isExpiringSoon: false,
     code: '',
     userType: 'All Users'
@@ -215,7 +215,7 @@ export const AMAZON_GREAT_INDIAN_FESTIVAL_OFFERS_DATA: Offer[] = [
     ],
     isVerified: true,
     usedCount: '1.8k',
-    validTill: '30 Nov 2026',
+    validTill: '31 Dec 2026',
     isExpiringSoon: false,
     code: '',
     userType: 'All Users'
@@ -240,7 +240,7 @@ export const AMAZON_GREAT_INDIAN_FESTIVAL_OFFERS_DATA: Offer[] = [
     ],
     isVerified: true,
     usedCount: '3.1k',
-    validTill: '30 Nov 2026',
+    validTill: '31 Dec 2026',
     isExpiringSoon: false,
     code: '',
     userType: 'All Users'
@@ -265,7 +265,7 @@ export const AMAZON_GREAT_INDIAN_FESTIVAL_OFFERS_DATA: Offer[] = [
     ],
     isVerified: true,
     usedCount: '2.5k',
-    validTill: '30 Nov 2026',
+    validTill: '31 Dec 2026',
     isExpiringSoon: false,
     code: '',
     userType: 'All Users'
@@ -290,7 +290,7 @@ export const AMAZON_GREAT_INDIAN_FESTIVAL_OFFERS_DATA: Offer[] = [
     ],
     isVerified: true,
     usedCount: '5.0k',
-    validTill: '30 Nov 2026',
+    validTill: '31 Dec 2026',
     isExpiringSoon: false,
     code: '',
     userType: 'All Users'
@@ -315,7 +315,7 @@ export const AMAZON_GREAT_INDIAN_FESTIVAL_OFFERS_DATA: Offer[] = [
     ],
     isVerified: true,
     usedCount: '4.6k',
-    validTill: '30 Nov 2026',
+    validTill: '31 Dec 2026',
     isExpiringSoon: false,
     code: '',
     userType: 'All Users'
@@ -340,7 +340,7 @@ export const AMAZON_GREAT_INDIAN_FESTIVAL_OFFERS_DATA: Offer[] = [
     ],
     isVerified: true,
     usedCount: '3.7k',
-    validTill: '30 Nov 2026',
+    validTill: '31 Dec 2026',
     isExpiringSoon: false,
     code: '',
     userType: 'All Users'
@@ -365,7 +365,7 @@ export const AMAZON_GREAT_INDIAN_FESTIVAL_OFFERS_DATA: Offer[] = [
     ],
     isVerified: true,
     usedCount: '2.8k',
-    validTill: '30 Nov 2026',
+    validTill: '31 Dec 2026',
     isExpiringSoon: false,
     code: '',
     userType: 'All Users'
@@ -390,7 +390,7 @@ export const AMAZON_GREAT_INDIAN_FESTIVAL_OFFERS_DATA: Offer[] = [
     ],
     isVerified: true,
     usedCount: '1.9k',
-    validTill: '30 Nov 2026',
+    validTill: '31 Dec 2026',
     isExpiringSoon: false,
     code: '',
     userType: 'All Users'
@@ -415,7 +415,7 @@ export const AMAZON_GREAT_INDIAN_FESTIVAL_OFFERS_DATA: Offer[] = [
     ],
     isVerified: true,
     usedCount: '4.3k',
-    validTill: '30 Nov 2026',
+    validTill: '31 Dec 2026',
     isExpiringSoon: false,
     code: '',
     userType: 'All Users'
@@ -440,7 +440,7 @@ export const AMAZON_GREAT_INDIAN_FESTIVAL_OFFERS_DATA: Offer[] = [
     ],
     isVerified: true,
     usedCount: '2.1k',
-    validTill: '30 Nov 2026',
+    validTill: '31 Dec 2026',
     isExpiringSoon: false,
     code: '',
     userType: 'All Users'
@@ -465,7 +465,7 @@ export const AMAZON_GREAT_INDIAN_FESTIVAL_OFFERS_DATA: Offer[] = [
     ],
     isVerified: true,
     usedCount: '3.6k',
-    validTill: '30 Nov 2026',
+    validTill: '31 Dec 2026',
     isExpiringSoon: false,
     code: '',
     userType: 'All Users'
@@ -490,7 +490,7 @@ export const AMAZON_GREAT_INDIAN_FESTIVAL_OFFERS_DATA: Offer[] = [
     ],
     isVerified: true,
     usedCount: '1.5k',
-    validTill: '30 Nov 2026',
+    validTill: '31 Dec 2026',
     isExpiringSoon: false,
     code: '',
     userType: 'All Users'
@@ -515,7 +515,7 @@ export const AMAZON_GREAT_INDIAN_FESTIVAL_OFFERS_DATA: Offer[] = [
     ],
     isVerified: true,
     usedCount: '2.4k',
-    validTill: '30 Nov 2026',
+    validTill: '31 Dec 2026',
     isExpiringSoon: false,
     code: '',
     userType: 'All Users'
@@ -540,7 +540,7 @@ export const AMAZON_GREAT_INDIAN_FESTIVAL_OFFERS_DATA: Offer[] = [
     ],
     isVerified: true,
     usedCount: '5.8k',
-    validTill: '30 Nov 2026',
+    validTill: '31 Dec 2026',
     isExpiringSoon: false,
     code: '',
     userType: 'All Users'
@@ -565,7 +565,7 @@ export const AMAZON_GREAT_INDIAN_FESTIVAL_OFFERS_DATA: Offer[] = [
     ],
     isVerified: true,
     usedCount: '6.2k',
-    validTill: '30 Nov 2026',
+    validTill: '31 Dec 2026',
     isExpiringSoon: false,
     code: '',
     userType: 'All Users'
@@ -590,7 +590,7 @@ export const AMAZON_GREAT_INDIAN_FESTIVAL_OFFERS_DATA: Offer[] = [
     ],
     isVerified: true,
     usedCount: '8.9k',
-    validTill: '30 Nov 2026',
+    validTill: '31 Dec 2026',
     isExpiringSoon: false,
     code: '',
     userType: 'All Users'

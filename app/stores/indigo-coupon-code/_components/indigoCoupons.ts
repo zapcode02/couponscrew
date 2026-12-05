@@ -34,7 +34,7 @@ export const INDIGO_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026'
+    validTill: '31 Dec 2026'
   },
   {
     id: 'coupon-2',
@@ -54,7 +54,7 @@ export const INDIGO_COUPONS: Coupon[] = [
     code: 'FLYMORE',
     verified: 'Verified',
     userType: 'Existing Users',
-    validTill: '30 Nov 2026'
+    validTill: '31 Dec 2026'
   },
   {
     id: 'coupon-3',
@@ -74,7 +74,7 @@ export const INDIGO_COUPONS: Coupon[] = [
     code: 'GOSTAY',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026'
+    validTill: '31 Dec 2026'
   },
   {
     id: 'coupon-4',
@@ -94,7 +94,7 @@ export const INDIGO_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026'
+    validTill: '31 Dec 2026'
   },
   {
     id: 'coupon-5',
@@ -114,7 +114,7 @@ export const INDIGO_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026'
+    validTill: '31 Dec 2026'
   },
   {
     id: 'coupon-6',
@@ -134,7 +134,7 @@ export const INDIGO_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'Students Only',
-    validTill: '30 Nov 2026'
+    validTill: '31 Dec 2026'
   },
   {
     id: 'coupon-7',
@@ -154,7 +154,7 @@ export const INDIGO_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'AU Bank Card Holders',
-    validTill: '30 Nov 2026'
+    validTill: '31 Dec 2026'
   },
   {
     id: 'coupon-8',
@@ -174,7 +174,7 @@ export const INDIGO_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'IDFC Bank Card Holders',
-    validTill: '30 Nov 2026'
+    validTill: '31 Dec 2026'
   },
   {
     id: 'coupon-9',
@@ -194,7 +194,7 @@ export const INDIGO_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'Senior Citizens',
-    validTill: '30 Nov 2026'
+    validTill: '31 Dec 2026'
   },
   {
     id: 'coupon-10',
@@ -214,7 +214,7 @@ export const INDIGO_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'Existing Users',
-    validTill: '30 Nov 2026'
+    validTill: '31 Dec 2026'
   },
   {
     id: 'coupon-11',
@@ -234,7 +234,7 @@ export const INDIGO_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'Existing Users',
-    validTill: '30 Nov 2026'
+    validTill: '31 Dec 2026'
   },
   {
     id: 'coupon-12',
@@ -254,7 +254,7 @@ export const INDIGO_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026'
+    validTill: '31 Dec 2026'
   },
   {
     id: 'coupon-13',
@@ -274,7 +274,7 @@ export const INDIGO_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026'
+    validTill: '31 Dec 2026'
   },
   {
     id: 'coupon-14',
@@ -294,7 +294,7 @@ export const INDIGO_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'Defence Personnel',
-    validTill: '30 Nov 2026'
+    validTill: '31 Dec 2026'
   },
   {
     id: 'coupon-15',
@@ -314,7 +314,7 @@ export const INDIGO_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'Existing Users',
-    validTill: '30 Nov 2026'
+    validTill: '31 Dec 2026'
   },
   {
     id: 'coupon-16',
@@ -334,6 +334,6 @@ export const INDIGO_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026'
+    validTill: '31 Dec 2026'
   }
 ];

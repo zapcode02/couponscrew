@@ -34,7 +34,7 @@ export const BOOKING_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026'
+    validTill: '31 Dec 2026'
   },
   {
     id: 'coupon-2',
@@ -354,7 +354,7 @@ export const BOOKING_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'Genius Members',
-    validTill: '30 Nov 2026'
+    validTill: '31 Dec 2026'
   },
   {
     id: 'coupon-18',
