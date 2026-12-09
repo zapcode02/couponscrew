@@ -22,7 +22,7 @@ import { Coupon, VAYBROX_COUPONS } from './vaybroxCoupons';
 
 export type { Coupon };
 
-const AFFILIATE_URL = 'https://www.couponscrew.com/stores/vaybrox-coupon-code';
+const AFFILIATE_URL = 'https://www.vaybrox.com';
 
 export default function VaybroxStore() {
   const [copiedCode, setCopiedCode] = useState<string | null>(null);
@@ -256,13 +256,25 @@ export default function VaybroxStore() {
                         </div>
 
                         <div className="lg:w-64 w-full border-t lg:border-t-0 lg:border-l border-dashed border-slate-300 p-4 sm:p-5 lg:p-6 flex flex-col justify-center items-center lg:items-stretch bg-transparent gap-3">
-                          
                           <button
                             onClick={() => (coupon.code ? handleCopyCode(coupon) : handleGetDeal())}
                             className={`w-full h-11 sm:h-12 rounded-2xl font-bold text-sm sm:text-base transition-all shadow-sm ${isCopied ? 'bg-green-600 text-white' : 'bg-[#FF5722] hover:bg-[#E64A19] text-white'}`}
                           >
                             {isCopied ? 'Copied!' : 'Get Deal'}
                           </button>
+                          {coupon.code && (
+                            <div className="w-full border-2 border-dashed border-[#5B4FBE]/40 bg-[#5B4FBE]/5 rounded-2xl py-3 px-4 flex items-center justify-between shadow-sm">
+                              <span className="font-mono font-black text-base sm:text-lg tracking-wider text-[#0B1A30]">
+                                {coupon.code}
+                              </span>
+                              <button
+                                onClick={() => handleCopyCode(coupon)}
+                                className="text-xs sm:text-sm font-bold text-[#5B4FBE] hover:underline flex items-center gap-1 bg-white px-2.5 py-1 rounded-lg border border-[#5B4FBE]/20 shadow-xs"
+                              >
+                                {isCopied ? 'Copied!' : 'Copy'}
+                              </button>
+                            </div>
+                          )}
                         </div>
                       </div>
                     </div>
@@ -299,7 +311,7 @@ export default function VaybroxStore() {
               </p>
               <div className="text-gray-600 font-normal leading-relaxed space-y-6">
                 <p>
-                  A Vaybrox coupon code is a promo code you apply at checkout to get a flat percentage off your order. Use code SAVE10 for 10% off sitewide on eligible products. Browse our verified Vaybrox offers to find the best deals on refurbished phones and electronics.
+                  A Vaybrox coupon code is a promo code you apply at checkout to get a flat percentage off your order. Use code VAYBROX199 for 10% off sitewide on eligible products. Browse our verified Vaybrox offers to find the best deals on refurbished phones and electronics.
                 </p>
 
                 <div className="space-y-4 text-slate-700">
