@@ -3,8 +3,8 @@ import { Suspense } from 'react'
 import QntSportStore from './_components/QntSportStore'
 import { QNT_SPORT_COUPONS } from './_components/qntSportCoupons'
 
-const TITLE = 'QNT Sport Coupon Code: Up to 55% Off Supplements | Dec 2026'
-const DESCRIPTION = 'QNT Sport Coupon Code saves 55% on selected supplements and 24% off Iso Ripped Whey Kulfi. Use a verified QNT Sport Discount Code in Dec 2026.'
+const TITLE = 'QNT Sport Coupon Code: Get 29.08% Off + Extra 7% Off | Dec 2026'
+const DESCRIPTION = 'Save 29.08% with a QNT Sport Coupon Code on Nitrapure Whey Protein, then use Crew7 for an extra 7% off. Verified QNT Sport Discount Code | Dec 2026.'
 
 export const metadata: Metadata = {
   metadataBase: new URL('https://www.couponscrew.com'),
@@ -80,74 +80,42 @@ const schema = {
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the best QNT Sport coupon code right now?",
+      "name": "What is the QNT Sport coupon code on this page?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "As of December 2026, SAVE10 gives 10% off sitewide — that's the best available code right now. Check this page regularly as we update QNT Sport promo codes whenever new offers go live."
+        "text": "It is Crew7, which gives 7% off every product on QNT's online store through CouponsCrew."
       }
     },
     {
       "@type": "Question",
-      "name": "How do I apply a QNT Sport coupon code?",
+      "name": "Can I use Crew7 on Flipkart or HealthKart?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Add your chosen products to the cart on qntsport.in, proceed to checkout, and enter the coupon code in the promo/discount code field before completing payment. The discount will be applied to your order total."
+        "text": "Crew7 is for QNT's own checkout. Marketplaces have their own prices and offers, so compare the final price there."
       }
     },
     {
       "@type": "Question",
-      "name": "Does QNT Sport offer free shipping?",
+      "name": "Does QNT sell in India officially?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Shipping policy details may vary. Check qntsport.in for the latest information on delivery charges and free shipping thresholds."
+        "text": "Yes. HealthKart lists QNT Sport India Private Limited as the seller, and QNT also has its own India store."
       }
     },
     {
       "@type": "Question",
-      "name": "Is there a QNT Sport promo code right now?",
+      "name": "Why does a QNT code from another site fail?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No public code was showing on qntsport.in when we checked on 5 December 2026. The site was offering product markdowns and Q coins instead. Check this page for new codes."
+        "text": "Codes are often tied to a specific store, a creator or a time window. The Belgian and India stores appear as separate listings on coupon trackers, so a code from one list may not work on the other."
       }
     },
     {
       "@type": "Question",
-      "name": "Is qntsport.in the official QNT website in India?",
+      "name": "Can I return QNT products?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. qntsport.in describes itself as the official Indian portal for QNT and is run by QNT Sport India, based in Gurugram."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "What's the difference between QNT Prime Whey and ISO Ripped?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Prime Whey is a blend of whey concentrate, isolate and hydrolysate with 25g protein per serving. ISO Ripped is 100% whey isolate with 32g protein per 40g serving."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Is QNT cheaper on Flipkart or the official site?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "It depends on the product and day. Compare cost per serving, not the discount percentage, and include any multi-buy offer or Q coins."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can I return QNT protein?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "It depends on where you buy. Some QNT Flipkart listings don't allow returns, while a HealthKart QNT combo showed a 7-day return policy. Check the policy on your listing before ordering."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "How do I know if QNT whey is original?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Check that the FSSAI number 10017011004512 is printed on the pack, buy from QNT's own store or listings, and inspect the seal and batch details."
+        "text": "It depends on where you buy. The HealthKart listings I checked show a 7-day return policy, while the Flipkart and Apollo listings show no returns."
       }
     }
   ]

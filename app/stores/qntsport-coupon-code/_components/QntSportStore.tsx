@@ -20,7 +20,7 @@ import { Coupon, QNT_SPORT_COUPONS } from './qntSportCoupons';
 
 export type { Coupon };
 
-const AFFILIATE_URL = 'https://www.qntsport.in/';
+const AFFILIATE_URL = 'https://www.qntsport.in/?utm_campaign=external_partnership&utm_medium=referral&utm_source=couponscrew';
 
 export default function QntSportStore() {
   const [copiedCode, setCopiedCode] = useState<string | null>(null);
@@ -104,8 +104,8 @@ export default function QntSportStore() {
                     <h1 className="text-3xl font-black text-[#1A1A2E] tracking-tight">QNT Sport Coupon Codes</h1>
                   </div>
                   <p className="text-sm md:text-base leading-relaxed text-[#4A4A6A]">
-                    Buying protein and supplements regularly adds up fast, and that's where a QNT Sport Coupon Code helps. Right now you can knock up to 55% off QNT's sports nutrition range. The standout is Creatine Monohydrate Powder at 54.5% off, while a few other selected supplements go as low as 54.56% off. Whey protein, pre-workout blends, wellness tablets and bundle packs are also part of the sale, and eligible orders earn Q Coins you can use later. Every code on this page was checked in November 2026. Looking for a QNT Sport Discount Code? Browse the offers below, pick the one that fits your cart, and apply it at checkout.
-                  </p>
+  Power up your fitness routine with a <strong>QNT Sport Coupon Code</strong> and enjoy <strong>savings of up to 29.08% on Nitrapure Whey Protein</strong>, plus <strong>24.99% off Prime Whey Triple Blend</strong> and <strong>24.38% off ISO Ripped Whey Isolate Protein</strong>. For even bigger savings, apply the <strong>Crew7</strong> coupon code to get an <strong>extra 7% off on every product</strong>. These verified offers are regularly updated for Dec 2026, making it easy to save on whey protein, workout nutrition, and recovery supplements with a trusted <strong>QNT Sport Discount Code</strong>.
+</p>
                 </div>
               </div>
 
@@ -139,10 +139,10 @@ export default function QntSportStore() {
               href={AFFILIATE_URL}
               target="_blank"
               rel="noopener noreferrer nofollow sponsored"
-              className="hidden lg:flex lg:col-span-5 relative overflow-hidden rounded-3xl shadow-sm h-full aspect-[770/563] bg-[#5B4FBE]/5 items-center justify-center p-8"
+              className="hidden lg:flex lg:col-span-5 relative overflow-hidden rounded-3xl shadow-sm h-full aspect-[770/563] bg-[#5B4FBE]/5 items-center justify-center"
             >
               <img
-                src="https://res.cloudinary.com/dqjlffxja/image/upload/v1796484509/qnt-sports-logo_rfvhro.webp"
+                src="https://res.cloudinary.com/dqjlffxja/image/upload/v1797078526/qntsport-promo-code_fuiihn.webp"
                 alt="QNT Sport Offers"
                 className="object-contain w-full h-full"
               />
@@ -254,13 +254,20 @@ export default function QntSportStore() {
                         </div>
 
                         <div className="lg:w-64 w-full border-t lg:border-t-0 lg:border-l border-dashed border-slate-300 p-4 sm:p-5 lg:p-6 flex flex-col justify-center items-center lg:items-stretch bg-transparent gap-3">
-                         
                           <button
                             onClick={() => (coupon.code ? handleCopyCode(coupon) : handleGetDeal())}
                             className={`w-full h-11 sm:h-12 rounded-2xl font-bold text-sm sm:text-base transition-all shadow-sm ${isCopied ? 'bg-green-600 text-white' : 'bg-[#FF5722] hover:bg-[#E64A19] text-white'}`}
                           >
                             {isCopied ? 'Copied!' : 'Get Deal'}
                           </button>
+                          {coupon.code && (
+                            <div className="w-full border-2 border-dashed border-[#5B4FBE]/40 bg-[#5B4FBE]/5 rounded-2xl py-3 px-4 flex items-center justify-between shadow-sm">
+                              <span className="font-mono font-black text-base sm:text-lg tracking-wider text-[#0B1A30]">{coupon.code}</span>
+                              <button onClick={() => handleCopyCode(coupon)} className="text-xs sm:text-sm font-bold text-[#5B4FBE] hover:underline flex items-center gap-1 bg-white px-2.5 py-1 rounded-lg border border-[#5B4FBE]/20 shadow-xs">
+                                {isCopied ? 'Copied!' : 'Copy'}
+                              </button>
+                            </div>
+                          )}
                         </div>
                       </div>
                     </div>
@@ -271,90 +278,77 @@ export default function QntSportStore() {
           </main>
 
           <aside className="w-full lg:w-80 flex-shrink-0 self-start space-y-6 order-2">
+            
             <div className="bg-white border border-[#E8E8F0] rounded-3xl p-6 shadow-xs text-left max-w-3xl mx-auto my-6">
   <h3 className="font-extrabold text-[#1A1A2E] text-lg mb-4 tracking-tight border-b border-[#E8E8F0] pb-3 select-none">
-    How to Use a QNT Sport Discount Code
+    How to Use the QNT Sport Coupon Code Crew7
   </h3>
 
-  <ol className="space-y-3.5 text-xs font-semibold text-[#4A4A6A] list-decimal list-inside">
+  <ol className="space-y-3.5 text-xs font-semibold text-[#4A4A6A] list-decimal list-inside mb-4">
     <li className="leading-relaxed">
       <span className="text-[#2C2C40]">
-        Go to qntsport.in and sign in or create an account, so Q coins are credited to you.
+        Open the QNT India online store and add your products to the cart.
       </span>
     </li>
     <li className="leading-relaxed">
       <span className="text-[#2C2C40]">
-        Add products to your cart. Check the size, flavour and number of servings.
+        Go to the cart or checkout page and find the coupon or promo code box.
       </span>
     </li>
     <li className="leading-relaxed">
       <span className="text-[#2C2C40]">
-        Open the cart and find the coupon or discount code field.
+        Type Crew7 and apply it.
       </span>
     </li>
     <li className="leading-relaxed">
       <span className="text-[#2C2C40]">
-        Enter the code and apply it, then check the discount appears in the total.
+        Check that the 7% discount appears in the order summary.
       </span>
     </li>
     <li className="leading-relaxed">
       <span className="text-[#2C2C40]">
-        If you have Q coins, see whether they can be applied, and whether they combine with the code.
-      </span>
-    </li>
-    <li className="leading-relaxed">
-      <span className="text-[#2C2C40]">
-        Choose your payment method and place the order.
+        Complete your payment.
       </span>
     </li>
   </ol>
 
-  <p className="mt-4 pt-3.5 border-t border-[#E8E8F0] text-xs font-semibold text-[#2C2C40] leading-relaxed">
-    If a QNT Sport coupon code fails, the usual reasons are: it's expired, it's for a different product range, your cart is below the minimum, or the product's markdown already excludes further codes.
+  <p className="pt-3.5 border-t border-[#E8E8F0] text-xs font-semibold text-[#2C2C40] leading-relaxed">
+    Generally only one promo code works per order, so if you have another code, compare the two before you apply either. Confirm the 7% line is in the order summary before you pay, and do not assume it applied.
   </p>
 </div>
 
+
 <div className="bg-white border border-[#E8E8F0] rounded-3xl p-6 shadow-xs text-left max-w-3xl mx-auto my-6">
   <h3 className="font-extrabold text-[#1A1A2E] text-lg mb-4 tracking-tight border-b border-[#E8E8F0] pb-3 select-none">
-    How to Check Your QNT Product Is Genuine
+    Check These Before You Buy Discounted Supplements
   </h3>
-
-  <p className="text-xs font-semibold text-[#2C2C40] leading-relaxed mb-4">
-    Fake supplements are a concern for Indian buyers. A simple check for QNT:
-  </p>
 
   <ul className="space-y-3.5 text-xs font-semibold text-[#4A4A6A] list-disc list-inside">
     <li className="leading-relaxed">
+      <span className="font-extrabold text-[#1A1A2E]">Expiry date:</span>{" "}
       <span className="text-[#2C2C40]">
-        Match the FSSAI number. QNT's licence number, shown on qntsport.in, is 10017011004512. The same number appears on QNT's Flipkart listings; it should also be on your tub.
+        Check it on the pack. One Apollo listing showed a June 2027 expiry, and a Flipkart listing gave a 24-month shelf life.
       </span>
     </li>
     <li className="leading-relaxed">
+      <span className="font-extrabold text-[#1A1A2E]">Seller:</span>{" "}
       <span className="text-[#2C2C40]">
-        Buy from QNT's own stores on marketplaces, not unknown resellers offering prices far below the official site.
+        Buy from QNT's own store or a seller named as QNT Sport India, not an unnamed third party.
       </span>
     </li>
     <li className="leading-relaxed">
+      <span className="font-extrabold text-[#1A1A2E]">Country of origin:</span>{" "}
       <span className="text-[#2C2C40]">
-        Check the seal, batch number and expiry before opening.
+        Listings differ. HealthKart and Flipkart show India for some products, and Apollo and 1mg show Belgium. Read the label on your pack.
       </span>
     </li>
     <li className="leading-relaxed">
+      <span className="font-extrabold text-[#1A1A2E]">Your health:</span>{" "}
       <span className="text-[#2C2C40]">
-        Contact QNT if unsure at +91 9711 879 978 or info@qntsport.in.
+        This page is not medical advice. If you have a medical condition or take medication, ask your doctor before starting a supplement.
       </span>
     </li>
   </ul>
-</div>
-
-<div className="bg-white border border-[#E8E8F0] rounded-3xl p-6 shadow-xs text-left max-w-3xl mx-auto my-6">
-  <h3 className="font-extrabold text-[#1A1A2E] text-lg mb-4 tracking-tight border-b border-[#E8E8F0] pb-3 select-none">
-    Before You Buy: A Quick Health Note
-  </h3>
-
-  <p className="text-xs font-semibold text-[#2C2C40] leading-relaxed">
-    Protein powders, creatine and pre-workouts are supplements, not medicine. This page covers prices and offers, not nutrition or medical advice. Pre-workouts usually contain stimulants, so read the label. If you have a medical condition, take medication, are pregnant, or are buying for a teenager, check with a doctor or registered dietitian first, and follow the serving directions on the pack.
-  </p>
 </div>
 
 
@@ -374,298 +368,371 @@ export default function QntSportStore() {
         
         {/* Main Title - Top Heading in H2 */}
         <h2 className="text-3xl font-black text-black mb-10 leading-tight italic">
-          QNT Sport Promo Code: Offers on Whey, Isolate and Pre-Workout in India
+          QNT Sport Coupon Code: Use Crew7 for 7% Off Every Product
         </h2>
+
+        <div className="overflow-x-auto my-8">
+  <table className="w-full text-left border-collapse bg-white rounded-2xl shadow-sm overflow-hidden min-w-[680px]">
+    <thead>
+      <tr className="bg-[#5B4FBE] text-white">
+        <th className="p-4 font-bold text-sm">Product &amp; Pack</th>
+        <th className="p-4 font-bold text-sm whitespace-nowrap">Offer Price</th>
+        <th className="p-4 font-bold text-sm whitespace-nowrap">Coupon Code</th>
+        <th className="p-4 font-bold text-sm">Offer Highlights</th>
+      </tr>
+    </thead>
+    <tbody className="divide-y divide-gray-100 text-sm text-gray-700">
+      <tr>
+        <td className="p-4 font-semibold text-gray-900">ISO Ripped Whey Isolate (Strawberry Banana, 2 KG)</td>
+        <td className="p-4 font-bold text-[#FF9900] whitespace-nowrap">
+          ₹9,300.50 <span className="text-xs font-semibold text-gray-400 line-through ml-1">₹12,299</span>
+        </td>
+        <td className="p-4 whitespace-nowrap">
+          <span className="inline-block px-2.5 py-1 rounded-md text-xs font-extrabold tracking-wide bg-[#F3F0FF] text-[#5B4FBE]">
+            Crew7
+          </span>
+        </td>
+        <td className="p-4 text-gray-600">Save 24.38% + 246 Q Coins + extra 7% off</td>
+      </tr>
+      <tr className="bg-gray-50/50">
+        <td className="p-4 font-semibold text-gray-900">Prime Whey Triple Blend Isolate (Kesar Kaju Pista, 4 KG)</td>
+        <td className="p-4 font-bold text-[#FF9900] whitespace-nowrap">
+          ₹13,801.09 <span className="text-xs font-semibold text-gray-400 line-through ml-1">₹18,399</span>
+        </td>
+        <td className="p-4 whitespace-nowrap">
+          <span className="inline-block px-2.5 py-1 rounded-md text-xs font-extrabold tracking-wide bg-[#F3F0FF] text-[#5B4FBE]">
+            Crew7
+          </span>
+        </td>
+        <td className="p-4 text-gray-600">Save 24.99% + extra 7% off for gym &amp; long-term needs</td>
+      </tr>
+      <tr>
+        <td className="p-4 font-semibold text-gray-900">Prime Whey Triple Blend Isolate (Coffee, 2 KG)</td>
+        <td className="p-4 font-bold text-[#FF9900] whitespace-nowrap">
+          ₹7,700.60 <span className="text-xs font-semibold text-gray-400 line-through ml-1">₹9,399</span>
+        </td>
+        <td className="p-4 whitespace-nowrap">
+          <span className="inline-block px-2.5 py-1 rounded-md text-xs font-extrabold tracking-wide bg-[#F3F0FF] text-[#5B4FBE]">
+            Crew7
+          </span>
+        </td>
+        <td className="p-4 text-gray-600">Save 18.07% + extra 7% off for post-workout recovery</td>
+      </tr>
+      <tr className="bg-gray-50/50">
+        <td className="p-4 font-semibold text-gray-900">Prime Whey Triple Blend Isolate (Hazelnut Coffee, 2 KG)</td>
+        <td className="p-4 font-bold text-[#FF9900] whitespace-nowrap">
+          ₹7,300.20 <span className="text-xs font-semibold text-gray-400 line-through ml-1">₹9,399</span>
+        </td>
+        <td className="p-4 whitespace-nowrap">
+          <span className="inline-block px-2.5 py-1 rounded-md text-xs font-extrabold tracking-wide bg-[#F3F0FF] text-[#5B4FBE]">
+            Crew7
+          </span>
+        </td>
+        <td className="p-4 text-gray-600">Save 22.33% + 188 Q Coins + extra 7% off</td>
+      </tr>
+      <tr>
+        <td className="p-4 font-semibold text-gray-900">Nitrapure Whey Protein (Choco-Badam, 1 KG)</td>
+        <td className="p-4 font-bold text-[#FF9900] whitespace-nowrap">
+          ₹3,899.89 <span className="text-xs font-semibold text-gray-400 line-through ml-1">₹5,499</span>
+        </td>
+        <td className="p-4 whitespace-nowrap">
+          <span className="inline-block px-2.5 py-1 rounded-md text-xs font-extrabold tracking-wide bg-[#F3F0FF] text-[#5B4FBE]">
+            Crew7
+          </span>
+        </td>
+        <td className="p-4 text-gray-600">Save 29.08% + 102 Q Coins + extra 7% off</td>
+      </tr>
+      <tr className="bg-gray-50/50">
+        <td className="p-4 font-semibold text-gray-900">Prime Whey + Pump Combo (Kesar Kaju Pista + Orange, 2 KG + 450 ML)</td>
+        <td className="p-4 font-bold text-[#FF9900] whitespace-nowrap">
+          ₹7,899.71 <span className="text-xs font-semibold text-gray-400 line-through ml-1">₹9,948</span>
+        </td>
+        <td className="p-4 whitespace-nowrap">
+          <span className="inline-block px-2.5 py-1 rounded-md text-xs font-extrabold tracking-wide bg-[#F3F0FF] text-[#5B4FBE]">
+            Crew7
+          </span>
+        </td>
+        <td className="p-4 text-gray-600">Save 20.59% + 199 Q Coins + extra 7% off</td>
+      </tr>
+      <tr>
+        <td className="p-4 font-semibold text-gray-900">Prime Whey Triple Blend Isolate (Coffee, 4 KG)</td>
+        <td className="p-4 font-bold text-[#FF9900] whitespace-nowrap">
+          ₹13,801.09 <span className="text-xs font-semibold text-gray-400 line-through ml-1">₹18,399</span>
+        </td>
+        <td className="p-4 whitespace-nowrap">
+          <span className="inline-block px-2.5 py-1 rounded-md text-xs font-extrabold tracking-wide bg-[#F3F0FF] text-[#5B4FBE]">
+            Crew7
+          </span>
+        </td>
+        <td className="p-4 text-gray-600">Save 24.99% + 368 Q Coins + extra 7% off</td>
+      </tr>
+      <tr className="bg-gray-50/50">
+        <td className="p-4 font-semibold text-gray-900">Prime Whey Triple Blend Isolate (Irish Chocolate, 1 KG)</td>
+        <td className="p-4 font-bold text-[#FF9900] whitespace-nowrap">
+          ₹3,850.24 <span className="text-xs font-semibold text-gray-400 line-through ml-1">₹4,799</span>
+        </td>
+        <td className="p-4 whitespace-nowrap">
+          <span className="inline-block px-2.5 py-1 rounded-md text-xs font-extrabold tracking-wide bg-[#F3F0FF] text-[#5B4FBE]">
+            Crew7
+          </span>
+        </td>
+        <td className="p-4 text-gray-600">Save 19.77% + 96 Q Coins + extra 7% off</td>
+      </tr>
+      <tr>
+        <td className="p-4 font-semibold text-gray-900">Prime Whey (Kesar Kaju Pista, 500 G)</td>
+        <td className="p-4 font-bold text-[#FF9900] whitespace-nowrap">
+          ₹1,875.25 <span className="text-xs font-semibold text-gray-400 line-through ml-1">₹2,499</span>
+        </td>
+        <td className="p-4 whitespace-nowrap">
+          <span className="inline-block px-2.5 py-1 rounded-md text-xs font-extrabold tracking-wide bg-[#F3F0FF] text-[#5B4FBE]">
+            Crew7
+          </span>
+        </td>
+        <td className="p-4 text-gray-600">Save 24.96% + 50 Q Coins + extra 7% off</td>
+      </tr>
+      <tr className="bg-gray-50/50">
+        <td className="p-4 font-semibold text-gray-900">Prime Whey Coffee (500 G)</td>
+        <td className="p-4 font-bold text-[#FF9900] whitespace-nowrap">
+          ₹2,049.47 <span className="text-xs font-semibold text-gray-400 line-through ml-1">₹2,199</span>
+        </td>
+        <td className="p-4 whitespace-nowrap">
+          <span className="inline-block px-2.5 py-1 rounded-md text-xs font-extrabold tracking-wide bg-[#F3F0FF] text-[#5B4FBE]">
+            Crew7
+          </span>
+        </td>
+        <td className="p-4 text-gray-600">Save 6.8% limited-time deal + 44 Q Coins + extra 7% off</td>
+      </tr>
+      <tr>
+        <td className="p-4 font-semibold text-gray-900">ISO Ripped Whey Isolate (Kesar Malai Kulfi, 2 KG)</td>
+        <td className="p-4 font-bold text-[#FF9900] whitespace-nowrap">
+          ₹9,300.50 <span className="text-xs font-semibold text-gray-400 line-through ml-1">₹12,299</span>
+        </td>
+        <td className="p-4 whitespace-nowrap">
+          <span className="inline-block px-2.5 py-1 rounded-md text-xs font-extrabold tracking-wide bg-[#F3F0FF] text-[#5B4FBE]">
+            Crew7
+          </span>
+        </td>
+        <td className="p-4 text-gray-600">Save 24.38% + 246 Q Coins + extra 7% off</td>
+      </tr>
+      <tr className="bg-gray-50/50">
+        <td className="p-4 font-semibold text-gray-900">Prime Whey + Pump Combo (Irish Chocolate + Peach, 2 KG + 450 ML)</td>
+        <td className="p-4 font-bold text-[#FF9900] whitespace-nowrap">
+          ₹8,300.61 <span className="text-xs font-semibold text-gray-400 line-through ml-1">₹9,948</span>
+        </td>
+        <td className="p-4 whitespace-nowrap">
+          <span className="inline-block px-2.5 py-1 rounded-md text-xs font-extrabold tracking-wide bg-[#F3F0FF] text-[#5B4FBE]">
+            Crew7
+          </span>
+        </td>
+        <td className="p-4 text-gray-600">Save 16.56% + 199 Q Coins + extra 7% off</td>
+      </tr>
+      <tr>
+        <td className="p-4 font-semibold text-gray-900">Prime Whey + Pump Combo (Hazelnut Coffee + Peach, 2 KG + 450 ML)</td>
+        <td className="p-4 font-bold text-[#FF9900] whitespace-nowrap">
+          ₹7,899.71 <span className="text-xs font-semibold text-gray-400 line-through ml-1">₹9,948</span>
+        </td>
+        <td className="p-4 whitespace-nowrap">
+          <span className="inline-block px-2.5 py-1 rounded-md text-xs font-extrabold tracking-wide bg-[#F3F0FF] text-[#5B4FBE]">
+            Crew7
+          </span>
+        </td>
+        <td className="p-4 text-gray-600">Save 20.59% + 199 Q Coins + extra 7% off</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
 
         <div className="text-gray-600 font-normal leading-relaxed space-y-6">
           <p>
-            A QNT Sport promo code is a discount code for qntsport.in, QNT&apos;s official Indian website, that lowers the price of protein powders, pre-workouts and other supplements at checkout. When we checked in December 2026, the site wasn&apos;t showing a public code; savings came from heavy product-level markdowns and Q coins earned on orders. Comparing price per serving across channels saves more than any code.
+            The qntsport coupon code Crew7 gives you 7% off every product on CouponsCrew&apos;s offer. Enter it in the coupon box at checkout on QNT&apos;s online store, and check that the 7% shows in your order summary before you pay. QNT is a Belgian sports nutrition brand that sells whey protein and other supplements in India, and its discounts come from several places, so it helps to know which one you are using.
           </p>
-
-          <p>
-            Last checked: 5 December 2026.
-          </p>
-
-          <div className="my-12 overflow-hidden rounded-[24px] border-2 border-gray-100 bg-white shadow-sm">
-  <div className="overflow-x-auto">
-    <table className="w-full text-left border-collapse min-w-[850px]">
-      <thead>
-        <tr className="bg-[#5B4FBE]">
-          <th className="p-5 text-[15px] font-black text-white uppercase tracking-wider">Offer</th>
-          <th className="p-5 text-[15px] font-black text-white uppercase tracking-wider">Discount</th>
-          <th className="p-5 text-[15px] font-black text-white uppercase tracking-wider">Eligibility</th>
-          <th className="p-5 text-[15px] font-black text-white uppercase tracking-wider">Key Conditions</th>
-          <th className="p-5 text-[15px] font-black text-white uppercase tracking-wider">Applicable On</th>
-        </tr>
-      </thead>
-      <tbody className="text-gray-600 font-bold text-[14px]">
-        <tr className="border-b border-gray-200 hover:bg-gray-50/50 transition-colors">
-          <td className="p-5 text-black font-black align-middle">Hydravol & Creatine Deal</td>
-          <td className="p-5 text-[#5B4FBE] font-black align-middle whitespace-nowrap">Flat 55% OFF</td>
-          <td className="p-5 text-gray-500 align-middle whitespace-nowrap">All Users</td>
-          <td className="p-5 text-gray-500 align-middle">Limited time; while stocks last</td>
-          <td className="p-5 text-gray-500 align-middle">Hydravol Pre Workout & Creatine Monohydrate</td>
-        </tr>
-        <tr className="border-b border-gray-200 hover:bg-gray-50/50 transition-colors">
-          <td className="p-5 text-black font-black align-middle">Storewide Nutrition Sale</td>
-          <td className="p-5 text-[#5B4FBE] font-black align-middle whitespace-nowrap">Up to 55% OFF</td>
-          <td className="p-5 text-gray-500 align-middle whitespace-nowrap">All Users</td>
-          <td className="p-5 text-gray-500 align-middle">Limited time; select sports nutrition items</td>
-          <td className="p-5 text-gray-500 align-middle">Popular QNT Sport nutrition products storewide</td>
-        </tr>
-        <tr className="border-b border-gray-200 hover:bg-gray-50/50 transition-colors">
-          <td className="p-5 text-black font-black align-middle">Calcium Magnesium D3 Referral</td>
-          <td className="p-5 text-[#5B4FBE] font-black align-middle whitespace-nowrap">Flat 52% OFF</td>
-          <td className="p-5 text-gray-500 align-middle whitespace-nowrap">Referral Users</td>
-          <td className="p-5 text-gray-500 align-middle">Apply referral code; limited time</td>
-          <td className="p-5 text-gray-500 align-middle">Calcium Magnesium D3 supplement</td>
-        </tr>
-        <tr className="border-b border-gray-200 hover:bg-gray-50/50 transition-colors">
-          <td className="p-5 text-black font-black align-middle">Liver Cleanser Referral</td>
-          <td className="p-5 text-[#5B4FBE] font-black align-middle whitespace-nowrap">Flat 45% OFF</td>
-          <td className="p-5 text-gray-500 align-middle whitespace-nowrap">Referral Users</td>
-          <td className="p-5 text-gray-500 align-middle">Apply referral code; limited time</td>
-          <td className="p-5 text-gray-500 align-middle">Liver Cleanser wellness supplement</td>
-        </tr>
-        <tr className="border-b border-gray-200 hover:bg-gray-50/50 transition-colors">
-          <td className="p-5 text-black font-black align-middle">Nutrition Combo Deal</td>
-          <td className="p-5 text-[#5B4FBE] font-black align-middle whitespace-nowrap">Flat 43% OFF</td>
-          <td className="p-5 text-gray-500 align-middle whitespace-nowrap">All Users</td>
-          <td className="p-5 text-gray-500 align-middle">Bundle discount; while stocks last</td>
-          <td className="p-5 text-gray-500 align-middle">QNT Sport Nutrition Combo pack</td>
-        </tr>
-        <tr className="border-b border-gray-200 hover:bg-gray-50/50 transition-colors">
-          <td className="p-5 text-black font-black align-middle">Nitrapure Whey Discount</td>
-          <td className="p-5 text-[#5B4FBE] font-black align-middle whitespace-nowrap">Flat 28% OFF</td>
-          <td className="p-5 text-gray-500 align-middle whitespace-nowrap">All Users</td>
-          <td className="p-5 text-gray-500 align-middle">Apply discount code; limited time</td>
-          <td className="p-5 text-gray-500 align-middle">Nitrapure Whey protein</td>
-        </tr>
-        <tr className="border-b border-gray-200 hover:bg-gray-50/50 transition-colors">
-          <td className="p-5 text-black font-black align-middle">Iso Ripped Whey Isolate</td>
-          <td className="p-5 text-[#5B4FBE] font-black align-middle whitespace-nowrap">Flat 24% OFF</td>
-          <td className="p-5 text-gray-500 align-middle whitespace-nowrap">All Users</td>
-          <td className="p-5 text-gray-500 align-middle">Limited time; select flavors</td>
-          <td className="p-5 text-gray-500 align-middle">Iso Ripped Whey Isolate & Kesar Malai Kulfi</td>
-        </tr>
-        <tr className="border-b border-gray-200 hover:bg-gray-50/50 transition-colors">
-          <td className="p-5 text-black font-black align-middle">Prime Whey Flavors</td>
-          <td className="p-5 text-[#5B4FBE] font-black align-middle whitespace-nowrap">Flat 22% OFF</td>
-          <td className="p-5 text-gray-500 align-middle whitespace-nowrap">All Users</td>
-          <td className="p-5 text-gray-500 align-middle">Apply code/voucher; select flavors</td>
-          <td className="p-5 text-gray-500 align-middle">Prime Whey Kesar Kaju Pista & Double Chocolate</td>
-        </tr>
-        <tr className="hover:bg-gray-50/50 transition-colors">
-          <td className="p-5 text-black font-black align-middle">Prime Whey Coffee</td>
-          <td className="p-5 text-[#5B4FBE] font-black align-middle whitespace-nowrap">Flat 18% OFF</td>
-          <td className="p-5 text-gray-500 align-middle whitespace-nowrap">All Users</td>
-          <td className="p-5 text-gray-500 align-middle">Apply promo code; limited time</td>
-          <td className="p-5 text-gray-500 align-middle">Prime Whey Coffee flavor</td>
-        </tr>
-      </tbody>
-    </table>
-  </div>
-</div>
 
           <div>
             <div className="space-y-4 text-slate-700">
               <h3 className="text-xl font-black text-[#5B4FBE] mb-4">
-                What Is QNT Sport?
-              </h3>
-
-              <p>
-                QNT (Quality Nutrition Technology) is a sports nutrition brand that describes itself as European and sold in over 60 countries. Its Indian arm, QNT Sport India Private Limited, is based in Gurugram and runs qntsport.in. People often search for it as &quot;qntsports&quot;; the official address is qntsport.in.
-              </p>
-
-              <p>
-                The range covers whey and isolate protein, mass gainers, pre-workout, post-workout and combos, with lines such as Prime Whey, ISO Ripped, Nitrapure and Hydravol.
-              </p>
-
-              <hr className="my-6 border-slate-200" />
-
-              <h3 className="text-xl font-black text-[#5B4FBE] mb-4">
-                Current QNT Sport Offers
+                QNT Sport Discount Code at a Glance
               </h3>
 
               <div className="overflow-x-auto my-8">
                 <table className="w-full text-left border-collapse bg-white rounded-2xl shadow-sm overflow-hidden">
                   <thead>
                     <tr className="bg-[#5B4FBE] text-white">
-                      <th className="p-4 font-bold">Offer type</th>
-                      <th className="p-4 font-bold">What we saw</th>
+                      <th className="p-4 font-bold">Detail</th>
+                      <th className="p-4 font-bold">Crew7</th>
+                    </tr>
+                  </thead>
+                  <tbody className="divide-y divide-gray-100 text-sm text-gray-700">
+                    <tr>
+                      <td className="p-4 font-semibold">Discount</td>
+                      <td className="p-4">7% off every product</td>
+                    </tr>
+                    <tr className="bg-gray-50/50">
+                      <td className="p-4 font-semibold">Where</td>
+                      <td className="p-4">QNT&apos;s own online store</td>
+                    </tr>
+                    <tr>
+                      <td className="p-4 font-semibold">How</td>
+                      <td className="p-4">Enter at checkout in the coupon box</td>
+                    </tr>
+                    <tr className="bg-gray-50/50">
+                      <td className="p-4 font-semibold">Offer from</td>
+                      <td className="p-4">CouponsCrew</td>
+                    </tr>
+                    <tr>
+                      <td className="p-4 font-semibold">Stacking</td>
+                      <td className="p-4">Check the cart total before paying</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+
+              <hr className="my-6 border-slate-200" />
+
+              <h3 className="text-xl font-black text-[#5B4FBE] mb-4">
+                QNT Sport Promo Code: Why Public Lists Disagree
+              </h3>
+
+              <p>
+                Coupon sites list QNT codes that range from 7% to 35%, and many of them are named after individual creators. QNT also runs separate regional stores. Coupon trackers list the Belgian store (qntsport.com) and the India store (qntsport.in) as different stores with different codes. A code found on a list for one store may not work on the other, so use a code from a source that names the India store, as this page does.
+              </p>
+
+              <hr className="my-6 border-slate-200" />
+
+              <h3 className="text-xl font-black text-[#5B4FBE] mb-4">
+                Where to Buy QNT in India: Returns Differ
+              </h3>
+
+              <p>
+                QNT is sold on its own site and on several marketplaces. The offers differ, and so do the return rules, which matters for a supplement you have not tried.
+              </p>
+
+              <div className="overflow-x-auto my-8">
+                <table className="w-full text-left border-collapse bg-white rounded-2xl shadow-sm overflow-hidden">
+                  <thead>
+                    <tr className="bg-[#5B4FBE] text-white">
                       <th className="p-4 font-bold">Where</th>
+                      <th className="p-4 font-bold">What the listings I checked show</th>
                     </tr>
                   </thead>
                   <tbody className="divide-y divide-gray-100 text-sm text-gray-700">
                     <tr>
-                      <td className="p-4 font-semibold">Product markdowns</td>
-                      <td className="p-4">Hydravol Pre Workout 400g at ₹1,499 (listed at ₹3,299); Creatine Monohydrate 250g at ₹1,001 (listed at ₹2,199)</td>
-                      <td className="p-4">qntsport.in</td>
+                      <td className="p-4 font-semibold">QNT online store</td>
+                      <td className="p-4">Crew7 applies here</td>
                     </tr>
                     <tr className="bg-gray-50/50">
-                      <td className="p-4 font-semibold">Q coins</td>
-                      <td className="p-4">Earned on purchases; for example, Hydravol showed 66 Q coins</td>
-                      <td className="p-4">qntsport.in</td>
-                    </tr>
-                    <tr>
-                      <td className="p-4 font-semibold">Multi-buy discount</td>
-                      <td className="p-4">Buy 3 items, save 3%; buy 4 or more, save 5%</td>
-                      <td className="p-4">QNT&apos;s Flipkart store</td>
-                    </tr>
-                    <tr className="bg-gray-50/50">
-                      <td className="p-4 font-semibold">Public promo code</td>
-                      <td className="p-4">None showing on the homepage</td>
-                      <td className="p-4">qntsport.in</td>
-                    </tr>
-                  </tbody>
-                </table>
-              </div>
-
-              <p>
-                Read &quot;% off&quot; carefully. A 54% discount sounds big, but it&apos;s measured against the listed MRP, not against what the product usually sells for. The useful number is what you pay per serving, covered below.
-              </p>
-
-              <hr className="my-6 border-slate-200" />
-
-              <h3 className="text-xl font-black text-[#5B4FBE] mb-4">
-                Prime Whey vs ISO Ripped: Which One Should You Buy?
-              </h3>
-
-              <p>
-                These are QNT&apos;s two best-known proteins, and they&apos;re often confused because Prime Whey listings mention &quot;isolate&quot;. QNT&apos;s own seller answers clarify the difference: Prime Whey is a blend of whey concentrate, isolate and hydrolysate, while ISO Ripped is 100% whey isolate.
-              </p>
-
-              <div className="overflow-x-auto my-8">
-                <table className="w-full text-left border-collapse bg-white rounded-2xl shadow-sm overflow-hidden">
-                  <thead>
-                    <tr className="bg-[#5B4FBE] text-white">
-                      <th className="p-4 font-bold"></th>
-                      <th className="p-4 font-bold">Prime Whey</th>
-                      <th className="p-4 font-bold">ISO Ripped</th>
-                    </tr>
-                  </thead>
-                  <tbody className="divide-y divide-gray-100 text-sm text-gray-700">
-                    <tr>
-                      <td className="p-4 font-semibold">Protein type</td>
-                      <td className="p-4">Blend: concentrate + isolate + hydrolysate</td>
-                      <td className="p-4">100% whey isolate</td>
-                    </tr>
-                    <tr className="bg-gray-50/50">
-                      <td className="p-4 font-semibold">Protein per serving</td>
-                      <td className="p-4">25g</td>
-                      <td className="p-4">32g</td>
-                    </tr>
-                    <tr>
-                      <td className="p-4 font-semibold">Serving size</td>
-                      <td className="p-4">About 33–36g</td>
-                      <td className="p-4">40g</td>
-                    </tr>
-                    <tr className="bg-gray-50/50">
-                      <td className="p-4 font-semibold">How QNT positions it</td>
-                      <td className="p-4">Lean muscle building</td>
-                      <td className="p-4">Lean muscle with fat loss goals</td>
-                    </tr>
-                    <tr>
-                      <td className="p-4 font-semibold">Pick it if...</td>
-                      <td className="p-4">You want everyday protein at a lower cost</td>
-                      <td className="p-4">You want more protein per scoop from isolate</td>
-                    </tr>
-                  </tbody>
-                </table>
-              </div>
-
-              <hr className="my-6 border-slate-200" />
-
-              <h3 className="text-xl font-black text-[#5B4FBE] mb-4">
-                Cost per Serving: The Number That Matters
-              </h3>
-
-              <p>
-                Using prices listed during our research, here&apos;s what you pay for the protein itself:
-              </p>
-
-              <div className="overflow-x-auto my-8">
-                <table className="w-full text-left border-collapse bg-white rounded-2xl shadow-sm overflow-hidden">
-                  <thead>
-                    <tr className="bg-[#5B4FBE] text-white">
-                      <th className="p-4 font-bold">Product and where</th>
-                      <th className="p-4 font-bold">Price</th>
-                      <th className="p-4 font-bold">Servings</th>
-                      <th className="p-4 font-bold">Cost per serving</th>
-                      <th className="p-4 font-bold">Cost per 100g of protein</th>
-                    </tr>
-                  </thead>
-                  <tbody className="divide-y divide-gray-100 text-sm text-gray-700">
-                    <tr>
-                      <td className="p-4 font-semibold">Prime Whey 2kg, Flipkart</td>
-                      <td className="p-4">₹4,736</td>
-                      <td className="p-4">About 58</td>
-                      <td className="p-4">About ₹81</td>
-                      <td className="p-4">About ₹326</td>
-                    </tr>
-                    <tr className="bg-gray-50/50">
-                      <td className="p-4 font-semibold">Prime Whey 1kg, HealthKart</td>
-                      <td className="p-4">₹3,449</td>
-                      <td className="p-4">27</td>
-                      <td className="p-4">About ₹128</td>
-                      <td className="p-4">About ₹511</td>
-                    </tr>
-                    <tr>
-                      <td className="p-4 font-semibold">ISO Ripped 1kg, Flipkart</td>
-                      <td className="p-4">₹3,611</td>
-                      <td className="p-4">25</td>
-                      <td className="p-4">About ₹144</td>
-                      <td className="p-4">About ₹451</td>
-                    </tr>
-                  </tbody>
-                </table>
-              </div>
-
-              <p>
-                Two things stand out. The larger Prime Whey pack is far cheaper per gram of protein than the 1kg pack. And the same product can cost very different amounts depending on pack size and seller. Prices change daily, so redo this sum with today&apos;s numbers: price ÷ servings, then divide by protein per serving.
-              </p>
-
-              <hr className="my-6 border-slate-200" />
-
-              <h3 className="text-xl font-black text-[#5B4FBE] mb-4">
-                Where to Buy QNT in India
-              </h3>
-
-              <p>
-                QNT sells through its own website and through marketplaces. On the marketplaces we checked, products were sold by QNT itself.
-              </p>
-
-              <div className="overflow-x-auto my-8">
-                <table className="w-full text-left border-collapse bg-white rounded-2xl shadow-sm overflow-hidden">
-                  <thead>
-                    <tr className="bg-[#5B4FBE] text-white">
-                      <th className="p-4 font-bold">Channel</th>
-                      <th className="p-4 font-bold">Seller</th>
-                      <th className="p-4 font-bold">Worth knowing</th>
-                    </tr>
-                  </thead>
-                  <tbody className="divide-y divide-gray-100 text-sm text-gray-700">
-                    <tr>
-                      <td className="p-4 font-semibold">qntsport.in</td>
-                      <td className="p-4">QNT Sport India</td>
-                      <td className="p-4">Full range, Q coins, combos</td>
-                    </tr>
-                    <tr className="bg-gray-50/50">
-                      <td className="p-4 font-semibold">Flipkart</td>
-                      <td className="p-4">QNTINDIA (QNT&apos;s own store)</td>
-                      <td className="p-4">Multi-buy discount; listings we saw said &quot;No Returns Allowed&quot;; cash on delivery shown</td>
-                    </tr>
-                    <tr>
                       <td className="p-4 font-semibold">HealthKart</td>
-                      <td className="p-4">QNT Sport India Pvt Ltd</td>
-                      <td className="p-4">One QNT combo we checked showed a 7-day return policy</td>
+                      <td className="p-4">Sold by QNT Sport India Private Limited, free shipping, cash on delivery, 7-day return policy</td>
+                    </tr>
+                    <tr>
+                      <td className="p-4 font-semibold">Flipkart</td>
+                      <td className="p-4">Seller listed as QNTINDIA, cash on delivery, &quot;No Returns&quot; on the listings I checked</td>
+                    </tr>
+                    <tr className="bg-gray-50/50">
+                      <td className="p-4 font-semibold">Apollo Pharmacy</td>
+                      <td className="p-4">Marketed by Qnt Sport India Pvt Ltd, listed as not returnable</td>
                     </tr>
                   </tbody>
                 </table>
               </div>
 
               <p>
-                Returns differ by channel. Before buying a big tub, check the return terms on the exact listing. Supplements are often non-returnable once opened, and some marketplace listings don&apos;t allow returns at all.
+                Marketplaces run their own price and offer systems. Crew7 is for QNT&apos;s own store checkout, so on a marketplace compare the final price instead.
+              </p>
+
+              <hr className="my-6 border-slate-200" />
+
+              <h3 className="text-xl font-black text-[#5B4FBE] mb-4">
+                Which QNT Whey Fits You: Protein Per Serving
+              </h3>
+
+              <p>
+                Listing data from the marketplaces gives you a clear way to compare products before you use the code.
+              </p>
+
+              <div className="overflow-x-auto my-8">
+                <table className="w-full text-left border-collapse bg-white rounded-2xl shadow-sm overflow-hidden">
+                  <thead>
+                    <tr className="bg-[#5B4FBE] text-white">
+                      <th className="p-4 font-bold">Product</th>
+                      <th className="p-4 font-bold">What the listing says</th>
+                    </tr>
+                  </thead>
+                  <tbody className="divide-y divide-gray-100 text-sm text-gray-700">
+                    <tr>
+                      <td className="p-4 font-semibold">QNT Prime Whey</td>
+                      <td className="p-4">A blend of whey concentrate and whey isolate, 25g protein per serving</td>
+                    </tr>
+                    <tr className="bg-gray-50/50">
+                      <td className="p-4 font-semibold">QNT Light Digest Whey</td>
+                      <td className="p-4">24g protein in a 36.33g serving, vegetarian</td>
+                    </tr>
+                    <tr>
+                      <td className="p-4 font-semibold">QNT Nitrapure Whey</td>
+                      <td className="p-4">28g protein per scoop, 70% protein per serving</td>
+                    </tr>
+                    <tr className="bg-gray-50/50">
+                      <td className="p-4 font-semibold">QNT Metapure Zero Carb</td>
+                      <td className="p-4">Ultra-filtered whey isolate, vegetarian, gluten-free</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+
+              <p>
+                Flavours include Belgian Chocolate, Choco Badam and Kesar Malai Kulfi.
+              </p>
+
+              <hr className="my-6 border-slate-200" />
+
+              <h3 className="text-xl font-black text-[#5B4FBE] mb-4">
+                Real QNT Listing Prices (HealthKart and Flipkart)
+              </h3>
+
+              <p>
+                These show what the brand&apos;s listed discounts look like before any coupon. Prices change, so treat them as a snapshot.
+              </p>
+
+              <div className="overflow-x-auto my-8">
+                <table className="w-full text-left border-collapse bg-white rounded-2xl shadow-sm overflow-hidden">
+                  <thead>
+                    <tr className="bg-[#5B4FBE] text-white">
+                      <th className="p-4 font-bold">Product</th>
+                      <th className="p-4 font-bold">MRP</th>
+                      <th className="p-4 font-bold">Listed price</th>
+                      <th className="p-4 font-bold">Listed discount</th>
+                    </tr>
+                  </thead>
+                  <tbody className="divide-y divide-gray-100 text-sm text-gray-700">
+                    <tr>
+                      <td className="p-4 font-semibold">QNT Nitrapure Whey, 1 kg, Choco Badam (HealthKart)</td>
+                      <td className="p-4">₹5,099</td>
+                      <td className="p-4">₹3,099</td>
+                      <td className="p-4">39%</td>
+                    </tr>
+                    <tr className="bg-gray-50/50">
+                      <td className="p-4 font-semibold">QNT Nitrapure Whey, 4.4 lb, Kesar Malai Kulfi (HealthKart)</td>
+                      <td className="p-4">₹9,499</td>
+                      <td className="p-4">₹6,499</td>
+                      <td className="p-4">31%</td>
+                    </tr>
+                    <tr>
+                      <td className="p-4 font-semibold">QNT Light Digest Whey, 4.4 lb, Belgian Chocolate (HealthKart)</td>
+                      <td className="p-4">₹8,399</td>
+                      <td className="p-4">₹5,899</td>
+                      <td className="p-4">about 30%</td>
+                    </tr>
+                    <tr className="bg-gray-50/50">
+                      <td className="p-4 font-semibold">QNT Prime Whey, 4 kg, Coffee (Flipkart)</td>
+                      <td className="p-4">₹15,899</td>
+                      <td className="p-4">₹9,800</td>
+                      <td className="p-4">38%</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+
+              <p>
+                Whether Crew7 stacks on top of a sale price depends on the checkout, so look at the cart total.
               </p>
             </div>
           </div>
@@ -674,7 +741,7 @@ export default function QntSportStore() {
 
           {/* FAQs Section Header in H3 */}
           <h3 className="text-2xl font-black text-black mt-16 mb-8">
-            QNT Sport Promo Code FAQs
+            FAQ
           </h3>
 
           {/* FAQ List */}
@@ -682,55 +749,46 @@ export default function QntSportStore() {
             
             <div className="bg-white p-6 rounded-2xl border border-gray-100 shadow-sm space-y-2">
               <h3 className="font-black text-black text-base">
-                Is there a QNT Sport promo code right now?
+                What is the QNT Sport coupon code on this page?
               </h3>
               <p className="text-gray-600 text-sm leading-relaxed">
-                No public code was showing on qntsport.in when we checked on 5 December 2026. The site was offering product markdowns and Q coins instead. Check this page for new codes.
+                It is Crew7, which gives 7% off every product on QNT&apos;s online store through CouponsCrew.
               </p>
             </div>
 
             <div className="bg-white p-6 rounded-2xl border border-gray-100 shadow-sm space-y-2">
               <h3 className="font-black text-black text-base">
-                Is qntsport.in the official QNT website in India?
+                Can I use Crew7 on Flipkart or HealthKart?
               </h3>
               <p className="text-gray-600 text-sm leading-relaxed">
-                Yes. qntsport.in describes itself as the official Indian portal for QNT and is run by QNT Sport India, based in Gurugram.
+                Crew7 is for QNT&apos;s own checkout. Marketplaces have their own prices and offers, so compare the final price there.
               </p>
             </div>
 
             <div className="bg-white p-6 rounded-2xl border border-gray-100 shadow-sm space-y-2">
               <h3 className="font-black text-black text-base">
-                What&apos;s the difference between QNT Prime Whey and ISO Ripped?
+                Does QNT sell in India officially?
               </h3>
               <p className="text-gray-600 text-sm leading-relaxed">
-                Prime Whey is a blend of whey concentrate, isolate and hydrolysate with 25g protein per serving. ISO Ripped is 100% whey isolate with 32g protein per 40g serving.
+                Yes. HealthKart lists QNT Sport India Private Limited as the seller, and QNT also has its own India store.
               </p>
             </div>
 
             <div className="bg-white p-6 rounded-2xl border border-gray-100 shadow-sm space-y-2">
               <h3 className="font-black text-black text-base">
-                Is QNT cheaper on Flipkart or the official site?
+                Why does a QNT code from another site fail?
               </h3>
               <p className="text-gray-600 text-sm leading-relaxed">
-                It depends on the product and day. Compare cost per serving, not the discount percentage, and include any multi-buy offer or Q coins.
+                Codes are often tied to a specific store, a creator or a time window. The Belgian and India stores appear as separate listings on coupon trackers, so a code from one list may not work on the other.
               </p>
             </div>
 
             <div className="bg-white p-6 rounded-2xl border border-gray-100 shadow-sm space-y-2">
               <h3 className="font-black text-black text-base">
-                Can I return QNT protein?
+                Can I return QNT products?
               </h3>
               <p className="text-gray-600 text-sm leading-relaxed">
-                It depends on where you buy. Some QNT Flipkart listings don&apos;t allow returns, while a HealthKart QNT combo showed a 7-day return policy. Check the policy on your listing before ordering.
-              </p>
-            </div>
-
-            <div className="bg-white p-6 rounded-2xl border border-gray-100 shadow-sm space-y-2">
-              <h3 className="font-black text-black text-base">
-                How do I know if QNT whey is original?
-              </h3>
-              <p className="text-gray-600 text-sm leading-relaxed">
-                Check that the FSSAI number 10017011004512 is printed on the pack, buy from QNT&apos;s own store or listings, and inspect the seal and batch details.
+                It depends on where you buy. The HealthKart listings I checked show a 7-day return policy, while the Flipkart and Apollo listings show no returns.
               </p>
             </div>
 
@@ -739,7 +797,7 @@ export default function QntSportStore() {
           <hr className="my-10 border-gray-200" />
 
           <p>
-            A QNT Sport promo code is a bonus. Picking the right protein for your goal, buying the larger pack and comparing cost per serving across qntsport.in, Flipkart and HealthKart will usually save you more. For other sports nutrition brands, see our MuscleBlaze coupon codes and the exercise and fitness category.
+            Crew7 gives you 7% off on QNT&apos;s own store, and the sale prices on marketplaces are a separate way to save. Read the cart total, check the expiry date and buy from a seller named as QNT.
           </p>
 
         </div>
@@ -752,7 +810,7 @@ export default function QntSportStore() {
             Popular QNT Sport Searches
           </h3>
           <div className="flex flex-wrap gap-2.5">
-            {["QNT Sport Coupons", "Prime Whey Offers", "ISO Ripped Deals", "Hydravol Pre Workout", "Creatine Monohydrate", "Q Coins Rewards", "CouponsCrew Home"].map(tag => (
+            {["QNT Sport Coupons", "Crew7 Code", "QNT Prime Whey", "QNT Nitrapure Whey", "QNT Light Digest Whey", "Metapure Zero Carb", "CouponsCrew Home"].map(tag => (
               <span
                 key={tag}
                 className="bg-white px-4 py-2.5 rounded-full text-[12px] font-black text-[#5B4FBE] uppercase tracking-widest shadow-sm border border-white"
