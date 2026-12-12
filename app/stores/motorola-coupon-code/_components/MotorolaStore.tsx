@@ -76,7 +76,7 @@ export default function MotorolaStore() {
                 <div className="flex-1 space-y-4">
                   <h1 className="text-3xl font-black text-[#1A1A2E] tracking-tight">Motorola Coupon Codes</h1>
                   <p className="text-sm md:text-base leading-relaxed text-[#4A4A6A]">
-                    Upgrade your tech for less with a Motorola Coupon Code and unlock huge savings in Dec 2026. Verified offers include up to 87% off the Motorola Nirvana Ivy, 86% off the Storm Call 3 smartwatch, and 82% off the Nirvana Ion ANC earbuds. Looking for a discount code? You'll also find deals on Airdopes earbuds, Rockerz neckbands, Bluetooth speakers, soundbars, power banks, and smartwatches, with prices starting from ₹799 through regularly updated promotions.
+                    Save more on your next purchase with the latest Motorola Coupon Code, featuring up to 70% off sitewide on selected smartwatches, earbuds, speakers, and accessories. You can also apply the DESI7 coupon code for an extra 7% discount on eligible orders, making this one of the best ways to maximize your savings. These verified offers are regularly updated for Dec 2026, helping shoppers find working deals before they expire.
                   </p>
                 </div>
               </div>
@@ -185,71 +185,96 @@ export default function MotorolaStore() {
 
           <aside className="w-full lg:w-80 flex-shrink-0 self-start space-y-6 order-2">
 
-            <div className="bg-white border border-[#E8E8F0] rounded-3xl p-6 shadow-xs text-left max-w-3xl mx-auto my-6">
+           <div className="bg-white border border-[#E8E8F0] rounded-3xl p-6 shadow-xs text-left max-w-3xl mx-auto my-6">
   <h3 className="font-extrabold text-[#1A1A2E] text-lg mb-4 tracking-tight border-b border-[#E8E8F0] pb-3 select-none">
-    How to Use a Motorola Discount Code
+    The Exchange vs Bank Offer Rule Most Coupon Pages Skip
   </h3>
 
-  <ol className="space-y-3.5 text-xs font-semibold text-[#4A4A6A] list-decimal list-inside">
-    <li className="leading-relaxed">
-      <span className="text-[#2C2C40]">
-        Go to Motorola-lifestyle.com and add your product to the cart.
-      </span>
-    </li>
-    <li className="leading-relaxed">
-      <span className="text-[#2C2C40]">
-        On the cart page, click "Apply Coupon" or look for the discount code field.
-      </span>
-    </li>
-    <li className="leading-relaxed">
-      <span className="text-[#2C2C40]">
-        Type the Motorola Coupon Code exactly as shown — codes are case-sensitive.
-      </span>
-    </li>
-    <li className="leading-relaxed">
-      <span className="text-[#2C2C40]">
-        Click Apply and confirm the discount has been deducted.
-      </span>
-    </li>
-    <li className="leading-relaxed">
-      <span className="text-[#2C2C40]">
-        Choose prepaid payment (UPI, card, net banking) if using MotorolaHEAD or any prepaid-specific code — COD orders won't trigger the prepaid discount.
-      </span>
-    </li>
-    <li className="leading-relaxed">
-      <span className="text-[#2C2C40]">
-        Complete the order. Motorola applies the discount before the final payment screen, so verify the saving is reflected before you confirm.
-      </span>
-    </li>
-  </ol>
+  <div className="space-y-3.5 text-xs font-semibold text-[#2C2C40] leading-relaxed mb-4">
+    <p>
+      On motorola.in, the exchange bonus cannot be clubbed with the bank offer. The exchange terms say customers can use either the exchange offer or the bank offer, and the exchange bonus is available once per user. The exchange is handled by Cashify.
+    </p>
+  </div>
 
-  <p className="mt-4 pt-3.5 border-t border-[#E8E8F0] text-xs font-semibold text-[#2C2C40] leading-relaxed">
-    Motorola runs active flash sales and Payday offers that can offer 50–80% off on select products automatically — no code needed during those windows. If you're buying during a sale event, compare the sale price against the code-discounted regular price to confirm which is lower.
+  <p className="pt-3.5 border-t border-[#E8E8F0] text-xs font-semibold text-[#2C2C40] leading-relaxed mb-6">
+    That page is not dated, and Flipkart sells Motorola phones under its own rules. Flipkart listings have shown bank cashback and exchange values on the same phone, so check the checkout summary on the site you buy from before you plan around stacking both.
   </p>
+
+  <h3 className="font-extrabold text-[#1A1A2E] text-lg mb-4 tracking-tight border-b border-[#E8E8F0] pb-3 select-none">
+    Motorola Promo Code Through Support and Partners
+  </h3>
+
+  <div className="space-y-4 text-xs font-semibold text-[#2C2C40]">
+    <div>
+      <p className="font-extrabold text-[#1A1A2E] mb-1">
+        Support-issued coupons.
+      </p>
+      <p className="leading-relaxed">
+        For buyers of the Motorola Signature phone between January 30 and February 3, 2026, Motorola offered a ₹5,000 coupon for the Moto Watch. The terms said you had to message Motorola support on WhatsApp with the purchase invoice and IMEI, the phone had to be activated first, the coupon worked only on motorola.in for a Moto Watch, and it expired on March 31, 2026. The offer excluded purchases through Reliance.
+      </p>
+    </div>
+
+    <div>
+      <p className="font-extrabold text-[#1A1A2E] mb-1">
+        Retailer WhatsApp coupons.
+      </p>
+      <p className="leading-relaxed">
+        Reliance Digital sent a ₹5,000 Razr 50 Ultra coupon by WhatsApp in early 2025. One coupon per customer, no clubbing, no partial redemption.
+      </p>
+    </div>
+
+    <div>
+      <p className="font-extrabold text-[#1A1A2E] mb-1">
+        Jio partner offers.
+      </p>
+      <p className="leading-relaxed">
+        Motorola phones such as the Moto g96 and Moto g67 had Jio partner offers in 2025. For the g67 offer, the phone had to be bought on or after November 6, 2025 and activated on Jio. The terms I found listed ₹50 recharge discount coupons for MyJio recharges, one coupon per recharge, and said two offers cannot be clubbed.
+      </p>
+    </div>
+  </div>
 </div>
 
 <div className="bg-white border border-[#E8E8F0] rounded-3xl p-6 shadow-xs text-left max-w-3xl mx-auto my-6">
   <h3 className="font-extrabold text-[#1A1A2E] text-lg mb-4 tracking-tight border-b border-[#E8E8F0] pb-3 select-none">
-    From Cables to India's #1 Audio Brand: Motorola's Story
+    Real Motorola Sale Prices (Flipkart)
   </h3>
 
-  <div className="space-y-3.5 text-xs font-semibold text-[#2C2C40] leading-relaxed">
-    <p>
-      Motorola was founded in 2016 by Aman Gupta and Sameer Mehta in Gurugram, bootstrapped with roughly ₹30 lakh. The company didn't start with earphones — it started with cables. The original business was selling durable, affordable charging cables and earphone accessories into a market where the standard was cheap cables that broke in weeks. That problem-first approach carried forward when Motorola moved into audio hardware.
-    </p>
+  <p className="text-xs font-semibold text-[#2C2C40] leading-relaxed mb-4">
+    These show how stacked offers changed real listings.
+  </p>
 
-    <p>
-      By 2026, Motorola holds a 29.2% share of India's wearables market according to IDC's annual report — the largest share of any brand in the category. The company posted ₹2,931 crore in operating revenue for FY26, with profit after tax of ₹84.5 crore — a 38% improvement over the previous year. Its wearables segment turned profitable in FY26 for the first time.
-    </p>
-
-    <p>
-      The brand calls its customers Motorolaheads. It's not a formal loyalty program — more a cultural positioning that the brand has built around music, sports, and young Indian buyers who want audio gear that looks good and doesn't cost what international brands charge. Motorola currently sells through Amazon, Flipkart, and its own website, as well as offline retail. The distribution width is part of why codes and sale prices vary by platform.
-    </p>
-
-    <p>
-      One thing worth knowing for buyers: Motorola's official website often carries codes and prepaid discounts not available on third-party marketplaces. If you're buying a Motorola product and not checking Motorola-lifestyle.com directly, you may be missing the best available price.
-    </p>
-  </div>
+  <ul className="space-y-3.5 text-xs font-semibold text-[#4A4A6A] list-disc list-inside">
+    <li className="leading-relaxed">
+      <span className="font-extrabold text-[#1A1A2E]">Motorola Edge 60 Fusion:</span>{" "}
+      <span className="text-[#2C2C40]">
+        ₹22,999 and ₹24,999 variants, dropping to ₹18,999 and ₹20,999 in the Flipkart Republic Day 2026 sale with a flat ₹4,000 off on the Flipkart Axis Bank card.
+      </span>
+    </li>
+    <li className="leading-relaxed">
+      <span className="font-extrabold text-[#1A1A2E]">Motorola Edge 60 Pro:</span>{" "}
+      <span className="text-[#2C2C40]">
+        ₹29,999 at launch, listed at ₹24,703 in the Flipkart Republic Day 2026 sale. During Big Billion Days 2025 it sold at ₹24,999 with a bank discount.
+      </span>
+    </li>
+    <li className="leading-relaxed">
+      <span className="font-extrabold text-[#1A1A2E]">Motorola Razr 60 (flip phone):</span>{" "}
+      <span className="text-[#2C2C40]">
+        ₹49,999 regular, ₹39,999 with a bank discount in Big Billion Days 2025. The Republic Day 2026 sale listed it at ₹44,999.
+      </span>
+    </li>
+    <li className="leading-relaxed">
+      <span className="font-extrabold text-[#1A1A2E]">Moto g96:</span>{" "}
+      <span className="text-[#2C2C40]">
+        ₹17,999, falling to ₹14,999 with a bank discount in Big Billion Days 2025.
+      </span>
+    </li>
+    <li className="leading-relaxed">
+      <span className="font-extrabold text-[#1A1A2E]">Flipkart Freedom Sale (from August 8, 2026):</span>{" "}
+      <span className="text-[#2C2C40]">
+        Edge 70 Max at ₹49,999 and Edge 70 Pro at ₹36,999, with the sale opening 24 hours early for Plus and VIP members. The Moto g37 Power dropped from ₹19,999 to ₹13,999.
+      </span>
+    </li>
+  </ul>
 </div>
 
           </aside>
@@ -257,209 +282,230 @@ export default function MotorolaStore() {
       </section>
 
       <>
+
   <section className="py-24 bg-[#f5f5f5]">
-    <div className="container mx-auto px-4 max-w-7xl">
-      <div className="grid grid-cols-1 lg:grid-cols-[1fr_380px] gap-20">
+  <div className="container mx-auto px-4 max-w-7xl">
+    <div className="grid grid-cols-1 lg:grid-cols-[1fr_380px] gap-20">
 
-        {/* Main Content Column */}
-        <div className="prose max-w-none">
-          
-          {/* Main Title - H2 */}
-          <h2 className="text-3xl font-black text-black mb-10 leading-tight italic">
-            Motorola Coupon Code: Save on Earphones, Headphones and Smartwatches in India (December 2026)
-          </h2>
+      {/* Main Content Column */}
+      <div className="prose max-w-none">
+        
+        {/* Main Title - Top Heading in H2 */}
+        <h2 className="text-3xl font-black text-black mb-10 leading-tight italic">
+          Motorola Coupon Code: Real Ways to Save on Motorola Phones in India
+        </h2>
 
-          <div className="text-gray-600 font-normal leading-relaxed space-y-6">
-            <p>
-              A Motorola Coupon Code is a promo code entered at checkout on Motorola-lifestyle.com to reduce the price of earphones, earbuds, headphones, neckbands, smartwatches, or accessories. Motorola's most broadly applicable code right now is MotorolaHEAD, which gives an extra 5% off on prepaid orders sitewide — confirmed directly on Motorola-lifestyle.com's coupon page. For flat rupee savings, BIG100 (₹100 off) has the highest verified success rate among active codes. For multi-product orders, Motorola6 (6% off on 2 or more items) reduces the per-unit cost on bulk buys.
-            </p>
+        <div className="text-gray-600 font-normal leading-relaxed space-y-6">
+          <p>
+            A Motorola coupon code is a discount code you redeem on motorola.in or a partner store, and Motorola also gives most of its savings through Flipkart sale prices, bank offers and exchange bonuses that need no code. Motorola&apos;s own coupons are tied to a specific phone, a time window and a redemption route, so the useful skill is knowing which offer can be combined with which.
+          </p>
 
-            <div>
-              <div className="space-y-4 text-slate-700">
-                <h3 className="text-xl font-black text-[#5B4FBE] mb-4">
-                  The Motorola Product Range: What to Buy and When
-                </h3>
+          <div>
+            <div className="space-y-4 text-slate-700">
+              <h3 className="text-xl font-black text-[#5B4FBE] mb-4">
+                How to Use a Motorola Coupon Code
+              </h3>
 
-                <p>
-                  Motorola's catalogue is wide enough that picking the right product requires some navigation. The brand covers five main audio categories with meaningful differences between them.
-                </p>
+              <ol className="list-decimal pl-6 space-y-2">
+                <li>Open motorola.in (or the partner store named in the offer) and add your phone to the cart.</li>
+                <li>Apply the coupon at checkout where the offer terms say it works. Some coupons work on one site only.</li>
+                <li>If the coupon was issued by support or a partner, keep the invoice and IMEI ready, since many Motorola coupons are issued after a purchase check.</li>
+                <li>Choose your bank card or UPI option if you want a bank discount, and read the stacking rule first (see below).</li>
+                <li>Confirm the discount in the order summary before you pay.</li>
+              </ol>
 
-                <p>
-                  <strong>Truly wireless earbuds (Airdopes series):</strong> Motorola's Airdopes are the most popular category. Models like the Airdopes 141 and 181 are budget TWS options in the ₹800–₹1,500 range. The Airdopes Alpha sits higher with better drivers and noise handling. These are for users who want wireless, compact earbuds for daily use, commuting, and casual listening.
-                </p>
+              <p>
+                Motorola&apos;s coupon terms usually say the coupon is single-use, cannot be exchanged for cash and expires on a stated date.
+              </p>
 
-                <p>
-                  <strong>Neckbands:</strong> Motorola's Rockerz neckband series (like the Rockerz 255 and 333) connects behind the neck and is preferred by gym users and outdoor runners — the magnetic earpiece tips hold together when not in use and the form factor is harder to lose than TWS buds. Battery life is typically longer than TWS in this price range. Prices run from ₹700–₹2,000.
-                </p>
+              <hr className="my-6 border-slate-200" />
 
-                <p>
-                  <strong>Over-ear headphones:</strong> The Rockerz 450 and 550 series are over-ear wireless headphones in the ₹1,500–₹3,500 range. These make sense for home listening, work-from-home use, and situations where you want passive sound isolation without the premium of active noise cancellation. If you need ANC, Motorola's higher-end headphone models carry it.
-                </p>
+              <h3 className="text-xl font-black text-[#5B4FBE] mb-4">
+                Motorola Discount Code vs Other Motorola Offers
+              </h3>
 
-                <p>
-                  <strong>Wired earphones:</strong> The Bassheads series covers wired earphones from ₹300 upward. For users who prefer a wired connection — lower latency for video editing or gaming, no charging required, simpler pairing — the Bassheads remain one of Motorola's most volume-consistent categories.
-                </p>
-
-                <p>
-                  <strong>Smartwatches:</strong> Motorola's Wave series smartwatches (Wave Pro, Wave Sigma) run from ₹1,500–₹3,500 and cover fitness tracking, SpO2, heart rate monitoring, and calling features. They're not competing with Apple Watch or Galaxy Watch on features — they're competing on price-to-feature ratio for first-time smartwatch buyers.
-                </p>
-
-                <hr className="my-6 border-slate-200" />
-
-                <h3 className="text-xl font-black text-[#5B4FBE] mb-4">
-                  Understanding Motorola's Model Numbers
-                </h3>
-
-                <p>
-                  Motorola uses a numbering system in its product names that's worth understanding before you search for a code or buy.
-                </p>
-
-                <p>
-                  In the Airdopes range, higher model numbers generally indicate newer generations or better specifications — Airdopes 181 is a step above the Airdopes 141. But this isn't a strict rule across all categories: the numbers sometimes indicate specific sub-series rather than a simple hierarchy. For the Rockerz headphone and neckband range, the 500-series models are generally the premium tier and the 200–300-series covers everyday options.
-                </p>
-
-                <p>
-                  What matters for buying decisions: when two models have the same code working, the higher-numbered model in the same sub-series (say Airdopes 181 vs 141) will give you a better-performing product at a higher base price. Applying a flat ₹500 code is worth more in percentage terms on a ₹1,000 product than on a ₹2,000 one, but the lower-priced model may not have the driver quality or battery life of the pricier one. The sweet spot for most buyers is a mid-range Airdopes or Rockerz model at sale price, which gives you roughly 60–70% of the flagship experience at 40–50% of the cost.
-                </p>
-
-                <hr className="my-6 border-slate-200" />
-
-                <h3 className="text-xl font-black text-[#5B4FBE] mb-4">
-                  Motorola Website vs Amazon vs Flipkart: Where to Buy
-                </h3>
-
-                <p>
-                  Motorola products are available across all three channels and prices regularly differ between them. This matters for how you use a Motorola discount code.
-                </p>
-
-                <p>
-                  <strong>On Motorola-lifestyle.com:</strong> The official site runs its own prepaid discount (MotorolaHEAD, 5% extra) and coupon codes that don't work on third-party marketplaces. If you have a Motorola code from CouponsCrew, it will apply on the official site, not on Amazon or Flipkart. The official site also occasionally has limited-edition colours and bundles not available on marketplaces.
-                </p>
-
-                <p>
-                  <strong>On Amazon and Flipkart:</strong> These platforms run their own sale events (Great Indian Festival, Big Billion Days, Prime Day) where Motorola products can be discounted 40–70% — often steeper than the official site's standard sale. Motorola-specific coupon codes won't work here, but platform-level bank card discounts and wallet cashback offers can stack on top of the sale price.
-                </p>
-
-                <p>
-                  The practical strategy: check the Motorola website with the best available code and compare it against the current marketplace price. During non-sale periods, the Motorola site with a code usually wins. During major Amazon and Flipkart sale events, the marketplace price often goes lower than what any code can match on the official site.
-                </p>
-
-                <hr className="my-6 border-slate-200" />
-
-                <h3 className="text-xl font-black text-[#5B4FBE] mb-4">
-                  Motorola Promo Code Not Working? Here's Why
-                </h3>
-
-                <p>
-                  <strong>Prepaid code with COD selected.</strong> MotorolaHEAD is a prepaid offer — it won't apply if you select cash on delivery at payment. Switch to UPI, debit card, credit card, or net banking.
-                </p>
-
-                <p>
-                  <strong>Product-specific code on the wrong model.</strong> UNLOCK15 is for the Airdopes 163. If your cart has a Rockerz neckband or any other model, the code will reject. These model-locked codes appear during product launches or sales on specific stock.
-                </p>
-
-                <p>
-                  <strong>Code already expired.</strong> Motorola runs seasonal codes — MONSOON500 and SUMMER500 are season-specific and are likely inactive outside those windows even if the string appears on third-party lists. Check CouponsCrew for the currently active set before trying a code you found elsewhere.
-                </p>
-
-                <p>
-                  <strong>Multiple codes applied.</strong> The Motorola site allows one coupon code per order. If you've already applied one code, entering a second will reject. Remove the first code and try the new one.
-                </p>
-
-                <p>
-                  <strong>Cart minimum not met.</strong> Some flat-off codes (BTXDD for ₹500 off) may require a minimum cart value not shown publicly — if the discount doesn't apply on a small order, try adding a second item to push the total higher.
-                </p>
-              </div>
-            </div>
-
-            <hr className="my-10 border-gray-200" />
-
-            {/* FAQs Section Header */}
-            <h3 className="text-2xl font-black text-black mt-16 mb-8">
-              Frequently Asked Questions
-            </h3>
-
-            {/* FAQ List */}
-            <div className="space-y-4">
-              
-              <div className="bg-white p-6 rounded-2xl border border-gray-100 shadow-sm space-y-2">
-                <h3 className="font-black text-black text-base">
-                  What is the best Motorola Coupon Code right now?
-                </h3>
-                <p className="text-gray-600 text-sm leading-relaxed">
-                  MotorolaHEAD gives an extra 5% off on all prepaid orders on Motorola-lifestyle.com and is confirmed on Motorola's official coupon page. For flat savings, BIG100 (₹100 off) has a consistently high success rate. For multi-product orders, Motorola6 (6% off on 2+ items) gives a percentage discount that scales with order size. Check CouponsCrew for the most current verified codes before checkout.
-                </p>
+              <div className="overflow-x-auto my-8">
+                <table className="w-full text-left border-collapse bg-white rounded-2xl shadow-sm overflow-hidden">
+                  <thead>
+                    <tr className="bg-[#5B4FBE] text-white">
+                      <th className="p-4 font-bold">Deal type</th>
+                      <th className="p-4 font-bold">Where</th>
+                      <th className="p-4 font-bold">How it works</th>
+                    </tr>
+                  </thead>
+                  <tbody className="divide-y divide-gray-100 text-sm text-gray-700">
+                    <tr>
+                      <td className="p-4 font-semibold">Support-issued coupon</td>
+                      <td className="p-4">motorola.in</td>
+                      <td className="p-4">Issued after you send purchase details to support, for example a ₹5,000 Moto Watch coupon with the Motorola Signature phone in early 2026</td>
+                    </tr>
+                    <tr className="bg-gray-50/50">
+                      <td className="p-4 font-semibold">Retailer coupon</td>
+                      <td className="p-4">Reliance Digital</td>
+                      <td className="p-4">A coupon sent on WhatsApp, for example ₹5,000 off the Razr 50 Ultra between February 6 and March 31, 2025</td>
+                    </tr>
+                    <tr>
+                      <td className="p-4 font-semibold">Bank offer</td>
+                      <td className="p-4">motorola.in, Flipkart</td>
+                      <td className="p-4">Applied for named cards, for example Flipkart Axis Bank card discounts in 2026 sales</td>
+                    </tr>
+                    <tr className="bg-gray-50/50">
+                      <td className="p-4 font-semibold">Exchange bonus</td>
+                      <td className="p-4">motorola.in (via Cashify), Flipkart</td>
+                      <td className="p-4">Extra value on top of the old phone&apos;s quote</td>
+                    </tr>
+                    <tr>
+                      <td className="p-4 font-semibold">Telecom partner coupons</td>
+                      <td className="p-4">Jio</td>
+                      <td className="p-4">Cashback and partner coupons for new Motorola phones activated on Jio</td>
+                    </tr>
+                    <tr className="bg-gray-50/50">
+                      <td className="p-4 font-semibold">No-cost EMI</td>
+                      <td className="p-4">motorola.in</td>
+                      <td className="p-4">On named cards for selected models, including the Razr range</td>
+                    </tr>
+                  </tbody>
+                </table>
               </div>
 
-              <div className="bg-white p-6 rounded-2xl border border-gray-100 shadow-sm space-y-2">
-                <h3 className="font-black text-black text-base">
-                  Can I use a Motorola discount code on Amazon or Flipkart?
-                </h3>
-                <p className="text-gray-600 text-sm leading-relaxed">
-                  No. Motorola Coupon Codes apply only on Motorola-lifestyle.com. Amazon and Flipkart have their own discount structures — platform bank card offers and sale events — that work independently of Motorola's own codes.
-                </p>
-              </div>
+              <hr className="my-6 border-slate-200" />
 
-              <div className="bg-white p-6 rounded-2xl border border-gray-100 shadow-sm space-y-2">
-                <h3 className="font-black text-black text-base">
-                  Does Motorola offer a warranty on its products?
-                </h3>
-                <p className="text-gray-600 text-sm leading-relaxed">
-                  Motorola products carry a manufacturer's warranty (typically 1 year for audio products). Claims are handled through Motorola's customer support and service centres. The warranty doesn't cover physical damage or water damage beyond the product's rated resistance level.
-                </p>
-              </div>
+              <h3 className="text-xl font-black text-[#5B4FBE] mb-4">
+                Motorola Razr and Flip Phones
+              </h3>
 
-              <div className="bg-white p-6 rounded-2xl border border-gray-100 shadow-sm space-y-2">
-                <h3 className="font-black text-black text-base">
-                  Which Motorola earphone is best under ₹1,500?
-                </h3>
-                <p className="text-gray-600 text-sm leading-relaxed">
-                  The Airdopes 181 and Airdopes Alpha are in this range and have strong user reviews for call quality and battery life among budget TWS options. The Rockerz 255 neckband covers similar ground at similar pricing with longer battery life — better for active use. The right pick depends on whether you prefer truly wireless or don't mind the neckband form.
-                </p>
-              </div>
+              <p>
+                Motorola&apos;s Razr range is its flip phone line. The Razr 50 Ultra launched at ₹99,999 and was listed at ₹68,549 on Flipkart after the Razr 60 Ultra arrived, with a ₹3,423 discount on the Flipkart Axis Bank card taking it under ₹65,100. In that case the cut followed a successor launch, so a new Razr announcement is worth watching if you want an older model.
+              </p>
 
-              <div className="bg-white p-6 rounded-2xl border border-gray-100 shadow-sm space-y-2">
-                <h3 className="font-black text-black text-base">
-                  Is Motorola-lifestyle.com safe to buy from?
-                </h3>
-                <p className="text-gray-600 text-sm leading-relaxed">
-                  Yes. Motorola-lifestyle.com is Motorola's official direct-to-consumer website. It uses standard HTTPS payment processing and ships via standard courier services. Orders are refundable as per Motorola's return policy, and the site shows order tracking post-dispatch.
-                </p>
-              </div>
+              <hr className="my-6 border-slate-200" />
 
-            </div>
+              <h3 className="text-xl font-black text-[#5B4FBE] mb-4">
+                Motorola 5G Phones: Which Series to Watch for Offers
+              </h3>
 
-            <hr className="my-10 border-gray-200" />
+              <p>
+                Motorola&apos;s 5G lineup in India has three tiers, and sale offers follow them.
+              </p>
 
-            <p>
-              Motorola's pricing is designed for the Indian market — most of its catalogue sits between ₹500 and ₹5,000, which is where the volume of audio purchases in India happens. The MotorolaHEAD prepaid code gives a consistent 5% off that applies to any order on the official site, and stacks reasonably on top of whatever sale price the product is already at. For anyone buying a Motorola product for the first time, applying that code at checkout and paying via UPI or card is the simplest way to get the best price without waiting for a sale event.
-            </p>
+              <ul className="list-disc pl-6 space-y-2">
+                <li>Moto G series (moto g 5g models such as the Moto g96 and g37 Power): budget to mid-range, such as the g96 dropping from ₹17,999 to ₹14,999 in a 2025 sale.</li>
+                <li>Edge series (Edge 60, Edge 60 Fusion, Edge 60 Pro, Edge 70): mid-range to premium, with the Fusion and Pro models appearing in several Flipkart sales above.</li>
+                <li>Razr: the flip phone range described above.</li>
+              </ul>
 
-          </div>
-        </div>
+              <hr className="my-6 border-slate-200" />
 
-        {/* Sidebar Column */}
-        <div className="space-y-10">
-          <div className="bg-[#f0eeff] rounded-[40px] p-10 border border-[#5B4FBE]/5">
-            <h3 className="text-black font-black text-lg mb-8 uppercase tracking-widest">
-              Popular Motorola Searches
-            </h3>
-            <div className="flex flex-wrap gap-2.5">
-              {["Motorola Coupons", "Motorola Airdopes Offers", "Rockerz Headphones Deals", "Motorola Smartwatch Discounts", "MotorolaHEAD Code", "Prepaid Offers", "CouponsCrew Home"].map(tag => (
-                <span
-                  key={tag}
-                  className="bg-white px-4 py-2.5 rounded-full text-[12px] font-black text-[#5B4FBE] uppercase tracking-widest shadow-sm border border-white"
-                >
-                  {tag}
-                </span>
-              ))}
+              <h3 className="text-xl font-black text-[#5B4FBE] mb-4">
+                Older Motorola Phones: Edge 50, Edge 40, G85, G35, G62, G52 and G32
+              </h3>
+
+              <p>
+                Many shoppers still search for older models. The data below comes from launch reports and price lists, so treat it as history and not as live prices.
+              </p>
+
+              <ul className="list-disc pl-6 space-y-2">
+                <li>Moto G35 (also searched as Motorola G35): launched in India at ₹9,999 in December 2024, with sales on Motorola India, Flipkart and offline stores. It has a 6.72-inch 120Hz screen, a Unisoc T760 chip and a 5,000mAh battery with 18W charging.</li>
+                <li>Moto G85: launched in India in July 2024 as the first phone in the country with the Snapdragon 6s Gen 3. Smartprix lists it at about ₹17,840.</li>
+                <li>Motorola Edge 50 series: the Edge 50 Pro was listed at ₹30,999 and the Edge 50 Fusion at ₹22,790 in 2024. The Edge 50 Neo was priced at ₹18,999 in a late 2025 price list.</li>
+                <li>Motorola Edge 40 Neo: listed at ₹20,999 in September 2023.</li>
+                <li>Moto G62 5G: launched in India in August 2022 as Motorola&apos;s cheapest 5G phone at the time.</li>
+              </ul>
+
+              <p>
+                I could not verify current offers for the Moto G32, Motorola G52 or the standard Edge 40, so check live Flipkart stock before you plan around a price. For an older Moto 5G phone, confirm that the seller is Motorola or an authorised retailer, since a third-party listing may not carry Motorola&apos;s own offers or warranty.
+              </p>
             </div>
           </div>
-        </div>
 
+          <hr className="my-10 border-gray-200" />
+
+          {/* FAQs Section Header in H3 */}
+          <h3 className="text-2xl font-black text-black mt-16 mb-8">
+            FAQ
+          </h3>
+
+          {/* FAQ List */}
+          <div className="space-y-4">
+            
+            <div className="bg-white p-6 rounded-2xl border border-gray-100 shadow-sm space-y-2">
+              <h3 className="font-black text-black text-base">
+                Is there one working Motorola coupon code for every phone?
+              </h3>
+              <p className="text-gray-600 text-sm leading-relaxed">
+                No. Motorola coupons are tied to a model, a time window and a redemption route such as support or a partner store, so any &quot;universal&quot; Motorola promo code deserves suspicion.
+              </p>
+            </div>
+
+            <div className="bg-white p-6 rounded-2xl border border-gray-100 shadow-sm space-y-2">
+              <h3 className="font-black text-black text-base">
+                Can I use an exchange bonus and a bank offer together on motorola.in?
+              </h3>
+              <p className="text-gray-600 text-sm leading-relaxed">
+                Motorola&apos;s terms on its own site say you can use either the exchange offer or the bank offer, not both. Check Flipkart&apos;s checkout separately.
+              </p>
+            </div>
+
+            <div className="bg-white p-6 rounded-2xl border border-gray-100 shadow-sm space-y-2">
+              <h3 className="font-black text-black text-base">
+                Do I get a coupon from Motorola support?
+              </h3>
+              <p className="text-gray-600 text-sm leading-relaxed">
+                Sometimes. In early 2026 the Signature phone&apos;s Moto Watch coupon was issued only after a WhatsApp request with the invoice and IMEI.
+              </p>
+            </div>
+
+            <div className="bg-white p-6 rounded-2xl border border-gray-100 shadow-sm space-y-2">
+              <h3 className="font-black text-black text-base">
+                When are Motorola phones cheapest?
+              </h3>
+              <p className="text-gray-600 text-sm leading-relaxed">
+                Flipkart&apos;s Republic Day, Freedom Sale and Big Billion Days have carried the deepest Motorola cuts in the data above. Prices move, so check the live listing.
+              </p>
+            </div>
+
+            <div className="bg-white p-6 rounded-2xl border border-gray-100 shadow-sm space-y-2">
+              <h3 className="font-black text-black text-base">
+                Does Jio give Motorola buyers coupons?
+              </h3>
+              <p className="text-gray-600 text-sm leading-relaxed">
+                For some models yes. The terms of the Moto g67 offer say the phone must be bought on or after November 6, 2025 and activated on Jio.
+              </p>
+            </div>
+
+          </div>
+
+          <hr className="my-10 border-gray-200" />
+
+          <p>
+            The best Motorola deal comes from timing a Flipkart sale, picking either a bank offer or an exchange where the site says you cannot have both, and checking the terms of any coupon before you pay.
+          </p>
+
+        </div>
       </div>
+
+      {/* Sidebar Column */}
+      <div className="space-y-10">
+        <div className="bg-[#f0eeff] rounded-[40px] p-10 border border-[#5B4FBE]/5">
+          <h3 className="text-black font-black text-lg mb-8 uppercase tracking-widest">
+            Popular Motorola Searches
+          </h3>
+          <div className="flex flex-wrap gap-2.5">
+            {["Motorola Coupons", "Moto G Series Deals", "Motorola Edge Offers", "Motorola Razr Deals", "Bank Card Discounts", "Exchange Bonus", "CouponsClouds Home"].map(tag => (
+              <span
+                key={tag}
+                className="bg-white px-4 py-2.5 rounded-full text-[12px] font-black text-[#5B4FBE] uppercase tracking-widest shadow-sm border border-white"
+              >
+                {tag}
+              </span>
+            ))}
+          </div>
+        </div>
+      </div>
+
     </div>
-  </section>
+  </div>
+</section>
 
   {/* ==========================================
       INTERACTIVE CODE COPYING MODAL / POPUP

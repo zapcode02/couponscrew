@@ -106,7 +106,7 @@ export default function VaybroxStore() {
                     <h1 className="text-3xl font-black text-[#1A1A2E] tracking-tight">Vaybrox Coupon Codes</h1>
                   </div>
                   <p className="text-sm md:text-base leading-relaxed text-[#4A4A6A]">
-                    Save more on refurbished phones and electronics with the latest Vaybrox coupon code and Vaybrox discount code. Use code SAVE10 at checkout to get 10% OFF on eligible orders. Browse our verified Vaybrox offers and get the best deals on quality refurbished devices.
+                    Save more on refurbished phones and electronics with the latest Vaybrox coupon code and Vaybrox discount code. Use code VAYBROX199 at checkout to get 10% OFF on eligible orders. Browse our verified Vaybrox offers and get the best deals on quality refurbished devices.
                   </p>
                 </div>
               </div>

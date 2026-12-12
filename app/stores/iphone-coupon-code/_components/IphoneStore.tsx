@@ -76,7 +76,7 @@ export default function IphoneStore() {
                 <div className="flex-1 space-y-4">
                   <h1 className="text-3xl font-black text-[#1A1A2E] tracking-tight">iPhone Coupon Codes</h1>
                   <p className="text-sm md:text-base leading-relaxed text-[#4A4A6A]">
-                    Upgrade your tech for less with a iPhone Coupon Code and unlock huge savings in Dec 2026. Verified offers include up to 87% off the iPhone Nirvana Ivy, 86% off the Storm Call 3 smartwatch, and 82% off the Nirvana Ion ANC earbuds. Looking for a discount code? You'll also find deals on Airdopes earbuds, Rockerz neckbands, Bluetooth speakers, soundbars, power banks, and smartwatches, with prices starting from ₹799 through regularly updated promotions.
+                    Looking for the latest iPhone Coupon Code offers? Shop the new iPhone Duo from ₹2,99,900, iPhone 18 Pro from ₹1,64,900, iPhone Air from ₹1,49,900, or iPhone 16 from ₹89,900. These verified offers are regularly updated for Dec 2026, making it easier to compare Apple's newest smartphones before you buy. Check the latest iPhone Discount Code deals to explore current pricing, flexible EMI options, and premium features across the newest iPhone lineup.
                   </p>
                 </div>
               </div>

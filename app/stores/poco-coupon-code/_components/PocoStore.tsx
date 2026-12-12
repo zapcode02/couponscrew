@@ -76,7 +76,7 @@ export default function PocoStore() {
                 <div className="flex-1 space-y-4">
                   <h1 className="text-3xl font-black text-[#1A1A2E] tracking-tight">POCO Coupon Codes</h1>
                   <p className="text-sm md:text-base leading-relaxed text-[#4A4A6A]">
-                    Upgrade your tech for less with a POCO Coupon Code and unlock huge savings in Dec 2026. Verified offers include up to 87% off the POCO Nirvana Ivy, 86% off the Storm Call 3 smartwatch, and 82% off the Nirvana Ion ANC earbuds. Looking for a discount code? You'll also find deals on Airdopes earbuds, Rockerz neckbands, Bluetooth speakers, soundbars, power banks, and smartwatches, with prices starting from ₹799 through regularly updated promotions.
+                    Unlock bigger savings with a POCO Coupon Code featuring up to 90% off select deals, up to 40% off smartphones, and POCO mobiles starting from ₹12,999. You can also grab the latest POCO 4 Gen 5 from ₹18,999 or a curved AMOLED smartphone from ₹15,999 during launch offers. Our regularly updated offers for Dec 2026 include the latest POCO Discount Code deals, making it easier to save on smartphones, accessories, and exclusive launch promotions.
                   </p>
                 </div>
               </div>

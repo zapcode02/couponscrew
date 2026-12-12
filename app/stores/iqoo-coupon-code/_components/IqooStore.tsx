@@ -76,7 +76,7 @@ export default function IqooStore() {
                 <div className="flex-1 space-y-4">
                   <h1 className="text-3xl font-black text-[#1A1A2E] tracking-tight">iQOO Coupon Codes</h1>
                   <p className="text-sm md:text-base leading-relaxed text-[#4A4A6A]">
-                    Upgrade your tech for less with a iQOO Coupon Code and unlock huge savings in Dec 2026. Verified offers include up to 87% off the iQOO Nirvana Ivy, 86% off the Storm Call 3 smartwatch, and 82% off the Nirvana Ion ANC earbuds. Looking for a discount code? You'll also find deals on Airdopes earbuds, Rockerz neckbands, Bluetooth speakers, soundbars, power banks, and smartwatches, with prices starting from ₹799 through regularly updated promotions.
+                    Grab the latest iQOO Coupon Code offers in Dec 2026 and save up to 41% on the Z11 Lite 44W 5G or 34% on the Z10 Lite 5G. You can also enjoy 39% off selected Z11x 5G models and 23% off the flagship iQOO 15R. These verified deals cover budget and premium smartphones, making it easier to upgrade for less. Check every working iQOO Discount Code before checkout to maximize your savings on eligible devices.
                   </p>
                 </div>
               </div>
@@ -185,281 +185,382 @@ export default function IqooStore() {
 
           <aside className="w-full lg:w-80 flex-shrink-0 self-start space-y-6 order-2">
 
-            <div className="bg-white border border-[#E8E8F0] rounded-3xl p-6 shadow-xs text-left max-w-3xl mx-auto my-6">
-  <h3 className="font-extrabold text-[#1A1A2E] text-lg mb-4 tracking-tight border-b border-[#E8E8F0] pb-3 select-none">
-    How to Use a iQOO Discount Code
-  </h3>
-
-  <ol className="space-y-3.5 text-xs font-semibold text-[#4A4A6A] list-decimal list-inside">
-    <li className="leading-relaxed">
-      <span className="text-[#2C2C40]">
-        Go to iQOO-lifestyle.com and add your product to the cart.
-      </span>
-    </li>
-    <li className="leading-relaxed">
-      <span className="text-[#2C2C40]">
-        On the cart page, click "Apply Coupon" or look for the discount code field.
-      </span>
-    </li>
-    <li className="leading-relaxed">
-      <span className="text-[#2C2C40]">
-        Type the iQOO Coupon Code exactly as shown — codes are case-sensitive.
-      </span>
-    </li>
-    <li className="leading-relaxed">
-      <span className="text-[#2C2C40]">
-        Click Apply and confirm the discount has been deducted.
-      </span>
-    </li>
-    <li className="leading-relaxed">
-      <span className="text-[#2C2C40]">
-        Choose prepaid payment (UPI, card, net banking) if using iQOOHEAD or any prepaid-specific code — COD orders won't trigger the prepaid discount.
-      </span>
-    </li>
-    <li className="leading-relaxed">
-      <span className="text-[#2C2C40]">
-        Complete the order. iQOO applies the discount before the final payment screen, so verify the saving is reflected before you confirm.
-      </span>
-    </li>
-  </ol>
-
-  <p className="mt-4 pt-3.5 border-t border-[#E8E8F0] text-xs font-semibold text-[#2C2C40] leading-relaxed">
-    iQOO runs active flash sales and Payday offers that can offer 50–80% off on select products automatically — no code needed during those windows. If you're buying during a sale event, compare the sale price against the code-discounted regular price to confirm which is lower.
-  </p>
-</div>
-
 <div className="bg-white border border-[#E8E8F0] rounded-3xl p-6 shadow-xs text-left max-w-3xl mx-auto my-6">
   <h3 className="font-extrabold text-[#1A1A2E] text-lg mb-4 tracking-tight border-b border-[#E8E8F0] pb-3 select-none">
-    From Cables to India's #1 Audio Brand: iQOO's Story
+    iQOO Promo Code for Students and New Users
   </h3>
 
   <div className="space-y-3.5 text-xs font-semibold text-[#2C2C40] leading-relaxed">
     <p>
-      iQOO was founded in 2016 by Aman Gupta and Sameer Mehta in Gurugram, bootstrapped with roughly ₹30 lakh. The company didn't start with earphones — it started with cables. The original business was selling durable, affordable charging cables and earphone accessories into a market where the standard was cheap cables that broke in weeks. That problem-first approach carried forward when iQOO moved into audio hardware.
+      iQOO's e-store registration page gives new accounts a ₹1,000 voucher that is valid for 90 days and works only on the mobiles listed under that programme. The page has no date, so check the current terms on the e-store.
     </p>
-
     <p>
-      By 2026, iQOO holds a 29.2% share of India's wearables market according to IDC's annual report — the largest share of any brand in the category. The company posted ₹2,931 crore in operating revenue for FY26, with profit after tax of ₹84.5 crore — a 38% improvement over the previous year. Its wearables segment turned profitable in FY26 for the first time.
-    </p>
-
-    <p>
-      The brand calls its customers iQOOheads. It's not a formal loyalty program — more a cultural positioning that the brand has built around music, sports, and young Indian buyers who want audio gear that looks good and doesn't cost what international brands charge. iQOO currently sells through Amazon, Flipkart, and its own website, as well as offline retail. The distribution width is part of why codes and sale prices vary by platform.
-    </p>
-
-    <p>
-      One thing worth knowing for buyers: iQOO's official website often carries codes and prepaid discounts not available on third-party marketplaces. If you're buying a iQOO product and not checking iQOO-lifestyle.com directly, you may be missing the best available price.
+      The iQOO Student Program works like this: sign in on the iQOO website or app, verify through a third-party verification service, and receive a coupon of up to ₹1,000. iQOO's community post says the coupon expires after a fixed period, works only on eligible devices on the iQOO e-store, cannot be transferred or exchanged for cash, and can be used once per student.
     </p>
   </div>
 </div>
 
+<div className="bg-white border border-[#E8E8F0] rounded-3xl p-6 shadow-xs text-left max-w-3xl mx-auto my-6">
+  <h3 className="font-extrabold text-[#1A1A2E] text-lg mb-4 tracking-tight border-b border-[#E8E8F0] pb-3 select-none">
+    Real iQOO Sale Prices From 2026
+  </h3>
+
+  <p className="text-xs font-semibold text-[#2C2C40] leading-relaxed mb-4">
+    These show how much stacking saved on live listings.
+  </p>
+
+  <ul className="space-y-3.5 text-xs font-semibold text-[#4A4A6A] list-disc list-inside mb-6">
+    <li className="leading-relaxed">
+      <span className="font-extrabold text-[#1A1A2E]">iQOO 15 (Flagship Days, June 8 to 11):</span>{" "}
+      <span className="text-[#2C2C40]">
+        ₹66,999 against an MRP of ₹72,999, made up of a ₹4,000 coupon and a ₹2,000 bank offer, with no-cost EMI up to 24 months. Sold only on the iQOO e-store and Amazon.in.
+      </span>
+    </li>
+    <li className="leading-relaxed">
+      <span className="font-extrabold text-[#1A1A2E]">iQOO 15R (same sale):</span>{" "}
+      <span className="text-[#2C2C40]">
+        ₹42,999 against ₹46,999, with a ₹2,000 coupon and a ₹2,000 bank offer.
+      </span>
+    </li>
+    <li className="leading-relaxed">
+      <span className="font-extrabold text-[#1A1A2E]">iQOO Neo 10 (same sale):</span>{" "}
+      <span className="text-[#2C2C40]">
+        ₹34,999 against ₹37,999 with a ₹3,000 bank offer.
+      </span>
+    </li>
+    <li className="leading-relaxed">
+      <span className="font-extrabold text-[#1A1A2E]">iQOO 15 (Diwali 2026 on Amazon):</span>{" "}
+      <span className="text-[#2C2C40]">
+        ₹77,999, down from ₹85,999, with an ICICI Amazon Pay credit card bank offer of up to ₹8,000 on the iQOO 15 and ₹4,000 on the iQOO Z11. The offers ran until November 5, and the Z11, Z11x and Z11xa also carried coupons of up to ₹5,000.
+      </span>
+    </li>
+    <li className="leading-relaxed">
+      <span className="font-extrabold text-[#1A1A2E]">iQOO Z11 5G (Flagship Days, ended December 6):</span>{" "}
+      <span className="text-[#2C2C40]">
+        listed at ₹34,999 for the 6GB+128GB variant, and under ₹31,000 with eligible bank offers.
+      </span>
+    </li>
+  </ul>
+
+  <h3 className="font-extrabold text-[#1A1A2E] text-lg mb-4 tracking-tight border-b border-[#E8E8F0] pb-3 select-none">
+    iQOO 5G Phones: Which Series Gets Which Offers
+  </h3>
+
+  <p className="text-xs font-semibold text-[#2C2C40] leading-relaxed mb-4">
+    iQOO's 5G lineup in India has three tiers, and sale offers follow them.
+  </p>
+
+  <ul className="space-y-3.5 text-xs font-semibold text-[#4A4A6A] list-disc list-inside">
+    <li className="leading-relaxed">
+      <span className="font-extrabold text-[#1A1A2E]">Z series (iQOO Z10, iQOO Z11 and the Z11x variants):</span>{" "}
+      <span className="text-[#2C2C40]">
+        the entry to mid-range models. In the 2026 Diwali offers, the Z11, Z11x and Z11xa all carried Amazon coupons of up to ₹5,000.
+      </span>
+    </li>
+    <li className="leading-relaxed">
+      <span className="font-extrabold text-[#1A1A2E]">Neo series:</span>{" "}
+      <span className="text-[#2C2C40]">
+        iQOO reintroduced the Neo 10 in new colours in 2026 instead of launching a successor, and the sources I found did not confirm an India launch for the iQOO Neo 11. The Neo 10 is the Neo model with live deals.
+      </span>
+    </li>
+    <li className="leading-relaxed">
+      <span className="font-extrabold text-[#1A1A2E]">Numbered flagships (iQOO 15 and iQOO 15R):</span>{" "}
+      <span className="text-[#2C2C40]">
+        these carry the biggest coupons and are also sold at vivo exclusive stores and offline stores.
+      </span>
+    </li>
+  </ul>
+</div>
+            
           </aside>
         </div>
       </section>
 
       <>
-  <section className="py-24 bg-[#f5f5f5]">
-    <div className="container mx-auto px-4 max-w-7xl">
-      <div className="grid grid-cols-1 lg:grid-cols-[1fr_380px] gap-20">
+      
+        <section className="py-24 bg-[#f5f5f5]">
+  <div className="container mx-auto px-4 max-w-7xl">
+    <div className="grid grid-cols-1 lg:grid-cols-[1fr_380px] gap-20">
 
-        {/* Main Content Column */}
-        <div className="prose max-w-none">
-          
-          {/* Main Title - H2 */}
-          <h2 className="text-3xl font-black text-black mb-10 leading-tight italic">
-            iQOO Coupon Code: Save on Earphones, Headphones and Smartwatches in India (December 2026)
-          </h2>
+      {/* Main Content Column */}
+      <div className="prose max-w-none">
+        
+        {/* Main Title - Top Heading in H2 */}
+        <h2 className="text-3xl font-black text-black mb-10 leading-tight italic">
+          iQOO Coupon Code: Real Ways to Save on iQOO Phones in India
+        </h2>
 
-          <div className="text-gray-600 font-normal leading-relaxed space-y-6">
-            <p>
-              A iQOO Coupon Code is a promo code entered at checkout on iQOO-lifestyle.com to reduce the price of earphones, earbuds, headphones, neckbands, smartwatches, or accessories. iQOO's most broadly applicable code right now is iQOOHEAD, which gives an extra 5% off on prepaid orders sitewide — confirmed directly on iQOO-lifestyle.com's coupon page. For flat rupee savings, BIG100 (₹100 off) has the highest verified success rate among active codes. For multi-product orders, iQOO6 (6% off on 2 or more items) reduces the per-unit cost on bulk buys.
-            </p>
+        <div className="text-gray-600 font-normal leading-relaxed space-y-6">
+          <p>
+            An iQOO coupon code is a discount you apply on the iQOO e-store or claim on Amazon, where most iQOO phones are sold. iQOO also runs bank offers, exchange bonuses and sale prices that need no code at all. iQOO is a vivo-owned brand, so its offers are separate from the vivo store but follow a similar pattern: a coupon, a bank offer and an exchange, stacked during a sale.
+          </p>
 
-            <div>
-              <div className="space-y-4 text-slate-700">
-                <h3 className="text-xl font-black text-[#5B4FBE] mb-4">
-                  The iQOO Product Range: What to Buy and When
-                </h3>
+          <div>
+            <div className="space-y-4 text-slate-700">
+              <h3 className="text-xl font-black text-[#5B4FBE] mb-4">
+                How to Use an iQOO Coupon Code
+              </h3>
 
-                <p>
-                  iQOO's catalogue is wide enough that picking the right product requires some navigation. The brand covers five main audio categories with meaningful differences between them.
-                </p>
+              <ol className="list-decimal pl-6 space-y-2">
+                <li>On the iQOO e-store (website or app), sign in and add an eligible phone to your cart.</li>
+                <li>Apply the coupon or voucher at checkout. Student and new-user coupons are credited to your account first.</li>
+                <li>On Amazon, look for the coupon badge on the iQOO product page and claim it before you add the phone to the cart.</li>
+                <li>Pay with the bank card named in the offer, since bank discounts are tied to specific cards.</li>
+                <li>Check the discount in the order summary before you confirm.</li>
+              </ol>
 
-                <p>
-                  <strong>Truly wireless earbuds (Airdopes series):</strong> iQOO's Airdopes are the most popular category. Models like the Airdopes 141 and 181 are budget TWS options in the ₹800–₹1,500 range. The Airdopes Alpha sits higher with better drivers and noise handling. These are for users who want wireless, compact earbuds for daily use, commuting, and casual listening.
-                </p>
+              <p>
+                Amazon&apos;s iQOO coupons are claim buttons on the product page. There is usually no code to type.
+              </p>
 
-                <p>
-                  <strong>Neckbands:</strong> iQOO's Rockerz neckband series (like the Rockerz 255 and 333) connects behind the neck and is preferred by gym users and outdoor runners — the magnetic earpiece tips hold together when not in use and the form factor is harder to lose than TWS buds. Battery life is typically longer than TWS in this price range. Prices run from ₹700–₹2,000.
-                </p>
+              <hr className="my-6 border-slate-200" />
 
-                <p>
-                  <strong>Over-ear headphones:</strong> The Rockerz 450 and 550 series are over-ear wireless headphones in the ₹1,500–₹3,500 range. These make sense for home listening, work-from-home use, and situations where you want passive sound isolation without the premium of active noise cancellation. If you need ANC, iQOO's higher-end headphone models carry it.
-                </p>
+              <h3 className="text-xl font-black text-[#5B4FBE] mb-4">
+                iQOO Discount Code vs Other iQOO Offers
+              </h3>
 
-                <p>
-                  <strong>Wired earphones:</strong> The Bassheads series covers wired earphones from ₹300 upward. For users who prefer a wired connection — lower latency for video editing or gaming, no charging required, simpler pairing — the Bassheads remain one of iQOO's most volume-consistent categories.
-                </p>
-
-                <p>
-                  <strong>Smartwatches:</strong> iQOO's Wave series smartwatches (Wave Pro, Wave Sigma) run from ₹1,500–₹3,500 and cover fitness tracking, SpO2, heart rate monitoring, and calling features. They're not competing with Apple Watch or Galaxy Watch on features — they're competing on price-to-feature ratio for first-time smartwatch buyers.
-                </p>
-
-                <hr className="my-6 border-slate-200" />
-
-                <h3 className="text-xl font-black text-[#5B4FBE] mb-4">
-                  Understanding iQOO's Model Numbers
-                </h3>
-
-                <p>
-                  iQOO uses a numbering system in its product names that's worth understanding before you search for a code or buy.
-                </p>
-
-                <p>
-                  In the Airdopes range, higher model numbers generally indicate newer generations or better specifications — Airdopes 181 is a step above the Airdopes 141. But this isn't a strict rule across all categories: the numbers sometimes indicate specific sub-series rather than a simple hierarchy. For the Rockerz headphone and neckband range, the 500-series models are generally the premium tier and the 200–300-series covers everyday options.
-                </p>
-
-                <p>
-                  What matters for buying decisions: when two models have the same code working, the higher-numbered model in the same sub-series (say Airdopes 181 vs 141) will give you a better-performing product at a higher base price. Applying a flat ₹500 code is worth more in percentage terms on a ₹1,000 product than on a ₹2,000 one, but the lower-priced model may not have the driver quality or battery life of the pricier one. The sweet spot for most buyers is a mid-range Airdopes or Rockerz model at sale price, which gives you roughly 60–70% of the flagship experience at 40–50% of the cost.
-                </p>
-
-                <hr className="my-6 border-slate-200" />
-
-                <h3 className="text-xl font-black text-[#5B4FBE] mb-4">
-                  iQOO Website vs Amazon vs Flipkart: Where to Buy
-                </h3>
-
-                <p>
-                  iQOO products are available across all three channels and prices regularly differ between them. This matters for how you use a iQOO discount code.
-                </p>
-
-                <p>
-                  <strong>On iQOO-lifestyle.com:</strong> The official site runs its own prepaid discount (iQOOHEAD, 5% extra) and coupon codes that don't work on third-party marketplaces. If you have a iQOO code from CouponsCrew, it will apply on the official site, not on Amazon or Flipkart. The official site also occasionally has limited-edition colours and bundles not available on marketplaces.
-                </p>
-
-                <p>
-                  <strong>On Amazon and Flipkart:</strong> These platforms run their own sale events (Great Indian Festival, Big Billion Days, Prime Day) where iQOO products can be discounted 40–70% — often steeper than the official site's standard sale. iQOO-specific coupon codes won't work here, but platform-level bank card discounts and wallet cashback offers can stack on top of the sale price.
-                </p>
-
-                <p>
-                  The practical strategy: check the iQOO website with the best available code and compare it against the current marketplace price. During non-sale periods, the iQOO site with a code usually wins. During major Amazon and Flipkart sale events, the marketplace price often goes lower than what any code can match on the official site.
-                </p>
-
-                <hr className="my-6 border-slate-200" />
-
-                <h3 className="text-xl font-black text-[#5B4FBE] mb-4">
-                  iQOO Promo Code Not Working? Here's Why
-                </h3>
-
-                <p>
-                  <strong>Prepaid code with COD selected.</strong> iQOOHEAD is a prepaid offer — it won't apply if you select cash on delivery at payment. Switch to UPI, debit card, credit card, or net banking.
-                </p>
-
-                <p>
-                  <strong>Product-specific code on the wrong model.</strong> UNLOCK15 is for the Airdopes 163. If your cart has a Rockerz neckband or any other model, the code will reject. These model-locked codes appear during product launches or sales on specific stock.
-                </p>
-
-                <p>
-                  <strong>Code already expired.</strong> iQOO runs seasonal codes — MONSOON500 and SUMMER500 are season-specific and are likely inactive outside those windows even if the string appears on third-party lists. Check CouponsCrew for the currently active set before trying a code you found elsewhere.
-                </p>
-
-                <p>
-                  <strong>Multiple codes applied.</strong> The iQOO site allows one coupon code per order. If you've already applied one code, entering a second will reject. Remove the first code and try the new one.
-                </p>
-
-                <p>
-                  <strong>Cart minimum not met.</strong> Some flat-off codes (BTXDD for ₹500 off) may require a minimum cart value not shown publicly — if the discount doesn't apply on a small order, try adding a second item to push the total higher.
-                </p>
-              </div>
-            </div>
-
-            <hr className="my-10 border-gray-200" />
-
-            {/* FAQs Section Header */}
-            <h3 className="text-2xl font-black text-black mt-16 mb-8">
-              Frequently Asked Questions
-            </h3>
-
-            {/* FAQ List */}
-            <div className="space-y-4">
-              
-              <div className="bg-white p-6 rounded-2xl border border-gray-100 shadow-sm space-y-2">
-                <h3 className="font-black text-black text-base">
-                  What is the best iQOO Coupon Code right now?
-                </h3>
-                <p className="text-gray-600 text-sm leading-relaxed">
-                  iQOOHEAD gives an extra 5% off on all prepaid orders on iQOO-lifestyle.com and is confirmed on iQOO's official coupon page. For flat savings, BIG100 (₹100 off) has a consistently high success rate. For multi-product orders, iQOO6 (6% off on 2+ items) gives a percentage discount that scales with order size. Check CouponsCrew for the most current verified codes before checkout.
-                </p>
+              <div className="overflow-x-auto my-8">
+                <table className="w-full text-left border-collapse bg-white rounded-2xl shadow-sm overflow-hidden">
+                  <thead>
+                    <tr className="bg-[#5B4FBE] text-white">
+                      <th className="p-4 font-bold">Deal type</th>
+                      <th className="p-4 font-bold">Where</th>
+                      <th className="p-4 font-bold">How it works</th>
+                    </tr>
+                  </thead>
+                  <tbody className="divide-y divide-gray-100 text-sm text-gray-700">
+                    <tr>
+                      <td className="p-4 font-semibold">New user voucher</td>
+                      <td className="p-4">iQOO e-store</td>
+                      <td className="p-4">₹1,000 voucher on registration, valid 90 days on listed mobiles</td>
+                    </tr>
+                    <tr className="bg-gray-50/50">
+                      <td className="p-4 font-semibold">Student coupon</td>
+                      <td className="p-4">iQOO e-store, app</td>
+                      <td className="p-4">Verify student status, get a coupon worth up to ₹1,000, one use per student</td>
+                    </tr>
+                    <tr>
+                      <td className="p-4 font-semibold">Amazon coupon</td>
+                      <td className="p-4">Amazon</td>
+                      <td className="p-4">Claim on the product page, for example ₹4,000 to ₹6,000 on selected phones in 2026 sales</td>
+                    </tr>
+                    <tr className="bg-gray-50/50">
+                      <td className="p-4 font-semibold">Bank card offer</td>
+                      <td className="p-4">Amazon, iQOO e-store</td>
+                      <td className="p-4">Applied at payment for named cards such as ICICI, HDFC, Axis and SBI</td>
+                    </tr>
+                    <tr>
+                      <td className="p-4 font-semibold">Exchange bonus</td>
+                      <td className="p-4">Amazon, iQOO e-store</td>
+                      <td className="p-4">Extra value on top of the old phone&apos;s quote</td>
+                    </tr>
+                    <tr className="bg-gray-50/50">
+                      <td className="p-4 font-semibold">No-cost EMI</td>
+                      <td className="p-4">Amazon, iQOO e-store</td>
+                      <td className="p-4">Offered on selected models for up to 24 months in some sales</td>
+                    </tr>
+                  </tbody>
+                </table>
               </div>
 
-              <div className="bg-white p-6 rounded-2xl border border-gray-100 shadow-sm space-y-2">
-                <h3 className="font-black text-black text-base">
-                  Can I use a iQOO discount code on Amazon or Flipkart?
-                </h3>
-                <p className="text-gray-600 text-sm leading-relaxed">
-                  No. iQOO Coupon Codes apply only on iQOO-lifestyle.com. Amazon and Flipkart have their own discount structures — platform bank card offers and sale events — that work independently of iQOO's own codes.
-                </p>
+              <hr className="my-6 border-slate-200" />
+
+              <h3 className="text-xl font-black text-[#5B4FBE] mb-4">
+                Older iQOO Models: iQOO 11, 10, 9, 9 Pro, 7, Neo 7, Z7, Z7 Pro and Z6
+              </h3>
+
+              <p>
+                Searches for older models (iQOO 11, also typed iQOO11, iQOO 10 or iQOO10, iQOO 9, iQOO 9 Pro, iQOO 7, iQOO Neo 6, iQOO Z6 and iQOO Z7) mostly lead to old sale prices. Here is the most reliable data I found, from Amazon Great Indian Festival 2023, so treat it as history and not as a live price:
+              </p>
+
+              <div className="overflow-x-auto my-8">
+                <table className="w-full text-left border-collapse bg-white rounded-2xl shadow-sm overflow-hidden">
+                  <thead>
+                    <tr className="bg-[#5B4FBE] text-white">
+                      <th className="p-4 font-bold">Model</th>
+                      <th className="p-4 font-bold">MRP then</th>
+                      <th className="p-4 font-bold">Festival effective price (2023)</th>
+                    </tr>
+                  </thead>
+                  <tbody className="divide-y divide-gray-100 text-sm text-gray-700">
+                    <tr>
+                      <td className="p-4 font-semibold">iQOO 11</td>
+                      <td className="p-4">₹59,999</td>
+                      <td className="p-4">₹47,999</td>
+                    </tr>
+                    <tr className="bg-gray-50/50">
+                      <td className="p-4 font-semibold">iQOO 9</td>
+                      <td className="p-4">₹42,990</td>
+                      <td className="p-4">₹27,990</td>
+                    </tr>
+                    <tr>
+                      <td className="p-4 font-semibold">iQOO 9 Pro</td>
+                      <td className="p-4">₹64,990</td>
+                      <td className="p-4">₹37,990</td>
+                    </tr>
+                    <tr className="bg-gray-50/50">
+                      <td className="p-4 font-semibold">iQOO Neo 7</td>
+                      <td className="p-4">₹27,999</td>
+                      <td className="p-4">₹25,999</td>
+                    </tr>
+                    <tr>
+                      <td className="p-4 font-semibold">iQOO Z7 Pro</td>
+                      <td className="p-4">₹23,999</td>
+                      <td className="p-4">₹21,499</td>
+                    </tr>
+                  </tbody>
+                </table>
               </div>
 
-              <div className="bg-white p-6 rounded-2xl border border-gray-100 shadow-sm space-y-2">
-                <h3 className="font-black text-black text-base">
-                  Does iQOO offer a warranty on its products?
-                </h3>
-                <p className="text-gray-600 text-sm leading-relaxed">
-                  iQOO products carry a manufacturer's warranty (typically 1 year for audio products). Claims are handled through iQOO's customer support and service centres. The warranty doesn't cover physical damage or water damage beyond the product's rated resistance level.
-                </p>
+              <p>
+                I could not verify current offers for the iQOO 7, iQOO 10, iQOO Neo 6 or iQOO Z6, so check live Amazon stock and the iQOO e-store before you plan around any of these. Older models often sell out, and a refurbished listing is a different product with a different warranty.
+              </p>
+
+              <hr className="my-6 border-slate-200" />
+
+              <h3 className="text-xl font-black text-[#5B4FBE] mb-4">
+                Best Time to Buy an iQOO Phone: 2026 Sale Calendar
+              </h3>
+
+              <div className="overflow-x-auto my-8">
+                <table className="w-full text-left border-collapse bg-white rounded-2xl shadow-sm overflow-hidden">
+                  <thead>
+                    <tr className="bg-[#5B4FBE] text-white">
+                      <th className="p-4 font-bold">Sale</th>
+                      <th className="p-4 font-bold">When in 2026</th>
+                      <th className="p-4 font-bold">Where</th>
+                    </tr>
+                  </thead>
+                  <tbody className="divide-y divide-gray-100 text-sm text-gray-700">
+                    <tr>
+                      <td className="p-4 font-semibold">Republic Day Sale</td>
+                      <td className="p-4">January 16 to 22</td>
+                      <td className="p-4">Amazon, iQOO e-store</td>
+                    </tr>
+                    <tr className="bg-gray-50/50">
+                      <td className="p-4 font-semibold">Quest Days</td>
+                      <td className="p-4">February 9 to 12</td>
+                      <td className="p-4">Amazon</td>
+                    </tr>
+                    <tr>
+                      <td className="p-4 font-semibold">Amazon Great Summer Sale</td>
+                      <td className="p-4">From May 8 (Neo 10 early access May 5)</td>
+                      <td className="p-4">Amazon</td>
+                    </tr>
+                    <tr className="bg-gray-50/50">
+                      <td className="p-4 font-semibold">Flagship Days</td>
+                      <td className="p-4">June 8 to 11</td>
+                      <td className="p-4">iQOO e-store, Amazon</td>
+                    </tr>
+                    <tr>
+                      <td className="p-4 font-semibold">Amazon Great Indian Festival</td>
+                      <td className="p-4">From October 8</td>
+                      <td className="p-4">Amazon</td>
+                    </tr>
+                    <tr className="bg-gray-50/50">
+                      <td className="p-4 font-semibold">iQOO Diwali offers</td>
+                      <td className="p-4">Until November 5</td>
+                      <td className="p-4">Amazon</td>
+                    </tr>
+                    <tr>
+                      <td className="p-4 font-semibold">Flagship Days</td>
+                      <td className="p-4">Ended December 6</td>
+                      <td className="p-4">Amazon</td>
+                    </tr>
+                  </tbody>
+                </table>
               </div>
-
-              <div className="bg-white p-6 rounded-2xl border border-gray-100 shadow-sm space-y-2">
-                <h3 className="font-black text-black text-base">
-                  Which iQOO earphone is best under ₹1,500?
-                </h3>
-                <p className="text-gray-600 text-sm leading-relaxed">
-                  The Airdopes 181 and Airdopes Alpha are in this range and have strong user reviews for call quality and battery life among budget TWS options. The Rockerz 255 neckband covers similar ground at similar pricing with longer battery life — better for active use. The right pick depends on whether you prefer truly wireless or don't mind the neckband form.
-                </p>
-              </div>
-
-              <div className="bg-white p-6 rounded-2xl border border-gray-100 shadow-sm space-y-2">
-                <h3 className="font-black text-black text-base">
-                  Is iQOO-lifestyle.com safe to buy from?
-                </h3>
-                <p className="text-gray-600 text-sm leading-relaxed">
-                  Yes. iQOO-lifestyle.com is iQOO's official direct-to-consumer website. It uses standard HTTPS payment processing and ships via standard courier services. Orders are refundable as per iQOO's return policy, and the site shows order tracking post-dispatch.
-                </p>
-              </div>
-
-            </div>
-
-            <hr className="my-10 border-gray-200" />
-
-            <p>
-              iQOO's pricing is designed for the Indian market — most of its catalogue sits between ₹500 and ₹5,000, which is where the volume of audio purchases in India happens. The iQOOHEAD prepaid code gives a consistent 5% off that applies to any order on the official site, and stacks reasonably on top of whatever sale price the product is already at. For anyone buying a iQOO product for the first time, applying that code at checkout and paying via UPI or card is the simplest way to get the best price without waiting for a sale event.
-            </p>
-
-          </div>
-        </div>
-
-        {/* Sidebar Column */}
-        <div className="space-y-10">
-          <div className="bg-[#f0eeff] rounded-[40px] p-10 border border-[#5B4FBE]/5">
-            <h3 className="text-black font-black text-lg mb-8 uppercase tracking-widest">
-              Popular iQOO Searches
-            </h3>
-            <div className="flex flex-wrap gap-2.5">
-              {["iQOO Coupons", "iQOO Airdopes Offers", "Rockerz Headphones Deals", "iQOO Smartwatch Discounts", "iQOOHEAD Code", "Prepaid Offers", "CouponsCrew Home"].map(tag => (
-                <span
-                  key={tag}
-                  className="bg-white px-4 py-2.5 rounded-full text-[12px] font-black text-[#5B4FBE] uppercase tracking-widest shadow-sm border border-white"
-                >
-                  {tag}
-                </span>
-              ))}
             </div>
           </div>
-        </div>
 
+          <hr className="my-10 border-gray-200" />
+
+          {/* FAQs Section Header in H3 */}
+          <h3 className="text-2xl font-black text-black mt-16 mb-8">
+            FAQ
+          </h3>
+
+          {/* FAQ List */}
+          <div className="space-y-4">
+            
+            <div className="bg-white p-6 rounded-2xl border border-gray-100 shadow-sm space-y-2">
+              <h3 className="font-black text-black text-base">
+                Is there a working iQOO coupon code for every phone?
+              </h3>
+              <p className="text-gray-600 text-sm leading-relaxed">
+                No. iQOO coupons are tied to a model, a sale or a programme such as the student offer, so treat any &quot;universal&quot; iQOO promo code with suspicion.
+              </p>
+            </div>
+
+            <div className="bg-white p-6 rounded-2xl border border-gray-100 shadow-sm space-y-2">
+              <h3 className="font-black text-black text-base">
+                Do I type a coupon code on Amazon for iQOO?
+              </h3>
+              <p className="text-gray-600 text-sm leading-relaxed">
+                Usually not. On Amazon you claim the coupon on the product page, and the discount shows in your cart.
+              </p>
+            </div>
+
+            <div className="bg-white p-6 rounded-2xl border border-gray-100 shadow-sm space-y-2">
+              <h3 className="font-black text-black text-base">
+                Is iQOO the same as vivo?
+              </h3>
+              <p className="text-gray-600 text-sm leading-relaxed">
+                iQOO is a vivo-owned brand. It has its own e-store, its own models and its own offers, so check the iQOO offer page and not the vivo one before you rely on a coupon.
+              </p>
+            </div>
+
+            <div className="bg-white p-6 rounded-2xl border border-gray-100 shadow-sm space-y-2">
+              <h3 className="font-black text-black text-base">
+                Can I stack a coupon, a bank offer and an exchange?
+              </h3>
+              <p className="text-gray-600 text-sm leading-relaxed">
+                On Amazon and the iQOO e-store these have been combined in the sales listed above. Check the checkout summary to see which ones apply to your cart.
+              </p>
+            </div>
+
+            <div className="bg-white p-6 rounded-2xl border border-gray-100 shadow-sm space-y-2">
+              <h3 className="font-black text-black text-base">
+                When is the cheapest time to buy an iQOO phone?
+              </h3>
+              <p className="text-gray-600 text-sm leading-relaxed">
+                The deepest cuts in 2026 came during the Amazon festival sale in October, the Diwali offers and Flagship Days. Prices move, so check the live listing.
+              </p>
+            </div>
+
+          </div>
+
+          <hr className="my-10 border-gray-200" />
+
+          <p>
+            The best iQOO deal comes from stacking a coupon, a bank offer and an exchange during a sale, not from one code. Read the offer terms for your phone and your card before you pay.
+          </p>
+
+        </div>
       </div>
+
+      {/* Sidebar Column */}
+      <div className="space-y-10">
+        <div className="bg-[#f0eeff] rounded-[40px] p-10 border border-[#5B4FBE]/5">
+          <h3 className="text-black font-black text-lg mb-8 uppercase tracking-widest">
+            Popular iQOO Searches
+          </h3>
+          <div className="flex flex-wrap gap-2.5">
+            {["iQOO Coupons", "iQOO E-Store Deals", "Amazon iQOO Offers", "Student Discount", "Bank Card Discounts", "Exchange Bonus", "CouponsClouds Home"].map(tag => (
+              <span
+                key={tag}
+                className="bg-white px-4 py-2.5 rounded-full text-[12px] font-black text-[#5B4FBE] uppercase tracking-widest shadow-sm border border-white"
+              >
+                {tag}
+              </span>
+            ))}
+          </div>
+        </div>
+      </div>
+
     </div>
-  </section>
+  </div>
+</section>
 
   {/* ==========================================
       INTERACTIVE CODE COPYING MODAL / POPUP

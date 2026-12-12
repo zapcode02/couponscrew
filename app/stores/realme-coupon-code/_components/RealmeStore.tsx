@@ -76,7 +76,7 @@ export default function RealmeStore() {
                 <div className="flex-1 space-y-4">
                   <h1 className="text-3xl font-black text-[#1A1A2E] tracking-tight">Realme Coupon Codes</h1>
                   <p className="text-sm md:text-base leading-relaxed text-[#4A4A6A]">
-                    Upgrade your tech for less with a Realme Coupon Code and unlock huge savings in Dec 2026. Verified offers include up to 87% off the Realme Nirvana Ivy, 86% off the Storm Call 3 smartwatch, and 82% off the Nirvana Ion ANC earbuds. Looking for a discount code? You'll also find deals on Airdopes earbuds, Rockerz neckbands, Bluetooth speakers, soundbars, power banks, and smartwatches, with prices starting from ₹799 through regularly updated promotions.
+                    Upgrade to the latest realme smartphones with a verified realme Coupon Code offering savings of up to ₹20,000 on the realme P4 Power 5G, ₹19,000 on the realme 16T 5G, and ₹16,000 on the realme P4s Lite. You can also enjoy additional bank offers on eligible models and selected variants. Our regularly updated offers for Dec 2026 include the latest realme Discount Code deals, helping you save more on 5G smartphones packed with powerful batteries, fast charging, and advanced cameras.
                   </p>
                 </div>
               </div>
@@ -187,69 +187,71 @@ export default function RealmeStore() {
 
             <div className="bg-white border border-[#E8E8F0] rounded-3xl p-6 shadow-xs text-left max-w-3xl mx-auto my-6">
   <h3 className="font-extrabold text-[#1A1A2E] text-lg mb-4 tracking-tight border-b border-[#E8E8F0] pb-3 select-none">
-    How to Use a Realme Discount Code
+    How to Use a Realme Coupon Code on realme.com
   </h3>
 
   <ol className="space-y-3.5 text-xs font-semibold text-[#4A4A6A] list-decimal list-inside">
     <li className="leading-relaxed">
       <span className="text-[#2C2C40]">
-        Go to Realme-lifestyle.com and add your product to the cart.
+        Log in to realme.com/in or the Realme app.
       </span>
     </li>
     <li className="leading-relaxed">
       <span className="text-[#2C2C40]">
-        On the cart page, click "Apply Coupon" or look for the discount code field.
+        Open "My Coupons" and type the code to add it to your account, or keep it ready for checkout.
       </span>
     </li>
     <li className="leading-relaxed">
       <span className="text-[#2C2C40]">
-        Type the Realme Coupon Code exactly as shown — codes are case-sensitive.
+        Add your phone or accessory to the cart.
       </span>
     </li>
     <li className="leading-relaxed">
       <span className="text-[#2C2C40]">
-        Click Apply and confirm the discount has been deducted.
+        Paste the code at checkout and apply it before paying.
       </span>
     </li>
     <li className="leading-relaxed">
       <span className="text-[#2C2C40]">
-        Choose prepaid payment (UPI, card, net banking) if using RealmeHEAD or any prepaid-specific code — COD orders won't trigger the prepaid discount.
-      </span>
-    </li>
-    <li className="leading-relaxed">
-      <span className="text-[#2C2C40]">
-        Complete the order. Realme applies the discount before the final payment screen, so verify the saving is reflected before you confirm.
+        If you are using a bank offer, pay with that exact card type (credit, debit or EMI) as the offer terms say.
       </span>
     </li>
   </ol>
 
   <p className="mt-4 pt-3.5 border-t border-[#E8E8F0] text-xs font-semibold text-[#2C2C40] leading-relaxed">
-    Realme runs active flash sales and Payday offers that can offer 50–80% off on select products automatically — no code needed during those windows. If you're buying during a sale event, compare the sale price against the code-discounted regular price to confirm which is lower.
+    Coupon codes have a validity window and cannot be sold or exchanged for cash. Always read the campaign terms before you pay.
   </p>
 </div>
 
 <div className="bg-white border border-[#E8E8F0] rounded-3xl p-6 shadow-xs text-left max-w-3xl mx-auto my-6">
   <h3 className="font-extrabold text-[#1A1A2E] text-lg mb-4 tracking-tight border-b border-[#E8E8F0] pb-3 select-none">
-    From Cables to India's #1 Audio Brand: Realme's Story
+    Real Realme Sale Prices From 2026
   </h3>
 
-  <div className="space-y-3.5 text-xs font-semibold text-[#2C2C40] leading-relaxed">
-    <p>
-      Realme was founded in 2016 by Aman Gupta and Sameer Mehta in Gurugram, bootstrapped with roughly ₹30 lakh. The company didn't start with earphones — it started with cables. The original business was selling durable, affordable charging cables and earphone accessories into a market where the standard was cheap cables that broke in weeks. That problem-first approach carried forward when Realme moved into audio hardware.
-    </p>
+  <p className="text-xs font-semibold text-[#2C2C40] leading-relaxed mb-4">
+    Sale prices show how much the stacked offers save compared with a coupon code alone.
+  </p>
 
-    <p>
-      By 2026, Realme holds a 29.2% share of India's wearables market according to IDC's annual report — the largest share of any brand in the category. The company posted ₹2,931 crore in operating revenue for FY26, with profit after tax of ₹84.5 crore — a 38% improvement over the previous year. Its wearables segment turned profitable in FY26 for the first time.
-    </p>
-
-    <p>
-      The brand calls its customers Realmeheads. It's not a formal loyalty program — more a cultural positioning that the brand has built around music, sports, and young Indian buyers who want audio gear that looks good and doesn't cost what international brands charge. Realme currently sells through Amazon, Flipkart, and its own website, as well as offline retail. The distribution width is part of why codes and sale prices vary by platform.
-    </p>
-
-    <p>
-      One thing worth knowing for buyers: Realme's official website often carries codes and prepaid discounts not available on third-party marketplaces. If you're buying a Realme product and not checking Realme-lifestyle.com directly, you may be missing the best available price.
-    </p>
-  </div>
+  <ul className="space-y-3.5 text-xs font-semibold text-[#4A4A6A] list-disc list-inside">
+    <li className="leading-relaxed">
+      <span className="font-extrabold text-[#1A1A2E]">Realme P4 Power 5G (8GB+128GB):</span>{" "}
+      <span className="text-[#2C2C40]">
+        ₹27,999 listed price, ₹2,000 price offer plus ₹2,000 bank offer, ₹23,999 effective price. This was the Flipkart SASA LELE and Realme Anniversary Days sale, May 8 to 15, 2026. The SBI bank offer applied on Flipkart.
+      </span>
+    </li>
+    <li className="leading-relaxed">
+      <span className="font-extrabold text-[#1A1A2E]">Realme GT 7T (8GB+256GB):</span>{" "}
+      <span className="text-[#2C2C40]">
+        ₹34,999 listed price, ₹4,000 bank offer, ₹30,999 effective price in the Republic Day Sale 2026.
+      </span>
+    </li>
+    <li className="leading-relaxed">
+      <span className="font-extrabold text-[#1A1A2E]">Realme Narzo (4GB+64GB):</span>{" "}
+      <span className="text-[#2C2C40]">
+        ₹8,499 listed price, ₹7,999 with a ₹500 coupon in the Narzo Super Saver Days sale, which ran until February 24, 2026 on Amazon and realme.com.
+      </span>
+    </li>
+  </ul>
 </div>
 
           </aside>
@@ -257,209 +259,246 @@ export default function RealmeStore() {
       </section>
 
       <>
-  <section className="py-24 bg-[#f5f5f5]">
-    <div className="container mx-auto px-4 max-w-7xl">
-      <div className="grid grid-cols-1 lg:grid-cols-[1fr_380px] gap-20">
 
-        {/* Main Content Column */}
-        <div className="prose max-w-none">
-          
-          {/* Main Title - H2 */}
-          <h2 className="text-3xl font-black text-black mb-10 leading-tight italic">
-            Realme Coupon Code: Save on Earphones, Headphones and Smartwatches in India (December 2026)
-          </h2>
+      <section className="py-24 bg-[#f5f5f5]">
+  <div className="container mx-auto px-4 max-w-7xl">
+    <div className="grid grid-cols-1 lg:grid-cols-[1fr_380px] gap-20">
 
-          <div className="text-gray-600 font-normal leading-relaxed space-y-6">
-            <p>
-              A Realme Coupon Code is a promo code entered at checkout on Realme-lifestyle.com to reduce the price of earphones, earbuds, headphones, neckbands, smartwatches, or accessories. Realme's most broadly applicable code right now is RealmeHEAD, which gives an extra 5% off on prepaid orders sitewide — confirmed directly on Realme-lifestyle.com's coupon page. For flat rupee savings, BIG100 (₹100 off) has the highest verified success rate among active codes. For multi-product orders, Realme6 (6% off on 2 or more items) reduces the per-unit cost on bulk buys.
-            </p>
+      {/* Main Content Column */}
+      <div className="prose max-w-none">
+        
+        {/* Main Title - Top Heading in H2 */}
+        <h2 className="text-3xl font-black text-black mb-10 leading-tight italic">
+          Realme Coupon Code: How Realme Discounts Actually Work in India
+        </h2>
 
-            <div>
-              <div className="space-y-4 text-slate-700">
-                <h3 className="text-xl font-black text-[#5B4FBE] mb-4">
-                  The Realme Product Range: What to Buy and When
-                </h3>
+        <div className="text-gray-600 font-normal leading-relaxed space-y-6">
+          <p>
+            A Realme coupon code is a typed code you redeem in the &quot;My Coupons&quot; section of realme.com or at its checkout, and Realme also gives most of its savings through sale prices, bank card discounts and exchange offers that need no code at all. Realme sells on three channels (realme.com, Flipkart and Amazon), and each one handles offers differently.
+          </p>
 
-                <p>
-                  Realme's catalogue is wide enough that picking the right product requires some navigation. The brand covers five main audio categories with meaningful differences between them.
-                </p>
+          <div>
+            <div className="space-y-4 text-slate-700">
+              <h3 className="text-xl font-black text-[#5B4FBE] mb-4">
+                Where Realme Coupon Codes Come From
+              </h3>
 
-                <p>
-                  <strong>Truly wireless earbuds (Airdopes series):</strong> Realme's Airdopes are the most popular category. Models like the Airdopes 141 and 181 are budget TWS options in the ₹800–₹1,500 range. The Airdopes Alpha sits higher with better drivers and noise handling. These are for users who want wireless, compact earbuds for daily use, commuting, and casual listening.
-                </p>
+              <p>
+                Realme does not publish one evergreen code. Codes come from campaigns: the official website, the Realme community, and Realme&apos;s social channels run contests and events, and winners receive codes. Past examples include a Diwali daily lucky draw with coupons from ₹500 to ₹1,800 for a &quot;surprise product&quot;.
+              </p>
 
-                <p>
-                  <strong>Neckbands:</strong> Realme's Rockerz neckband series (like the Rockerz 255 and 333) connects behind the neck and is preferred by gym users and outdoor runners — the magnetic earpiece tips hold together when not in use and the form factor is harder to lose than TWS buds. Battery life is typically longer than TWS in this price range. Prices run from ₹700–₹2,000.
-                </p>
+              <p>
+                Partner codes appear too. Realme has listed wallet cashback codes on its offers pages, such as MobiKwik&apos;s MBK1000 and MBK1500, each with a minimum order value, a cashback range and a once-per-user limit. These codes carry specific months and years, so check the date on the offers page before you rely on one.
+              </p>
 
-                <p>
-                  <strong>Over-ear headphones:</strong> The Rockerz 450 and 550 series are over-ear wireless headphones in the ₹1,500–₹3,500 range. These make sense for home listening, work-from-home use, and situations where you want passive sound isolation without the premium of active noise cancellation. If you need ANC, Realme's higher-end headphone models carry it.
-                </p>
+              <hr className="my-6 border-slate-200" />
 
-                <p>
-                  <strong>Wired earphones:</strong> The Bassheads series covers wired earphones from ₹300 upward. For users who prefer a wired connection — lower latency for video editing or gaming, no charging required, simpler pairing — the Bassheads remain one of Realme's most volume-consistent categories.
-                </p>
+              <h3 className="text-xl font-black text-[#5B4FBE] mb-4">
+                Realme Discount Code vs Bank Offer vs Exchange: What Each One Saves
+              </h3>
 
-                <p>
-                  <strong>Smartwatches:</strong> Realme's Wave series smartwatches (Wave Pro, Wave Sigma) run from ₹1,500–₹3,500 and cover fitness tracking, SpO2, heart rate monitoring, and calling features. They're not competing with Apple Watch or Galaxy Watch on features — they're competing on price-to-feature ratio for first-time smartwatch buyers.
-                </p>
-
-                <hr className="my-6 border-slate-200" />
-
-                <h3 className="text-xl font-black text-[#5B4FBE] mb-4">
-                  Understanding Realme's Model Numbers
-                </h3>
-
-                <p>
-                  Realme uses a numbering system in its product names that's worth understanding before you search for a code or buy.
-                </p>
-
-                <p>
-                  In the Airdopes range, higher model numbers generally indicate newer generations or better specifications — Airdopes 181 is a step above the Airdopes 141. But this isn't a strict rule across all categories: the numbers sometimes indicate specific sub-series rather than a simple hierarchy. For the Rockerz headphone and neckband range, the 500-series models are generally the premium tier and the 200–300-series covers everyday options.
-                </p>
-
-                <p>
-                  What matters for buying decisions: when two models have the same code working, the higher-numbered model in the same sub-series (say Airdopes 181 vs 141) will give you a better-performing product at a higher base price. Applying a flat ₹500 code is worth more in percentage terms on a ₹1,000 product than on a ₹2,000 one, but the lower-priced model may not have the driver quality or battery life of the pricier one. The sweet spot for most buyers is a mid-range Airdopes or Rockerz model at sale price, which gives you roughly 60–70% of the flagship experience at 40–50% of the cost.
-                </p>
-
-                <hr className="my-6 border-slate-200" />
-
-                <h3 className="text-xl font-black text-[#5B4FBE] mb-4">
-                  Realme Website vs Amazon vs Flipkart: Where to Buy
-                </h3>
-
-                <p>
-                  Realme products are available across all three channels and prices regularly differ between them. This matters for how you use a Realme discount code.
-                </p>
-
-                <p>
-                  <strong>On Realme-lifestyle.com:</strong> The official site runs its own prepaid discount (RealmeHEAD, 5% extra) and coupon codes that don't work on third-party marketplaces. If you have a Realme code from CouponsCrew, it will apply on the official site, not on Amazon or Flipkart. The official site also occasionally has limited-edition colours and bundles not available on marketplaces.
-                </p>
-
-                <p>
-                  <strong>On Amazon and Flipkart:</strong> These platforms run their own sale events (Great Indian Festival, Big Billion Days, Prime Day) where Realme products can be discounted 40–70% — often steeper than the official site's standard sale. Realme-specific coupon codes won't work here, but platform-level bank card discounts and wallet cashback offers can stack on top of the sale price.
-                </p>
-
-                <p>
-                  The practical strategy: check the Realme website with the best available code and compare it against the current marketplace price. During non-sale periods, the Realme site with a code usually wins. During major Amazon and Flipkart sale events, the marketplace price often goes lower than what any code can match on the official site.
-                </p>
-
-                <hr className="my-6 border-slate-200" />
-
-                <h3 className="text-xl font-black text-[#5B4FBE] mb-4">
-                  Realme Promo Code Not Working? Here's Why
-                </h3>
-
-                <p>
-                  <strong>Prepaid code with COD selected.</strong> RealmeHEAD is a prepaid offer — it won't apply if you select cash on delivery at payment. Switch to UPI, debit card, credit card, or net banking.
-                </p>
-
-                <p>
-                  <strong>Product-specific code on the wrong model.</strong> UNLOCK15 is for the Airdopes 163. If your cart has a Rockerz neckband or any other model, the code will reject. These model-locked codes appear during product launches or sales on specific stock.
-                </p>
-
-                <p>
-                  <strong>Code already expired.</strong> Realme runs seasonal codes — MONSOON500 and SUMMER500 are season-specific and are likely inactive outside those windows even if the string appears on third-party lists. Check CouponsCrew for the currently active set before trying a code you found elsewhere.
-                </p>
-
-                <p>
-                  <strong>Multiple codes applied.</strong> The Realme site allows one coupon code per order. If you've already applied one code, entering a second will reject. Remove the first code and try the new one.
-                </p>
-
-                <p>
-                  <strong>Cart minimum not met.</strong> Some flat-off codes (BTXDD for ₹500 off) may require a minimum cart value not shown publicly — if the discount doesn't apply on a small order, try adding a second item to push the total higher.
-                </p>
-              </div>
-            </div>
-
-            <hr className="my-10 border-gray-200" />
-
-            {/* FAQs Section Header */}
-            <h3 className="text-2xl font-black text-black mt-16 mb-8">
-              Frequently Asked Questions
-            </h3>
-
-            {/* FAQ List */}
-            <div className="space-y-4">
-              
-              <div className="bg-white p-6 rounded-2xl border border-gray-100 shadow-sm space-y-2">
-                <h3 className="font-black text-black text-base">
-                  What is the best Realme Coupon Code right now?
-                </h3>
-                <p className="text-gray-600 text-sm leading-relaxed">
-                  RealmeHEAD gives an extra 5% off on all prepaid orders on Realme-lifestyle.com and is confirmed on Realme's official coupon page. For flat savings, BIG100 (₹100 off) has a consistently high success rate. For multi-product orders, Realme6 (6% off on 2+ items) gives a percentage discount that scales with order size. Check CouponsCrew for the most current verified codes before checkout.
-                </p>
+              <div className="overflow-x-auto my-8">
+                <table className="w-full text-left border-collapse bg-white rounded-2xl shadow-sm overflow-hidden">
+                  <thead>
+                    <tr className="bg-[#5B4FBE] text-white">
+                      <th className="p-4 font-bold">Deal type</th>
+                      <th className="p-4 font-bold">Where</th>
+                      <th className="p-4 font-bold">How it works</th>
+                    </tr>
+                  </thead>
+                  <tbody className="divide-y divide-gray-100 text-sm text-gray-700">
+                    <tr>
+                      <td className="p-4 font-semibold">Typed coupon code</td>
+                      <td className="p-4">realme.com / app</td>
+                      <td className="p-4">Added in &quot;My Coupons&quot; or pasted at checkout</td>
+                    </tr>
+                    <tr className="bg-gray-50/50">
+                      <td className="p-4 font-semibold">Platform coupon</td>
+                      <td className="p-4">Amazon, realme.com</td>
+                      <td className="p-4">A claim button on the product page, for example a ₹500 coupon on a Narzo variant in February 2026</td>
+                    </tr>
+                    <tr>
+                      <td className="p-4 font-semibold">Bank card instant discount</td>
+                      <td className="p-4">realme.com, Flipkart, Amazon</td>
+                      <td className="p-4">Applied at payment, usually once per card per offer period</td>
+                    </tr>
+                    <tr className="bg-gray-50/50">
+                      <td className="p-4 font-semibold">Exchange offer</td>
+                      <td className="p-4">realme.com (via Cashify), Flipkart, Amazon</td>
+                      <td className="p-4">Old phone value is deducted from the price</td>
+                    </tr>
+                    <tr>
+                      <td className="p-4 font-semibold">Realme Coins</td>
+                      <td className="p-4">realme.com</td>
+                      <td className="p-4">Earned on orders and exchanges and redeemed on later purchases</td>
+                    </tr>
+                    <tr className="bg-gray-50/50">
+                      <td className="p-4 font-semibold">Student discount</td>
+                      <td className="p-4">realme app</td>
+                      <td className="p-4">Needs student identity verification inside the app</td>
+                    </tr>
+                  </tbody>
+                </table>
               </div>
 
-              <div className="bg-white p-6 rounded-2xl border border-gray-100 shadow-sm space-y-2">
-                <h3 className="font-black text-black text-base">
-                  Can I use a Realme discount code on Amazon or Flipkart?
-                </h3>
-                <p className="text-gray-600 text-sm leading-relaxed">
-                  No. Realme Coupon Codes apply only on Realme-lifestyle.com. Amazon and Flipkart have their own discount structures — platform bank card offers and sale events — that work independently of Realme's own codes.
-                </p>
+              <hr className="my-6 border-slate-200" />
+
+              <h3 className="text-xl font-black text-[#5B4FBE] mb-4">
+                Realme Promo Code Rules Most Coupon Pages Skip
+              </h3>
+
+              <ul className="list-disc pl-6 space-y-2">
+                <li>Bank offers are once per card. Realme&apos;s HDFC and SBI offer terms say the offer is valid once per card during the offer period.</li>
+                <li>No cash on delivery. Bank and card offers on realme.com do not apply to COD orders, and net banking is excluded from some offers (HDFC, for example).</li>
+                <li>ICICI offers cannot be combined. ICICI&apos;s Realme offer page says the promo code works once per ICICI account and cannot be clubbed with another promotion.</li>
+                <li>Cashback offers do not club. Realme&apos;s MobiKwik terms say two cashback offers cannot be combined.</li>
+                <li>Exchange value depends on the old phone. One past Realme exchange promotion capped the bonus at ₹4,000, with the final value set by the model and condition of the old device.</li>
+              </ul>
+
+              <hr className="my-6 border-slate-200" />
+
+              <h3 className="text-xl font-black text-[#5B4FBE] mb-4">
+                Best Time to Buy Realme: 2026 Sale Calendar
+              </h3>
+
+              <div className="overflow-x-auto my-8">
+                <table className="w-full text-left border-collapse bg-white rounded-2xl shadow-sm overflow-hidden">
+                  <thead>
+                    <tr className="bg-[#5B4FBE] text-white">
+                      <th className="p-4 font-bold">Sale</th>
+                      <th className="p-4 font-bold">When in 2026</th>
+                      <th className="p-4 font-bold">Channels</th>
+                    </tr>
+                  </thead>
+                  <tbody className="divide-y divide-gray-100 text-sm text-gray-700">
+                    <tr>
+                      <td className="p-4 font-semibold">Republic Day Sale</td>
+                      <td className="p-4">From January 16</td>
+                      <td className="p-4">Amazon, Flipkart, realme.com</td>
+                    </tr>
+                    <tr className="bg-gray-50/50">
+                      <td className="p-4 font-semibold">Narzo Super Saver Days / Power Days</td>
+                      <td className="p-4">February, until Feb 22 to 24</td>
+                      <td className="p-4">realme.com, Flipkart, Amazon</td>
+                    </tr>
+                    <tr>
+                      <td className="p-4 font-semibold">SASA LELE, Great Summer Sale, Anniversary Days</td>
+                      <td className="p-4">May 8 to 15 (early access May 8)</td>
+                      <td className="p-4">Flipkart, Amazon, realme.com</td>
+                    </tr>
+                    <tr className="bg-gray-50/50">
+                      <td className="p-4 font-semibold">Power Days</td>
+                      <td className="p-4">July 21 to 24</td>
+                      <td className="p-4">Flipkart</td>
+                    </tr>
+                    <tr>
+                      <td className="p-4 font-semibold">Freedom Day Sale</td>
+                      <td className="p-4">From August 8</td>
+                      <td className="p-4">Flipkart</td>
+                    </tr>
+                    <tr className="bg-gray-50/50">
+                      <td className="p-4 font-semibold">Big Billion Days</td>
+                      <td className="p-4">From October 9</td>
+                      <td className="p-4">Flipkart, realme.com</td>
+                    </tr>
+                  </tbody>
+                </table>
               </div>
 
-              <div className="bg-white p-6 rounded-2xl border border-gray-100 shadow-sm space-y-2">
-                <h3 className="font-black text-black text-base">
-                  Does Realme offer a warranty on its products?
-                </h3>
-                <p className="text-gray-600 text-sm leading-relaxed">
-                  Realme products carry a manufacturer's warranty (typically 1 year for audio products). Claims are handled through Realme's customer support and service centres. The warranty doesn't cover physical damage or water damage beyond the product's rated resistance level.
-                </p>
-              </div>
-
-              <div className="bg-white p-6 rounded-2xl border border-gray-100 shadow-sm space-y-2">
-                <h3 className="font-black text-black text-base">
-                  Which Realme earphone is best under ₹1,500?
-                </h3>
-                <p className="text-gray-600 text-sm leading-relaxed">
-                  The Airdopes 181 and Airdopes Alpha are in this range and have strong user reviews for call quality and battery life among budget TWS options. The Rockerz 255 neckband covers similar ground at similar pricing with longer battery life — better for active use. The right pick depends on whether you prefer truly wireless or don't mind the neckband form.
-                </p>
-              </div>
-
-              <div className="bg-white p-6 rounded-2xl border border-gray-100 shadow-sm space-y-2">
-                <h3 className="font-black text-black text-base">
-                  Is Realme-lifestyle.com safe to buy from?
-                </h3>
-                <p className="text-gray-600 text-sm leading-relaxed">
-                  Yes. Realme-lifestyle.com is Realme's official direct-to-consumer website. It uses standard HTTPS payment processing and ships via standard courier services. Orders are refundable as per Realme's return policy, and the site shows order tracking post-dispatch.
-                </p>
-              </div>
-
-            </div>
-
-            <hr className="my-10 border-gray-200" />
-
-            <p>
-              Realme's pricing is designed for the Indian market — most of its catalogue sits between ₹500 and ₹5,000, which is where the volume of audio purchases in India happens. The RealmeHEAD prepaid code gives a consistent 5% off that applies to any order on the official site, and stacks reasonably on top of whatever sale price the product is already at. For anyone buying a Realme product for the first time, applying that code at checkout and paying via UPI or card is the simplest way to get the best price without waiting for a sale event.
-            </p>
-
-          </div>
-        </div>
-
-        {/* Sidebar Column */}
-        <div className="space-y-10">
-          <div className="bg-[#f0eeff] rounded-[40px] p-10 border border-[#5B4FBE]/5">
-            <h3 className="text-black font-black text-lg mb-8 uppercase tracking-widest">
-              Popular Realme Searches
-            </h3>
-            <div className="flex flex-wrap gap-2.5">
-              {["Realme Coupons", "Realme Airdopes Offers", "Rockerz Headphones Deals", "Realme Smartwatch Discounts", "RealmeHEAD Code", "Prepaid Offers", "CouponsCrew Home"].map(tag => (
-                <span
-                  key={tag}
-                  className="bg-white px-4 py-2.5 rounded-full text-[12px] font-black text-[#5B4FBE] uppercase tracking-widest shadow-sm border border-white"
-                >
-                  {tag}
-                </span>
-              ))}
+              <p>
+                Early access for Flipkart Plus and Black members usually opens a day ahead of the general sale.
+              </p>
             </div>
           </div>
-        </div>
 
+          <hr className="my-10 border-gray-200" />
+
+          {/* FAQs Section Header in H3 */}
+          <h3 className="text-2xl font-black text-black mt-16 mb-8">
+            FAQ
+          </h3>
+
+          {/* FAQ List */}
+          <div className="space-y-4">
+            
+            <div className="bg-white p-6 rounded-2xl border border-gray-100 shadow-sm space-y-2">
+              <h3 className="font-black text-black text-base">
+                Is there a single working Realme coupon code?
+              </h3>
+              <p className="text-gray-600 text-sm leading-relaxed">
+                No. Realme issues codes per campaign with expiry dates and minimum order values, so any &quot;permanent&quot; code on a coupon page should make you suspicious. Check realme.com&apos;s offers pages before you buy.
+              </p>
+            </div>
+
+            <div className="bg-white p-6 rounded-2xl border border-gray-100 shadow-sm space-y-2">
+              <h3 className="font-black text-black text-base">
+                Do Realme coupon codes work on Flipkart and Amazon?
+              </h3>
+              <p className="text-gray-600 text-sm leading-relaxed">
+                Codes redeemed through &quot;My Coupons&quot; are for realme.com. Flipkart and Amazon run their own coupon buttons, bank offers and sale prices on Realme phones.
+              </p>
+            </div>
+
+            <div className="bg-white p-6 rounded-2xl border border-gray-100 shadow-sm space-y-2">
+              <h3 className="font-black text-black text-base">
+                Can I use a coupon with a bank offer?
+              </h3>
+              <p className="text-gray-600 text-sm leading-relaxed">
+                Often yes on realme.com and the marketplaces, but a few bank terms (ICICI&apos;s promo code, for example) forbid combining. The offer terms on each page decide.
+              </p>
+            </div>
+
+            <div className="bg-white p-6 rounded-2xl border border-gray-100 shadow-sm space-y-2">
+              <h3 className="font-black text-black text-base">
+                Does Realme have a student discount in India?
+              </h3>
+              <p className="text-gray-600 text-sm leading-relaxed">
+                Yes. Realme&apos;s Student Discount Program needs identity verification in the Realme app, and some launches add benefits such as a year of screen damage protection for verified students.
+              </p>
+            </div>
+
+            <div className="bg-white p-6 rounded-2xl border border-gray-100 shadow-sm space-y-2">
+              <h3 className="font-black text-black text-base">
+                Why did my bank offer not apply?
+              </h3>
+              <p className="text-gray-600 text-sm leading-relaxed">
+                The usual causes are cash on delivery, the wrong card type, a card that already used the offer, or a model that is not on the eligible list.
+              </p>
+            </div>
+
+          </div>
+
+          <hr className="my-10 border-gray-200" />
+
+          <p>
+            Realme&apos;s best prices come from timing a sale and stacking a bank offer with an exchange, with a coupon code as the smaller extra layer. Check the offer terms for your card and model before you pay, and keep a screenshot of the price breakdown at checkout.
+          </p>
+
+        </div>
       </div>
+
+      {/* Sidebar Column */}
+      <div className="space-y-10">
+        <div className="bg-[#f0eeff] rounded-[40px] p-10 border border-[#5B4FBE]/5">
+          <h3 className="text-black font-black text-lg mb-8 uppercase tracking-widest">
+            Popular Realme Searches
+          </h3>
+          <div className="flex flex-wrap gap-2.5">
+            {["Realme Coupons", "Narzo Deals", "Realme Student Discount", "Bank Card Offers", "Realme Coins", "Exchange Bonus", "CouponsClouds Home"].map(tag => (
+              <span
+                key={tag}
+                className="bg-white px-4 py-2.5 rounded-full text-[12px] font-black text-[#5B4FBE] uppercase tracking-widest shadow-sm border border-white"
+              >
+                {tag}
+              </span>
+            ))}
+          </div>
+        </div>
+      </div>
+
     </div>
-  </section>
+  </div>
+</section>
 
   {/* ==========================================
       INTERACTIVE CODE COPYING MODAL / POPUP

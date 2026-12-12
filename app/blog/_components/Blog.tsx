@@ -20,6 +20,16 @@ import Footer from '../../../src/components/Footer';
 // ==========================================
 const posts = [
   {
+    slug: 'christmas-gift-ideas-india-2026-streetwear-fitness',
+    title: 'Christmas Gift Ideas India 2026: Streetwear & Fitness Gifts Under ₹1,999',
+    category: 'Shopping Guide',
+    image: 'https://res.cloudinary.com/dqjlffxja/image/upload/v1797080104/Christmas_Gift_Ideas_India_2026_kptq0y.webp',
+    date: 'Dec 12, 2026',
+    readTime: '5 min read',
+    excerpt: 'Christmas gift ideas under ₹1,999: Underrated Club hoodies with CREW10 and QNT gym gifts with CREW7. Order early for delivery before Dec 25.',
+    tags: ['Christmas', 'Gift Ideas', 'Shopping Guide'],
+  },
+  {
     slug: 'indian-streetwear-cyber-monday-december-deals-2026',
     title: 'Best Indian Streetwear Brands: Cyber Monday & December Deals 2026',
     category: 'Shopping Guide',

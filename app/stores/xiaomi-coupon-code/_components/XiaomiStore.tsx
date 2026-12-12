@@ -76,7 +76,7 @@ export default function XiaomiStore() {
                 <div className="flex-1 space-y-4">
                   <h1 className="text-3xl font-black text-[#1A1A2E] tracking-tight">Xiaomi Coupon Codes</h1>
                   <p className="text-sm md:text-base leading-relaxed text-[#4A4A6A]">
-                    Upgrade your tech for less with a Xiaomi Coupon Code and unlock huge savings in Dec 2026. Verified offers include up to 87% off the Xiaomi Nirvana Ivy, 86% off the Storm Call 3 smartwatch, and 82% off the Nirvana Ion ANC earbuds. Looking for a discount code? You'll also find deals on Airdopes earbuds, Rockerz neckbands, Bluetooth speakers, soundbars, power banks, and smartwatches, with prices starting from ₹799 through regularly updated promotions.
+                    Upgrade your tech and everyday essentials with a Xiaomi Coupon Code offering up to 45% off the Xiaomi Grooming Kit, 42% off the Xiaomi Smart TV F 32 from ₹14,499, and 41% off the Xiaomi TV FX Mini LED 55 from ₹43,999. Looking for the best Xiaomi deals? These verified offers are regularly updated for Dec 2026 and cover smart TVs, tablets, smartwatches, and grooming products. Check the latest Xiaomi Discount Code offers to save more on your next Xiaomi purchase.
                   </p>
                 </div>
               </div>

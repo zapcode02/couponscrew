@@ -76,7 +76,7 @@ export default function VivoStore() {
                 <div className="flex-1 space-y-4">
                   <h1 className="text-3xl font-black text-[#1A1A2E] tracking-tight">Vivo Coupon Codes</h1>
                   <p className="text-sm md:text-base leading-relaxed text-[#4A4A6A]">
-                    Upgrade your tech for less with a Vivo Coupon Code and unlock huge savings in Dec 2026. Verified offers include up to 87% off the Vivo Nirvana Ivy, 86% off the Storm Call 3 smartwatch, and 82% off the Nirvana Ion ANC earbuds. Looking for a discount code? You'll also find deals on Airdopes earbuds, Rockerz neckbands, Bluetooth speakers, soundbars, power banks, and smartwatches, with prices starting from ₹799 through regularly updated promotions.
+                    Find bigger savings with a verified vivo Coupon Code featuring up to 90% off select deals, 54% off the vivo WATCH GT 2, and 41% off the vivo T5 Lite 5G. You can also explore the vivo X500 Series from ₹1,19,999 and the vivo T5 Pro 5G at 25% off. Our regularly updated offers for Dec 2026 include the latest vivo Discount Code deals, helping you save on smartphones, smartwatches, accessories, and exclusive online sale offers.
                   </p>
                 </div>
               </div>
@@ -187,67 +187,69 @@ export default function VivoStore() {
 
             <div className="bg-white border border-[#E8E8F0] rounded-3xl p-6 shadow-xs text-left max-w-3xl mx-auto my-6">
   <h3 className="font-extrabold text-[#1A1A2E] text-lg mb-4 tracking-tight border-b border-[#E8E8F0] pb-3 select-none">
-    How to Use a Vivo Discount Code
+    Real Vivo Sale Prices From 2026
   </h3>
 
-  <ol className="space-y-3.5 text-xs font-semibold text-[#4A4A6A] list-decimal list-inside">
-    <li className="leading-relaxed">
-      <span className="text-[#2C2C40]">
-        Go to Vivo-lifestyle.com and add your product to the cart.
-      </span>
-    </li>
-    <li className="leading-relaxed">
-      <span className="text-[#2C2C40]">
-        On the cart page, click "Apply Coupon" or look for the discount code field.
-      </span>
-    </li>
-    <li className="leading-relaxed">
-      <span className="text-[#2C2C40]">
-        Type the Vivo Coupon Code exactly as shown — codes are case-sensitive.
-      </span>
-    </li>
-    <li className="leading-relaxed">
-      <span className="text-[#2C2C40]">
-        Click Apply and confirm the discount has been deducted.
-      </span>
-    </li>
-    <li className="leading-relaxed">
-      <span className="text-[#2C2C40]">
-        Choose prepaid payment (UPI, card, net banking) if using VivoHEAD or any prepaid-specific code — COD orders won't trigger the prepaid discount.
-      </span>
-    </li>
-    <li className="leading-relaxed">
-      <span className="text-[#2C2C40]">
-        Complete the order. Vivo applies the discount before the final payment screen, so verify the saving is reflected before you confirm.
-      </span>
-    </li>
-  </ol>
-
-  <p className="mt-4 pt-3.5 border-t border-[#E8E8F0] text-xs font-semibold text-[#2C2C40] leading-relaxed">
-    Vivo runs active flash sales and Payday offers that can offer 50–80% off on select products automatically — no code needed during those windows. If you're buying during a sale event, compare the sale price against the code-discounted regular price to confirm which is lower.
+  <p className="text-xs font-semibold text-[#2C2C40] leading-relaxed mb-4">
+    These show what stacked offers did to real listings during 2026 sales.
   </p>
+
+  <ul className="space-y-3.5 text-xs font-semibold text-[#4A4A6A] list-disc list-inside">
+    <li className="leading-relaxed">
+      <span className="font-extrabold text-[#1A1A2E]">Vivo T5x 5G (6GB+128GB):</span>{" "}
+      <span className="text-[#2C2C40]">
+        launched at ₹45,999 and was listed at ₹27,999. In Flipkart Big Billion Days 2026 it dropped to ₹24,999, with up to ₹4,000 more off through bank cards and an exchange offer of up to ₹22,425.
+      </span>
+    </li>
+    <li className="leading-relaxed">
+      <span className="font-extrabold text-[#1A1A2E]">Vivo V50:</span>{" "}
+      <span className="text-[#2C2C40]">
+        the phone usually sells around ₹39,999. Before the Flipkart Freedom Day Sale 2026 it took a price cut of over ₹7,000, and bank offers brought it to ₹31,341.
+      </span>
+    </li>
+    <li className="leading-relaxed">
+      <span className="font-extrabold text-[#1A1A2E]">Vivo X200T:</span>{" "}
+      <span className="text-[#2C2C40]">
+        launched at ₹59,999. In the Flipkart June Epic Sale 2026 it fell to ₹53,899, a 10% cut including bank discounts.
+      </span>
+    </li>
+  </ul>
 </div>
 
 <div className="bg-white border border-[#E8E8F0] rounded-3xl p-6 shadow-xs text-left max-w-3xl mx-auto my-6">
   <h3 className="font-extrabold text-[#1A1A2E] text-lg mb-4 tracking-tight border-b border-[#E8E8F0] pb-3 select-none">
-    From Cables to India's #1 Audio Brand: Vivo's Story
+    The 15-Day Price Guarantee: A Vivo Offer Most Coupon Pages Miss
+  </h3>
+
+  <div className="space-y-3.5 text-xs font-semibold text-[#2C2C40] leading-relaxed mb-6">
+    <p>
+      If the price of a vivo smartphone drops on the Vivo India E-Store within 15 days of your purchase, vivo refunds the difference as a discount coupon. The coupon goes to your registered email, works on your next E-Store purchase and stays valid for 3 months. It applies to vivo smartphones sold on the E-Store, subject to stock availability.
+    </p>
+    <p>
+      This matters when you buy just before a sale. You do not lose the difference, but you get it back as store credit and not as cash.
+    </p>
+  </div>
+
+  <h3 className="font-extrabold text-[#1A1A2E] text-lg mb-4 tracking-tight border-b border-[#E8E8F0] pb-3 select-none">
+    Vivo Student Offer
+  </h3>
+
+  <div className="space-y-3.5 text-xs font-semibold text-[#2C2C40] leading-relaxed mb-6">
+    <p>
+      Vivo runs a student program on its E-Store. A past example was a flat ₹1,000 off on the vivo X200 FE in July 2025. The steps on vivo's community page were: download the E-Store app or visit the website, sign in, verify student status through Rocket ID, claim the coupon and apply it at checkout.
+    </p>
+    <p>
+      Student offers are model-specific and time-limited, so check the current offer page for your phone before you buy.
+    </p>
+  </div>
+
+  <h3 className="font-extrabold text-[#1A1A2E] text-lg mb-4 tracking-tight border-b border-[#E8E8F0] pb-3 select-none">
+    Vivo Promo Code Through Exchange
   </h3>
 
   <div className="space-y-3.5 text-xs font-semibold text-[#2C2C40] leading-relaxed">
     <p>
-      Vivo was founded in 2016 by Aman Gupta and Sameer Mehta in Gurugram, bootstrapped with roughly ₹30 lakh. The company didn't start with earphones — it started with cables. The original business was selling durable, affordable charging cables and earphone accessories into a market where the standard was cheap cables that broke in weeks. That problem-first approach carried forward when Vivo moved into audio hardware.
-    </p>
-
-    <p>
-      By 2026, Vivo holds a 29.2% share of India's wearables market according to IDC's annual report — the largest share of any brand in the category. The company posted ₹2,931 crore in operating revenue for FY26, with profit after tax of ₹84.5 crore — a 38% improvement over the previous year. Its wearables segment turned profitable in FY26 for the first time.
-    </p>
-
-    <p>
-      The brand calls its customers Vivoheads. It's not a formal loyalty program — more a cultural positioning that the brand has built around music, sports, and young Indian buyers who want audio gear that looks good and doesn't cost what international brands charge. Vivo currently sells through Amazon, Flipkart, and its own website, as well as offline retail. The distribution width is part of why codes and sale prices vary by platform.
-    </p>
-
-    <p>
-      One thing worth knowing for buyers: Vivo's official website often carries codes and prepaid discounts not available on third-party marketplaces. If you're buying a Vivo product and not checking Vivo-lifestyle.com directly, you may be missing the best available price.
+      Vivo's E-Store exchange is handled by Cashify. You pick your old device, accept the quote, place the new order, and Cashify collects the old phone after delivery, usually within 48 to 72 hours according to vivo's FAQ. Vivo has offered an extra exchange bonus on top of the quote, for example ₹2,000 extra on phones with an exchange value above ₹2,000. The bonus is not part of the quote you see on screen, so the final value is higher than the widget shows.
     </p>
   </div>
 </div>
@@ -257,209 +259,227 @@ export default function VivoStore() {
       </section>
 
       <>
-  <section className="py-24 bg-[#f5f5f5]">
-    <div className="container mx-auto px-4 max-w-7xl">
-      <div className="grid grid-cols-1 lg:grid-cols-[1fr_380px] gap-20">
 
-        {/* Main Content Column */}
-        <div className="prose max-w-none">
-          
-          {/* Main Title - H2 */}
-          <h2 className="text-3xl font-black text-black mb-10 leading-tight italic">
-            Vivo Coupon Code: Save on Earphones, Headphones and Smartwatches in India (December 2026)
-          </h2>
+<section className="py-24 bg-[#f5f5f5]">
+  <div className="container mx-auto px-4 max-w-7xl">
+    <div className="grid grid-cols-1 lg:grid-cols-[1fr_380px] gap-20">
 
-          <div className="text-gray-600 font-normal leading-relaxed space-y-6">
-            <p>
-              A Vivo Coupon Code is a promo code entered at checkout on Vivo-lifestyle.com to reduce the price of earphones, earbuds, headphones, neckbands, smartwatches, or accessories. Vivo's most broadly applicable code right now is VivoHEAD, which gives an extra 5% off on prepaid orders sitewide — confirmed directly on Vivo-lifestyle.com's coupon page. For flat rupee savings, BIG100 (₹100 off) has the highest verified success rate among active codes. For multi-product orders, Vivo6 (6% off on 2 or more items) reduces the per-unit cost on bulk buys.
-            </p>
+      {/* Main Content Column */}
+      <div className="prose max-w-none">
+        
+        {/* Main Title - Top Heading in H2 */}
+        <h2 className="text-3xl font-black text-black mb-10 leading-tight italic">
+          Vivo Coupon Code: Real Ways to Save on Vivo Phones in India
+        </h2>
 
-            <div>
-              <div className="space-y-4 text-slate-700">
-                <h3 className="text-xl font-black text-[#5B4FBE] mb-4">
-                  The Vivo Product Range: What to Buy and When
-                </h3>
+        <div className="text-gray-600 font-normal leading-relaxed space-y-6">
+          <p>
+            A vivo coupon code is a discount you apply at checkout on the Vivo India E-Store, and vivo also runs bank offers, exchange bonuses and sale prices on Flipkart and Amazon that need no code at all. The best price on a vivo phone usually comes from stacking two or three of these, not from one code.
+          </p>
 
-                <p>
-                  Vivo's catalogue is wide enough that picking the right product requires some navigation. The brand covers five main audio categories with meaningful differences between them.
-                </p>
+          <div>
+            <div className="space-y-4 text-slate-700">
+              <h3 className="text-xl font-black text-[#5B4FBE] mb-4">
+                How to Use a Vivo Coupon Code
+              </h3>
 
-                <p>
-                  <strong>Truly wireless earbuds (Airdopes series):</strong> Vivo's Airdopes are the most popular category. Models like the Airdopes 141 and 181 are budget TWS options in the ₹800–₹1,500 range. The Airdopes Alpha sits higher with better drivers and noise handling. These are for users who want wireless, compact earbuds for daily use, commuting, and casual listening.
-                </p>
+              <ol className="list-decimal pl-6 space-y-2">
+                <li>Sign in to the Vivo India E-Store (shop.vivo.com/in) or the vivo E-Store app.</li>
+                <li>Add the phone to your cart.</li>
+                <li>Paste the coupon at checkout, or claim the coupon from the product or offer page first.</li>
+                <li>Choose your payment method (bank offers depend on the exact card and mode).</li>
+                <li>Confirm the discount in the order summary before you pay.</li>
+              </ol>
 
-                <p>
-                  <strong>Neckbands:</strong> Vivo's Rockerz neckband series (like the Rockerz 255 and 333) connects behind the neck and is preferred by gym users and outdoor runners — the magnetic earpiece tips hold together when not in use and the form factor is harder to lose than TWS buds. Battery life is typically longer than TWS in this price range. Prices run from ₹700–₹2,000.
-                </p>
+              <p>
+                If you buy on Flipkart or Amazon instead, there is no vivo code box. Their discounts come from the sale price, a claimable coupon button and bank offers.
+              </p>
 
-                <p>
-                  <strong>Over-ear headphones:</strong> The Rockerz 450 and 550 series are over-ear wireless headphones in the ₹1,500–₹3,500 range. These make sense for home listening, work-from-home use, and situations where you want passive sound isolation without the premium of active noise cancellation. If you need ANC, Vivo's higher-end headphone models carry it.
-                </p>
+              <hr className="my-6 border-slate-200" />
 
-                <p>
-                  <strong>Wired earphones:</strong> The Bassheads series covers wired earphones from ₹300 upward. For users who prefer a wired connection — lower latency for video editing or gaming, no charging required, simpler pairing — the Bassheads remain one of Vivo's most volume-consistent categories.
-                </p>
+              <h3 className="text-xl font-black text-[#5B4FBE] mb-4">
+                Vivo Discount Code vs Other Vivo Offers
+              </h3>
 
-                <p>
-                  <strong>Smartwatches:</strong> Vivo's Wave series smartwatches (Wave Pro, Wave Sigma) run from ₹1,500–₹3,500 and cover fitness tracking, SpO2, heart rate monitoring, and calling features. They're not competing with Apple Watch or Galaxy Watch on features — they're competing on price-to-feature ratio for first-time smartwatch buyers.
-                </p>
-
-                <hr className="my-6 border-slate-200" />
-
-                <h3 className="text-xl font-black text-[#5B4FBE] mb-4">
-                  Understanding Vivo's Model Numbers
-                </h3>
-
-                <p>
-                  Vivo uses a numbering system in its product names that's worth understanding before you search for a code or buy.
-                </p>
-
-                <p>
-                  In the Airdopes range, higher model numbers generally indicate newer generations or better specifications — Airdopes 181 is a step above the Airdopes 141. But this isn't a strict rule across all categories: the numbers sometimes indicate specific sub-series rather than a simple hierarchy. For the Rockerz headphone and neckband range, the 500-series models are generally the premium tier and the 200–300-series covers everyday options.
-                </p>
-
-                <p>
-                  What matters for buying decisions: when two models have the same code working, the higher-numbered model in the same sub-series (say Airdopes 181 vs 141) will give you a better-performing product at a higher base price. Applying a flat ₹500 code is worth more in percentage terms on a ₹1,000 product than on a ₹2,000 one, but the lower-priced model may not have the driver quality or battery life of the pricier one. The sweet spot for most buyers is a mid-range Airdopes or Rockerz model at sale price, which gives you roughly 60–70% of the flagship experience at 40–50% of the cost.
-                </p>
-
-                <hr className="my-6 border-slate-200" />
-
-                <h3 className="text-xl font-black text-[#5B4FBE] mb-4">
-                  Vivo Website vs Amazon vs Flipkart: Where to Buy
-                </h3>
-
-                <p>
-                  Vivo products are available across all three channels and prices regularly differ between them. This matters for how you use a Vivo discount code.
-                </p>
-
-                <p>
-                  <strong>On Vivo-lifestyle.com:</strong> The official site runs its own prepaid discount (VivoHEAD, 5% extra) and coupon codes that don't work on third-party marketplaces. If you have a Vivo code from CouponsCrew, it will apply on the official site, not on Amazon or Flipkart. The official site also occasionally has limited-edition colours and bundles not available on marketplaces.
-                </p>
-
-                <p>
-                  <strong>On Amazon and Flipkart:</strong> These platforms run their own sale events (Great Indian Festival, Big Billion Days, Prime Day) where Vivo products can be discounted 40–70% — often steeper than the official site's standard sale. Vivo-specific coupon codes won't work here, but platform-level bank card discounts and wallet cashback offers can stack on top of the sale price.
-                </p>
-
-                <p>
-                  The practical strategy: check the Vivo website with the best available code and compare it against the current marketplace price. During non-sale periods, the Vivo site with a code usually wins. During major Amazon and Flipkart sale events, the marketplace price often goes lower than what any code can match on the official site.
-                </p>
-
-                <hr className="my-6 border-slate-200" />
-
-                <h3 className="text-xl font-black text-[#5B4FBE] mb-4">
-                  Vivo Promo Code Not Working? Here's Why
-                </h3>
-
-                <p>
-                  <strong>Prepaid code with COD selected.</strong> VivoHEAD is a prepaid offer — it won't apply if you select cash on delivery at payment. Switch to UPI, debit card, credit card, or net banking.
-                </p>
-
-                <p>
-                  <strong>Product-specific code on the wrong model.</strong> UNLOCK15 is for the Airdopes 163. If your cart has a Rockerz neckband or any other model, the code will reject. These model-locked codes appear during product launches or sales on specific stock.
-                </p>
-
-                <p>
-                  <strong>Code already expired.</strong> Vivo runs seasonal codes — MONSOON500 and SUMMER500 are season-specific and are likely inactive outside those windows even if the string appears on third-party lists. Check CouponsCrew for the currently active set before trying a code you found elsewhere.
-                </p>
-
-                <p>
-                  <strong>Multiple codes applied.</strong> The Vivo site allows one coupon code per order. If you've already applied one code, entering a second will reject. Remove the first code and try the new one.
-                </p>
-
-                <p>
-                  <strong>Cart minimum not met.</strong> Some flat-off codes (BTXDD for ₹500 off) may require a minimum cart value not shown publicly — if the discount doesn't apply on a small order, try adding a second item to push the total higher.
-                </p>
-              </div>
-            </div>
-
-            <hr className="my-10 border-gray-200" />
-
-            {/* FAQs Section Header */}
-            <h3 className="text-2xl font-black text-black mt-16 mb-8">
-              Frequently Asked Questions
-            </h3>
-
-            {/* FAQ List */}
-            <div className="space-y-4">
-              
-              <div className="bg-white p-6 rounded-2xl border border-gray-100 shadow-sm space-y-2">
-                <h3 className="font-black text-black text-base">
-                  What is the best Vivo Coupon Code right now?
-                </h3>
-                <p className="text-gray-600 text-sm leading-relaxed">
-                  VivoHEAD gives an extra 5% off on all prepaid orders on Vivo-lifestyle.com and is confirmed on Vivo's official coupon page. For flat savings, BIG100 (₹100 off) has a consistently high success rate. For multi-product orders, Vivo6 (6% off on 2+ items) gives a percentage discount that scales with order size. Check CouponsCrew for the most current verified codes before checkout.
-                </p>
+              <div className="overflow-x-auto my-8">
+                <table className="w-full text-left border-collapse bg-white rounded-2xl shadow-sm overflow-hidden">
+                  <thead>
+                    <tr className="bg-[#5B4FBE] text-white">
+                      <th className="p-4 font-bold">Deal type</th>
+                      <th className="p-4 font-bold">Where</th>
+                      <th className="p-4 font-bold">How it works</th>
+                    </tr>
+                  </thead>
+                  <tbody className="divide-y divide-gray-100 text-sm text-gray-700">
+                    <tr>
+                      <td className="p-4 font-semibold">Coupon code or claimed coupon</td>
+                      <td className="p-4">Vivo E-Store</td>
+                      <td className="p-4">Applied at checkout or claimed on the offer page</td>
+                    </tr>
+                    <tr className="bg-gray-50/50">
+                      <td className="p-4 font-semibold">Student coupon</td>
+                      <td className="p-4">Vivo E-Store / app</td>
+                      <td className="p-4">Verify student status through Rocket ID, then claim the coupon</td>
+                    </tr>
+                    <tr>
+                      <td className="p-4 font-semibold">Exchange bonus</td>
+                      <td className="p-4">Vivo E-Store (Cashify)</td>
+                      <td className="p-4">Old phone value plus an extra bonus on eligible models</td>
+                    </tr>
+                    <tr className="bg-gray-50/50">
+                      <td className="p-4 font-semibold">Bank card discount</td>
+                      <td className="p-4">Flipkart, Amazon, E-Store</td>
+                      <td className="p-4">Applied at payment, depends on the card and sale</td>
+                    </tr>
+                    <tr>
+                      <td className="p-4 font-semibold">Price guarantee coupon</td>
+                      <td className="p-4">Vivo E-Store</td>
+                      <td className="p-4">A refund of any price drop within 15 days, issued as a coupon</td>
+                    </tr>
+                    <tr className="bg-gray-50/50">
+                      <td className="p-4 font-semibold">Sale price</td>
+                      <td className="p-4">Flipkart, Amazon</td>
+                      <td className="p-4">Pre-applied during sale events</td>
+                    </tr>
+                  </tbody>
+                </table>
               </div>
 
-              <div className="bg-white p-6 rounded-2xl border border-gray-100 shadow-sm space-y-2">
-                <h3 className="font-black text-black text-base">
-                  Can I use a Vivo discount code on Amazon or Flipkart?
-                </h3>
-                <p className="text-gray-600 text-sm leading-relaxed">
-                  No. Vivo Coupon Codes apply only on Vivo-lifestyle.com. Amazon and Flipkart have their own discount structures — platform bank card offers and sale events — that work independently of Vivo's own codes.
-                </p>
+              <hr className="my-6 border-slate-200" />
+
+              <h3 className="text-xl font-black text-[#5B4FBE] mb-4">
+                Best Time to Buy a Vivo Phone: 2026 Sale Calendar
+              </h3>
+
+              <div className="overflow-x-auto my-8">
+                <table className="w-full text-left border-collapse bg-white rounded-2xl shadow-sm overflow-hidden">
+                  <thead>
+                    <tr className="bg-[#5B4FBE] text-white">
+                      <th className="p-4 font-bold">Sale</th>
+                      <th className="p-4 font-bold">When in 2026</th>
+                      <th className="p-4 font-bold">Notes</th>
+                    </tr>
+                  </thead>
+                  <tbody className="divide-y divide-gray-100 text-sm text-gray-700">
+                    <tr>
+                      <td className="p-4 font-semibold">Republic Day Sale</td>
+                      <td className="p-4">Amazon from January 16, Flipkart from January 17</td>
+                      <td className="p-4">Amazon had 10% off with SBI credit cards, Flipkart 10% off with HDFC credit cards</td>
+                    </tr>
+                    <tr className="bg-gray-50/50">
+                      <td className="p-4 font-semibold">Flipkart June Epic Sale</td>
+                      <td className="p-4">June</td>
+                      <td className="p-4">X200T fell to ₹53,899</td>
+                    </tr>
+                    <tr>
+                      <td className="p-4 font-semibold">Flipkart Freedom Day Sale</td>
+                      <td className="p-4">From August 8</td>
+                      <td className="p-4">V50 price drop of over ₹7,000</td>
+                    </tr>
+                    <tr className="bg-gray-50/50">
+                      <td className="p-4 font-semibold">Amazon Great Indian Festival</td>
+                      <td className="p-4">Started October 8</td>
+                      <td className="p-4">Festive phone deals across brands</td>
+                    </tr>
+                    <tr>
+                      <td className="p-4 font-semibold">Flipkart Big Billion Days</td>
+                      <td className="p-4">From October 9</td>
+                      <td className="p-4">T5x at ₹24,999</td>
+                    </tr>
+                  </tbody>
+                </table>
               </div>
-
-              <div className="bg-white p-6 rounded-2xl border border-gray-100 shadow-sm space-y-2">
-                <h3 className="font-black text-black text-base">
-                  Does Vivo offer a warranty on its products?
-                </h3>
-                <p className="text-gray-600 text-sm leading-relaxed">
-                  Vivo products carry a manufacturer's warranty (typically 1 year for audio products). Claims are handled through Vivo's customer support and service centres. The warranty doesn't cover physical damage or water damage beyond the product's rated resistance level.
-                </p>
-              </div>
-
-              <div className="bg-white p-6 rounded-2xl border border-gray-100 shadow-sm space-y-2">
-                <h3 className="font-black text-black text-base">
-                  Which Vivo earphone is best under ₹1,500?
-                </h3>
-                <p className="text-gray-600 text-sm leading-relaxed">
-                  The Airdopes 181 and Airdopes Alpha are in this range and have strong user reviews for call quality and battery life among budget TWS options. The Rockerz 255 neckband covers similar ground at similar pricing with longer battery life — better for active use. The right pick depends on whether you prefer truly wireless or don't mind the neckband form.
-                </p>
-              </div>
-
-              <div className="bg-white p-6 rounded-2xl border border-gray-100 shadow-sm space-y-2">
-                <h3 className="font-black text-black text-base">
-                  Is Vivo-lifestyle.com safe to buy from?
-                </h3>
-                <p className="text-gray-600 text-sm leading-relaxed">
-                  Yes. Vivo-lifestyle.com is Vivo's official direct-to-consumer website. It uses standard HTTPS payment processing and ships via standard courier services. Orders are refundable as per Vivo's return policy, and the site shows order tracking post-dispatch.
-                </p>
-              </div>
-
-            </div>
-
-            <hr className="my-10 border-gray-200" />
-
-            <p>
-              Vivo's pricing is designed for the Indian market — most of its catalogue sits between ₹500 and ₹5,000, which is where the volume of audio purchases in India happens. The VivoHEAD prepaid code gives a consistent 5% off that applies to any order on the official site, and stacks reasonably on top of whatever sale price the product is already at. For anyone buying a Vivo product for the first time, applying that code at checkout and paying via UPI or card is the simplest way to get the best price without waiting for a sale event.
-            </p>
-
-          </div>
-        </div>
-
-        {/* Sidebar Column */}
-        <div className="space-y-10">
-          <div className="bg-[#f0eeff] rounded-[40px] p-10 border border-[#5B4FBE]/5">
-            <h3 className="text-black font-black text-lg mb-8 uppercase tracking-widest">
-              Popular Vivo Searches
-            </h3>
-            <div className="flex flex-wrap gap-2.5">
-              {["Vivo Coupons", "Vivo Airdopes Offers", "Rockerz Headphones Deals", "Vivo Smartwatch Discounts", "VivoHEAD Code", "Prepaid Offers", "CouponsCrew Home"].map(tag => (
-                <span
-                  key={tag}
-                  className="bg-white px-4 py-2.5 rounded-full text-[12px] font-black text-[#5B4FBE] uppercase tracking-widest shadow-sm border border-white"
-                >
-                  {tag}
-                </span>
-              ))}
             </div>
           </div>
-        </div>
 
+          <hr className="my-10 border-gray-200" />
+
+          {/* FAQs Section Header in H3 */}
+          <h3 className="text-2xl font-black text-black mt-16 mb-8">
+            FAQ
+          </h3>
+
+          {/* FAQ List */}
+          <div className="space-y-4">
+            
+            <div className="bg-white p-6 rounded-2xl border border-gray-100 shadow-sm space-y-2">
+              <h3 className="font-black text-black text-base">
+                Is there one working vivo coupon code for all phones?
+              </h3>
+              <p className="text-gray-600 text-sm leading-relaxed">
+                No. Vivo coupons are tied to a model, a sale or a program such as the student offer, so any &quot;universal&quot; code on a coupon page should be treated with suspicion.
+              </p>
+            </div>
+
+            <div className="bg-white p-6 rounded-2xl border border-gray-100 shadow-sm space-y-2">
+              <h3 className="font-black text-black text-base">
+                Can I use a vivo promo code on Flipkart or Amazon?
+              </h3>
+              <p className="text-gray-600 text-sm leading-relaxed">
+                Vivo&apos;s own coupons are for the Vivo India E-Store. Flipkart and Amazon give discounts through sale prices, claimable coupons and bank offers.
+              </p>
+            </div>
+
+            <div className="bg-white p-6 rounded-2xl border border-gray-100 shadow-sm space-y-2">
+              <h3 className="font-black text-black text-base">
+                What happens if the price drops after I buy?
+              </h3>
+              <p className="text-gray-600 text-sm leading-relaxed">
+                On the Vivo E-Store you get the difference back as a coupon if the drop happens within 15 days. The coupon is valid for 3 months on your next purchase.
+              </p>
+            </div>
+
+            <div className="bg-white p-6 rounded-2xl border border-gray-100 shadow-sm space-y-2">
+              <h3 className="font-black text-black text-base">
+                How do I get a vivo student discount?
+              </h3>
+              <p className="text-gray-600 text-sm leading-relaxed">
+                Verify your student status through Rocket ID on the E-Store, claim the coupon and apply it at checkout. Check that your model is included in the current offer.
+              </p>
+            </div>
+
+            <div className="bg-white p-6 rounded-2xl border border-gray-100 shadow-sm space-y-2">
+              <h3 className="font-black text-black text-base">
+                Does the exchange bonus show in the quote?
+              </h3>
+              <p className="text-gray-600 text-sm leading-relaxed">
+                No. Vivo&apos;s exchange terms say the extra bonus is not included in the final quote shown on the widget.
+              </p>
+            </div>
+
+          </div>
+
+          <hr className="my-10 border-gray-200" />
+
+          <p>
+            The best vivo deal usually comes from timing a sale, adding a bank offer and using an exchange, with a coupon code as the smallest layer. Check the terms on the offer page for your phone and card before you pay.
+          </p>
+
+        </div>
       </div>
+
+      {/* Sidebar Column */}
+      <div className="space-y-10">
+        <div className="bg-[#f0eeff] rounded-[40px] p-10 border border-[#5B4FBE]/5">
+          <h3 className="text-black font-black text-lg mb-8 uppercase tracking-widest">
+            Popular Vivo Searches
+          </h3>
+          <div className="flex flex-wrap gap-2.5">
+            {["Vivo Coupons", "Vivo E-Store Deals", "Student Discount", "Exchange Bonus", "Bank Card Offers", "Price Guarantee", "CouponsClouds Home"].map(tag => (
+              <span
+                key={tag}
+                className="bg-white px-4 py-2.5 rounded-full text-[12px] font-black text-[#5B4FBE] uppercase tracking-widest shadow-sm border border-white"
+              >
+                {tag}
+              </span>
+            ))}
+          </div>
+        </div>
+      </div>
+
     </div>
-  </section>
+  </div>
+</section>
 
   {/* ==========================================
       INTERACTIVE CODE COPYING MODAL / POPUP

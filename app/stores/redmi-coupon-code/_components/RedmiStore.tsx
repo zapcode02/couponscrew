@@ -76,7 +76,7 @@ export default function RedmiStore() {
                 <div className="flex-1 space-y-4">
                   <h1 className="text-3xl font-black text-[#1A1A2E] tracking-tight">Redmi Coupon Codes</h1>
                   <p className="text-sm md:text-base leading-relaxed text-[#4A4A6A]">
-                    Upgrade your tech for less with a Redmi Coupon Code and unlock huge savings in Dec 2026. Verified offers include up to 87% off the Redmi Nirvana Ivy, 86% off the Storm Call 3 smartwatch, and 82% off the Nirvana Ion ANC earbuds. Looking for a discount code? You'll also find deals on Airdopes earbuds, Rockerz neckbands, Bluetooth speakers, soundbars, power banks, and smartwatches, with prices starting from ₹799 through regularly updated promotions.
+                    Save more on your next tech upgrade with a verified Redmi Coupon Code offering up to 47% off the Redmi Watch 5 Lite and 43% off the Redmi Watch Move. You can also find the REDMI Note 17 Pro Max 5G from ₹52,999, Redmi Pad 2 Wi-Fi from ₹19,999, and Redmi Pad 2 Pro from ₹29,999. Our regularly updated offers for Dec 2026 include the latest Redmi Discount Code deals, helping you buy smartphones, tablets, and smartwatches for less.
                   </p>
                 </div>
               </div>
