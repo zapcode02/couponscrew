@@ -6,6 +6,7 @@ import AnalyticsLoader from '../src/components/AnalyticsLoader'
 import CookieConsentBanner from '../src/components/CookieConsentBanner'
 import FloatingContactWidget from '../src/components/FloatingContactWidget'
 import Chatbot from '../src/components/Chatbot/Chatbot'
+import ChristmasDecoration from '../src/components/ChristmasDecoration'
 import './globals.css'
 
 const inter = Inter({
@@ -123,6 +124,7 @@ export default function RootLayout({
         <CookieConsentBanner />
         <FloatingContactWidget />
         <Chatbot />
+        <ChristmasDecoration />
       </body>
     </html>
   )

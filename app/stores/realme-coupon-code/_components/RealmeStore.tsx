@@ -21,7 +21,7 @@ import { Coupon, REALME_COUPONS } from './realmeCoupons';
 
 export type { Coupon };
 
-const AFFILIATE_URL = 'https://www.realme.com/in/';
+const AFFILIATE_URL = 'https://fktr.in/t20Bt7C';
 
 export default function RealmeStore() {
   const [copiedCode, setCopiedCode] = useState<string | null>(null);

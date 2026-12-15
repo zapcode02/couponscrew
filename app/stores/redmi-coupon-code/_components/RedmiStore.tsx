@@ -21,7 +21,7 @@ import { Coupon, REDMI_COUPONS } from './redmiCoupons';
 
 export type { Coupon };
 
-const AFFILIATE_URL = 'https://www.mi.com/in/redmi';
+const AFFILIATE_URL = 'https://fktr.in/t20Bt7C';
 
 export default function RedmiStore() {
   const [copiedCode, setCopiedCode] = useState<string | null>(null);

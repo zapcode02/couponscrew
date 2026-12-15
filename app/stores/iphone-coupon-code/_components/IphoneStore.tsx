@@ -21,7 +21,7 @@ import { Coupon, IPHONE_COUPONS } from './iphoneCoupons';
 
 export type { Coupon };
 
-const AFFILIATE_URL = 'https://www.apple.com/in/';
+const AFFILIATE_URL = 'https://fktr.in/t20Bt7C';
 
 export default function IphoneStore() {
   const [copiedCode, setCopiedCode] = useState<string | null>(null);

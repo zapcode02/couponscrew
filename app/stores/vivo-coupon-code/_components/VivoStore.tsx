@@ -21,7 +21,7 @@ import { Coupon, VIVO_COUPONS } from './vivoCoupons';
 
 export type { Coupon };
 
-const AFFILIATE_URL = 'https://www.vivo.com/in/';
+const AFFILIATE_URL = 'https://fktr.in/t20Bt7C';
 
 export default function VivoStore() {
   const [copiedCode, setCopiedCode] = useState<string | null>(null);

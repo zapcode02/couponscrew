@@ -21,7 +21,7 @@ import { Coupon, POCO_COUPONS } from './pocoCoupons';
 
 export type { Coupon };
 
-const AFFILIATE_URL = 'https://www.poco.net/in/';
+const AFFILIATE_URL = 'https://fktr.in/t20Bt7C';
 
 export default function PocoStore() {
   const [copiedCode, setCopiedCode] = useState<string | null>(null);

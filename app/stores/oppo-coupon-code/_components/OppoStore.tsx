@@ -21,7 +21,7 @@ import { Coupon, OPPO_COUPONS } from './oppoCoupons';
 
 export type { Coupon };
 
-const AFFILIATE_URL = 'https://www.oppo.com/in/';
+const AFFILIATE_URL = 'https://fktr.in/t20Bt7C';
 
 export default function OppoStore() {
   const [copiedCode, setCopiedCode] = useState<string | null>(null);

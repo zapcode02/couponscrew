@@ -21,7 +21,7 @@ import { Coupon, XIAOMI_COUPONS } from './xiaomiCoupons';
 
 export type { Coupon };
 
-const AFFILIATE_URL = 'https://www.mi.com/in/';
+const AFFILIATE_URL = 'https://fktr.in/t20Bt7C';
 
 export default function XiaomiStore() {
   const [copiedCode, setCopiedCode] = useState<string | null>(null);

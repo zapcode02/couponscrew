@@ -21,7 +21,7 @@ import { Coupon, MOTOROLA_COUPONS } from './motorolaCoupons';
 
 export type { Coupon };
 
-const AFFILIATE_URL = 'https://www.motorola.in/';
+const AFFILIATE_URL = 'https://fktr.in/t20Bt7C';
 
 export default function MotorolaStore() {
   const [copiedCode, setCopiedCode] = useState<string | null>(null);

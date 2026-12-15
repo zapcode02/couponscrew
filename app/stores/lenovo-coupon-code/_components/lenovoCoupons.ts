@@ -1,278 +1,168 @@
 export interface Coupon {
-  id: string;
-  badge: string;
-  badgeType: string;
-  badgeColor: string;
-  color: string;
-  type: string;
-  title: string;
-  description: string;
-  details?: string[];
-  code: string;
-  verified: string;
-  userType: string;
-  validTill: string;
+  id: string; badge: string; badgeType: string; badgeColor: string; color: string;
+  type: string; title: string; description: string; points: string[];
+  code: string; verified: string; userType: string; validTill: string;
 }
 
 export const LENOVO_COUPONS: Coupon[] = [
   {
     id: 'coupon-1',
-    badge: '55% OFF',
-    badgeType: 'PERCENT',
+    badge: 'UP TO ₹20,000 CASHBACK',
+    badgeType: 'COUPON CODE',
     badgeColor: 'bg-[#5B4FBE]',
     color: '#5B4FBE',
-    type: 'IDEAPAD LAPTOP',
-    title: 'Lenovo Coupon Code – Save 55% on IdeaPad Slim 3 Laptop',
-    description: "Upgrade to a powerful Intel Core i7 laptop while enjoying one of Lenovo's biggest discounts.",
-    details: [
-      'Save 55% on the Lenovo IdeaPad Slim 3 for just ₹82,991.',
-      'Get an Intel Core i7 processor, 16GB RAM, and a 512GB SSD.',
-      'Enjoy 5% cashback with up to 12 months of 0% EMI.',
-      'A great choice for students, professionals, and everyday multitasking.'
+    type: 'COUPON',
+    title: 'Lenovo Coupon Code: Up to ₹20,000 Cashback',
+    description: 'Shop Lenovo laptops with the YEARENDSALE coupon code and pick up extra perks at checkout.',
+    points: [
+      'Enter coupon code YEARENDSALE to access Lenovo\'s current deals.',
+      'Earn up to ₹20,000 cashback on credit cards, with No Cost EMI available for up to 12 months.',
+      'Add a 3-Year Warranty Pack for as little as ₹999.',
+      'Qualify for an exchange bonus of up to ₹15,000 and a student discount of up to 10% on eligible orders.'
     ],
-    code: '',
+    code: 'YEARENDSALE',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Jun 2026'
+    validTill: '31 Dec 2026'
   },
   {
     id: 'coupon-2',
-    badge: '50% OFF',
-    badgeType: 'PERCENT',
+    badge: '47% OFF',
+    badgeType: 'COUPON CODE',
     badgeColor: 'bg-[#5B4FBE]',
     color: '#5B4FBE',
-    type: 'GAMING LAPTOP',
-    title: 'Lenovo Coupon Code – Save 50% on LOQ Gaming Laptop',
-    description: 'Take your gaming setup to the next level with a high-performance LOQ laptop.',
-    details: [
-      'Save 50% on the Lenovo LOQ with Intel Core i7, RTX 5050, and 1TB SSD for ₹1,66,990.',
-      'Features 16GB RAM and an NVIDIA GeForce RTX 5050 8GB graphics card.',
-      'Eligible students can save up to an extra 10% after verification.',
-      'Perfect for gamers, creators, and demanding workloads.'
+    type: 'COUPON',
+    title: 'Lenovo Coupon Code: Save 47% on ThinkPad E16',
+    description: 'The ThinkPad E16 with an Intel Core Ultra 5 processor is now nearly half off.',
+    points: [
+      'Pay ₹1,19,991 instead of ₹2,29,991.',
+      'Work on a machine with Intel Core Ultra 5, 16GB RAM, and a 512GB SSD.',
+      'Collect 5,084 My Lenovo Rewards with your order.',
+      'Apply YEARENDSALE to see if your purchase qualifies for added savings.'
     ],
-    code: '',
+    code: 'YEARENDSALE',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Jun 2026'
+    validTill: '31 Dec 2026'
   },
   {
     id: 'coupon-3',
-    badge: '50% OFF',
-    badgeType: 'PERCENT',
+    badge: '49% OFF',
+    badgeType: 'DISCOUNT CODE',
     badgeColor: 'bg-[#5B4FBE]',
     color: '#5B4FBE',
-    type: 'GAMING ACCESSORY',
-    title: 'Lenovo Discount Code – Save 50% on Legion M410 Wireless Gaming Mouse',
-    description: 'Grab a wireless RGB gaming mouse at half the regular price.',
-    details: [
-      'Save 50% on the Lenovo Legion M410 Wireless RGB Gaming Mouse for ₹3,000.',
-      'Enjoy wireless connectivity with customizable RGB lighting.',
-      'Includes student pricing for verified buyers.',
-      'A great accessory for gaming and everyday productivity.'
+    type: 'COUPON',
+    title: 'Lenovo Discount Code: Save 49% on ThinkBook 14x Ultra 7',
+    description: 'The ThinkBook 14x Copilot+ PC is priced far below its original tag.',
+    points: [
+      'Buy it for ₹1,27,491 rather than ₹2,49,991, a 49% savings.',
+      'Get Intel Core Ultra 7, 16GB RAM, and a 512GB SSD.',
+      'Comes with Windows 11 Home and Copilot+ AI features.',
+      'Earn 5,402 My Lenovo Rewards.'
     ],
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Jun 2026'
+    validTill: '31 Dec 2026'
   },
   {
     id: 'coupon-4',
-    badge: '47% OFF',
-    badgeType: 'PERCENT',
+    badge: '46% OFF',
+    badgeType: 'DISCOUNT CODE',
     badgeColor: 'bg-[#5B4FBE]',
     color: '#5B4FBE',
-    type: 'BUSINESS LAPTOP',
-    title: 'Lenovo Discount Code – Save 47% on ThinkPad E14 Laptop',
-    description: 'Own a reliable business laptop at a better price.',
-    details: [
-      'Save 47% on the Lenovo ThinkPad E14 for ₹88,991.',
-      'Features AMD Ryzen 5, 16GB RAM, and a 512GB SSD.',
-      'Includes 5% cashback and up to 12 months of 0% EMI.',
-      'Great for work, business, and remote tasks.'
+    type: 'COUPON',
+    title: 'Lenovo Discount Code: Save 46% on ThinkPad E14 Intel Core 7',
+    description: 'Boost your daily productivity with a ThinkPad E14 at a lower price.',
+    points: [
+      'Get the laptop for ₹1,49,991, down from ₹2,79,991.',
+      'Choose a configuration with an Intel Core 7 processor, 32GB RAM, and a 512GB SSD.',
+      'Pick up 6,356 My Lenovo Rewards.',
+      'Use YEARENDSALE on eligible purchases.'
     ],
-    code: '',
+    code: 'YEARENDSALE',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Jun 2026'
+    validTill: '31 Dec 2026'
   },
   {
     id: 'coupon-5',
-    badge: '44% OFF',
-    badgeType: 'PERCENT',
+    badge: '34% OFF',
+    badgeType: 'PROMO CODE',
     badgeColor: 'bg-[#5B4FBE]',
     color: '#5B4FBE',
-    type: 'GAMING DESKTOP',
-    title: 'Lenovo Promo Code – Save 44% on LOQ Tower Gaming Desktop',
-    description: 'Experience desktop gaming performance at a significantly lower price.',
-    details: [
-      'Save 44% on the Lenovo LOQ Tower for ₹1,70,990.',
-      'Includes an Intel Core Ultra 7 processor, 16GB RAM, and RTX 5050 graphics.',
-      'Comes with a 512GB SSD and verified student savings.',
-      'Built for gaming, streaming, and creative projects.'
+    type: 'COUPON',
+    title: 'Lenovo Promo Code: Save 34% on LOQ Gaming Laptop',
+    description: 'Game for less with a price cut on the Lenovo LOQ.',
+    points: [
+      'Pay ₹1,51,991 instead of ₹2,30,991.',
+      'Play on an Intel Core i5, an RTX 3050 6GB GPU, and 16GB RAM.',
+      'Storage is a 512GB SSD, and Windows 11 is included.',
+      'Receive 6,440 My Lenovo Rewards.'
     ],
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Jun 2026'
+    validTill: '31 Dec 2026'
   },
   {
     id: 'coupon-6',
-    badge: '43% OFF',
-    badgeType: 'PERCENT',
+    badge: '42% OFF',
+    badgeType: 'PROMO CODE',
     badgeColor: 'bg-[#5B4FBE]',
     color: '#5B4FBE',
-    type: 'GAMING LAPTOP',
-    title: 'Lenovo Promo Code – Save 43% on LOQ Gaming Laptop',
-    description: 'Enjoy smooth gaming and multitasking with powerful Lenovo hardware.',
-    details: [
-      'Save 43% on the Lenovo LOQ with Intel Core i5 and RTX 4050 for ₹1,40,991.',
-      'Features 16GB RAM and a spacious 1TB SSD.',
-      'Includes dedicated RTX 4050 6GB graphics.',
-      'A smart option for gamers and content creators.'
+    type: 'COUPON',
+    title: 'Lenovo Promo Code: Save 42% on ThinkBook 14x Ultra 5',
+    description: 'Lenovo is offering a sizable discount on the ThinkBook 14x.',
+    points: [
+      'Take it home for ₹1,14,991, reduced from ₹1,99,991.',
+      'Rely on Intel Core Ultra 5, 16GB RAM, and a 512GB SSD.',
+      'Enjoy Intel Arc Graphics and Windows 11 Home.',
+      'Add 4,873 My Lenovo Rewards to your account.'
     ],
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Jun 2026'
+    validTill: '31 Dec 2026'
   },
   {
     id: 'coupon-7',
-    badge: '42% OFF',
-    badgeType: 'PERCENT',
+    badge: '54% OFF',
+    badgeType: 'VOUCHER CODE',
     badgeColor: 'bg-[#5B4FBE]',
     color: '#5B4FBE',
-    type: 'LEGION LAPTOP',
-    title: 'Lenovo Voucher Code – Save 42% on Legion Pro 7 Laptop',
-    description: 'Own a flagship gaming laptop with premium hardware at a reduced price.',
-    details: [
-      'Save 42% on the Lenovo Legion Pro 7 for ₹6,25,990.',
-      'Powered by an Intel Core Ultra 9 processor with 64GB RAM.',
-      'Features a 1TB SSD and RTX 5090 24GB graphics.',
-      'Built for gaming, AI, and creative projects.'
+    type: 'COUPON',
+    title: 'Lenovo Voucher Code: Save 54% on ThinkPad E14 Ryzen 7',
+    description: 'The ThinkPad E14 with an AMD Ryzen 7 processor carries a major markdown.',
+    points: [
+      'Save 54% on this AMD Ryzen 7 laptop.',
+      'Get 16GB RAM and a 512GB SSD to go with the processor.',
+      'Windows 11 Home is included for everyday work.',
+      'Enter YEARENDSALE before you check out.'
     ],
-    code: '',
+    code: 'YEARENDSALE',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Jun 2026'
+    validTill: '31 Dec 2026'
   },
   {
     id: 'coupon-8',
-    badge: '39% OFF',
-    badgeType: 'PERCENT',
+    badge: '50% OFF',
+    badgeType: 'VOUCHER CODE',
     badgeColor: 'bg-[#5B4FBE]',
     color: '#5B4FBE',
-    type: 'LEGION LAPTOP',
-    title: 'Lenovo Voucher Code – Save 39% on Legion Pro 7 Gaming Laptop',
-    description: 'Upgrade your gaming experience with premium Legion performance.',
-    details: [
-      'Save 39% on the Lenovo Legion Pro 7 for ₹4,05,991.',
-      'Includes an Intel Core Ultra 9 processor, 32GB RAM, and a 1TB SSD.',
-      'Equipped with NVIDIA RTX 5070 Ti 12GB graphics.',
-      'Perfect for gamers and creators.'
+    type: 'COUPON',
+    title: 'Lenovo Voucher Code: Save 50% on Yoga Slim 9',
+    description: 'The Lenovo Yoga Slim 9 is available at half off its original price.',
+    points: [
+      'Pay ₹1,59,990 after the 50% discount.',
+      'Choose Intel Core Ultra 7, 16GB RAM, and a 1TB SSD.',
+      'Expect premium performance, easy portability, and AI-assisted productivity.',
+      'Apply YEARENDSALE to take advantage of Lenovo\'s latest offers.'
     ],
-    code: '',
+    code: 'YEARENDSALE',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Jun 2026'
-  },
-  {
-    id: 'coupon-9',
-    badge: '30% OFF',
-    badgeType: 'PERCENT',
-    badgeColor: 'bg-[#5B4FBE]',
-    color: '#5B4FBE',
-    type: 'TABLET',
-    title: 'Lenovo Offers – Save 30% on Idea Tab 11 5G with Pen',
-    description: 'Get a feature-packed Android tablet at an attractive price.',
-    details: [
-      'Save 30% on the Lenovo Idea Tab 11 5G with Pen for ₹29,999.',
-      'Offers 8GB RAM with 256GB storage.',
-      'Receive a flat ₹750 cashback with up to 6 months of 0% EMI.',
-      'Great for learning, streaming, and everyday tasks.'
-    ],
-    code: '',
-    verified: 'Verified',
-    userType: 'All Users',
-    validTill: '30 Jun 2026'
-  },
-  {
-    id: 'coupon-10',
-    badge: '21% OFF',
-    badgeType: 'PERCENT',
-    badgeColor: 'bg-[#5B4FBE]',
-    color: '#5B4FBE',
-    type: 'YOGA LAPTOP',
-    title: 'Lenovo Offers – Save 21% on Yoga 7 2-in-1 Copilot+ PC',
-    description: 'Enjoy the flexibility of a premium 2-in-1 laptop with AI features.',
-    details: [
-      'Save 21% on the Lenovo Yoga 7 2-in-1 for ₹1,13,221.',
-      'Features Intel Core Ultra performance with Copilot+ integration.',
-      'Available in stylish Luna Grey and Seashell colours.',
-      'Ideal for professionals, students, and creators.'
-    ],
-    code: '',
-    verified: 'Verified',
-    userType: 'All Users',
-    validTill: '30 Jun 2026'
-  },
-  {
-    id: 'coupon-11',
-    badge: '15% OFF',
-    badgeType: 'PERCENT',
-    badgeColor: 'bg-[#5B4FBE]',
-    color: '#5B4FBE',
-    type: 'LEGION LAPTOP',
-    title: 'Save 15% on Lenovo Legion Pro 5 Laptop',
-    description: "Upgrade your gaming setup with Lenovo's powerful Legion Pro series.",
-    details: [
-      'Save 15% on the Lenovo Legion Pro 5 for ₹2,43,622.',
-      'Powered by Intel Core Ultra.',
-      'Includes premium gaming performance for demanding titles.',
-      'Suitable for gaming and creative work.'
-    ],
-    code: '',
-    verified: 'Verified',
-    userType: 'All Users',
-    validTill: '30 Jun 2026'
-  },
-  {
-    id: 'coupon-12',
-    badge: '7% OFF',
-    badgeType: 'PERCENT',
-    badgeColor: 'bg-[#5B4FBE]',
-    color: '#5B4FBE',
-    type: 'GAMING LAPTOP',
-    title: 'Save 7% on Lenovo LOQ Gen 10 AMD Laptop',
-    description: "Choose the latest LOQ gaming laptop with AMD performance.",
-    details: [
-      'Save 7% on the Lenovo LOQ Gen 10 AMD for ₹1,74,240.',
-      'Built with modern hardware for gaming and multitasking.',
-      'Includes Lenovo\'s latest LOQ Gen 10 platform.',
-      'Suitable for gamers and power users.'
-    ],
-    code: '',
-    verified: 'Verified',
-    userType: 'All Users',
-    validTill: '30 Jun 2026'
-  },
-  {
-    id: 'coupon-13',
-    badge: '6% OFF',
-    badgeType: 'PERCENT',
-    badgeColor: 'bg-[#5B4FBE]',
-    color: '#5B4FBE',
-    type: 'GAMING LAPTOP',
-    title: 'Save 6% on Lenovo LOQ Gen 10 AMD Laptop',
-    description: "Get reliable gaming performance with Lenovo's latest LOQ model.",
-    details: [
-      'Save 6% on the Lenovo LOQ Gen 10 AMD for ₹1,67,879.',
-      'Delivers dependable performance for gaming and daily use.',
-      'Features the latest LOQ Gen 10 design.',
-      'A practical option for users upgrading to a gaming laptop.'
-    ],
-    code: '',
-    verified: 'Verified',
-    userType: 'All Users',
-    validTill: '30 Jun 2026'
+    validTill: '31 Dec 2026'
   }
 ];

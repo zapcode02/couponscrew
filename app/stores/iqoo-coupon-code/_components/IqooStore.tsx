@@ -21,7 +21,7 @@ import { Coupon, IQOO_COUPONS } from './iqooCoupons';
 
 export type { Coupon };
 
-const AFFILIATE_URL = 'https://www.iqoo.com/in/';
+const AFFILIATE_URL = 'https://fktr.in/t20Bt7C';
 
 export default function IqooStore() {
   const [copiedCode, setCopiedCode] = useState<string | null>(null);
