@@ -105,6 +105,11 @@ export default function RootLayout({
           dangerouslySetInnerHTML={{ __html: JSON.stringify(speculationRules) }}
         />
         <Script
+          src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4524553587951442"
+          strategy="afterInteractive"
+          crossOrigin="anonymous"
+        />
+        <Script
           src="https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js"
           strategy="afterInteractive"
         />
