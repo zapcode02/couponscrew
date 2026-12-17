@@ -73,6 +73,7 @@ export const metadata: Metadata = {
   },
   other: {
     'ahrefs-site-verification': '5edeec66e91a0699ffac5c23b646221f96e69e4587b8f99fc8c715503e18cc59',
+    'google-adsense-account': 'ca-pub-4524553587951442',
   },
 }
 
