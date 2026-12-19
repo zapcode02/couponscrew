@@ -20,6 +20,16 @@ import Footer from '../../../src/components/Footer';
 // ==========================================
 const posts = [
   {
+    slug: 'secret-santa-gift-ideas-under-budget',
+    title: 'Secret Santa Gift Ideas Under Budget in 2026',
+    category: 'Shopping Guide',
+    image: 'https://res.cloudinary.com/dqjlffxja/image/upload/v1797698586/Secret_Santa_Gifts_Under_Budget_ahphky.webp',
+    date: 'Dec 19, 2026',
+    readTime: '5 min read',
+    excerpt: 'Budget Secret Santa gift ideas for colleagues, friends and family. What to buy, what to avoid, and how to save with coupons before Christmas.',
+    tags: ['Christmas', 'Gift Ideas', 'Shopping Guide'],
+  },
+  {
     slug: 'christmas-gift-ideas-india-2026-streetwear-fitness',
     title: 'Christmas Gift Ideas India 2026: Streetwear & Fitness Gifts Under ₹1,999',
     category: 'Shopping Guide',
