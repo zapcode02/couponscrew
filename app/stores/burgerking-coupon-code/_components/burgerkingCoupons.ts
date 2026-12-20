@@ -1,0 +1,88 @@
+export interface Coupon {
+  id: string; badge: string; badgeType: string; badgeColor: string; color: string;
+  type: string; title: string; description: string; points: string[];
+  code: string; verified: string; userType: string; validTill: string;
+}
+
+export const BURGERKING_COUPONS: Coupon[] = [
+  {
+    id: 'coupon-1',
+    badge: '38% OFF',
+    badgeType: 'COUPON CODE',
+    badgeColor: 'bg-[#D62300]',
+    color: '#D62300',
+    type: 'DEAL',
+    title: 'Burger King Coupon Code – Save Up to 38% on Super Saver Meals',
+    description: 'Get up to 38% OFF on Super Saver Meals for a limited time.',
+    points: [
+      'Save up to 38% on selected Super Saver Meals.',
+      'Pick from many meal combos at lower prices.',
+      'The offer is available only for a limited period.',
+      'Check with your nearby outlet to see if it is available.',
+    ],
+    code: '',
+    verified: 'Verified',
+    userType: 'All Users',
+    validTill: '31 Dec 2026',
+  },
+  {
+    id: 'coupon-2',
+    badge: 'FREE FRIES',
+    badgeType: 'COUPON CODE',
+    badgeColor: 'bg-[#D62300]',
+    color: '#D62300',
+    type: 'DEAL',
+    title: 'Burger King Promo Code – Free Large Fries with Eligible Orders',
+    description: 'Get a free Large Fries with eligible Burger King orders.',
+    points: [
+      'Get a free Large Fries on eligible orders.',
+      'Valid on the minimum purchase set by Burger King.',
+      'The offer is available only on Wednesdays and Thursdays.',
+      'Terms and conditions apply.',
+    ],
+    code: '',
+    verified: 'Verified',
+    userType: 'All Users',
+    validTill: '31 Dec 2026',
+  },
+  {
+    id: 'coupon-3',
+    badge: 'FREE FRIES',
+    badgeType: 'COUPON CODE',
+    badgeColor: 'bg-[#D62300]',
+    color: '#D62300',
+    type: 'DEAL',
+    title: 'Burger King Discount Code – Free Peri Peri Fries',
+    description: 'Get a free serving of Peri Peri Fries with eligible orders.',
+    points: [
+      'Get free Peri Peri Fries on eligible Burger King orders.',
+      'Available on the minimum eligible purchase.',
+      'Valid every Wednesday and Thursday for a limited time.',
+      "The offer is subject to Burger King's terms and conditions.",
+    ],
+    code: '',
+    verified: 'Verified',
+    userType: 'All Users',
+    validTill: '31 Dec 2026',
+  },
+  {
+    id: 'coupon-4',
+    badge: 'SPECIAL',
+    badgeType: 'COUPON CODE',
+    badgeColor: 'bg-[#D62300]',
+    color: '#D62300',
+    type: 'DEAL',
+    title: 'Burger King Offers – Avengers Doomsday Whopper',
+    description: 'Try the limited-edition Avengers Doomsday Whopper while it is available.',
+    points: [
+      'Order the Avengers Doomsday Whopper for a limited time.',
+      'See the special Avengers Doomsday collection.',
+      'Available at participating Burger King outlets.',
+      'The offer is valid while the promotional stock lasts.',
+    ],
+    code: '',
+    verified: 'Verified',
+    userType: 'All Users',
+    validTill: '31 Dec 2026',
+  },
+];
