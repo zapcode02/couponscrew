@@ -401,6 +401,14 @@ const getFestivalHref = (id: string) => {
     case 'fathers-day': return '/festival-offers/fathers-day-offers';
     case '4th-of-july': return '/festival-offers/4th-of-july-offers';
     case 'friendship-day': return '/festival-offers/friendship-day-offers';
+    case 'labor-day': return '/festival-offers/laborday-offers';
+    case 'back-to-school': return '/festival-offers/backtoschool-offers';
+    case 'ganesh-chaturthi': return '/festival-offers/ganeshchaturthi-offers';
+    case 'ugadi': return '/festival-offers/ugadi-offers';
+    case 'pongal': return '/festival-offers/pongal-offers';
+    case 'republic-day': return '/festival-offers/republicday-sale';
+    case 'ramzan': return '/festival-offers/ramzan-offers';
+    case 'valentines-day': return '/festival-offers/valentines-day-offers';
     default: return '#';
   }
 };

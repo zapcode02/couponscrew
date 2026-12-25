@@ -912,13 +912,6 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Nick Launches Badge */}
-      <div className="flex justify-center py-4 bg-[#F8F8FF]">
-        <a href="https://nicklaunches.com/products/couponscrew/" target="_blank" rel="noopener">
-          <img src="https://nicklaunches.com/badges/featured.png" alt="CouponsCrew on Nick Launches" width="244" height="56" />
-        </a>
-      </div>
-
       <Footer />
     </div>
   );
