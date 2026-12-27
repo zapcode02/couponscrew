@@ -6,7 +6,7 @@ import {
   CheckCircle, Zap, Plus, Minus, HelpCircle, MessageCircle,
   ArrowUpRight, Clock, ChevronLeft, ChevronRight,
   Calendar, Flame, Shirt, Flag, Gift, Palette, Bookmark,
-  Sparkle,
+  Sparkle,Sparkles, TicketPercent, CalendarHeart,
 } from 'lucide-react';
 import NextImage from 'next/image';
 import Link from 'next/link';
@@ -78,12 +78,12 @@ const featuredBlogPosts = [
 ];
 
 const saleEvents = [
-  { icon: <Flame className="w-5 h-5 text-orange-500" />, title: "Flipkart Big Billion Days & Amazon Great Indian Festival", timeline: "October", description: "The two biggest platforms run their flagship sales at the same time every October. Set your alarm - the best electronics and smartphone deals sell out in the first few hours. Grab a discount code before your cart fills up.", tag: "Deepest Discounts", bgColor: "bg-orange-50/60 border-orange-100" },
-  { icon: <Shirt className="w-5 h-5 text-pink-500" />, title: "Myntra End of Reason Sale (EORS)", timeline: "June & December", description: "Twice a year, Myntra clears warehouse stock with genuine markdowns. The app-exclusive coupons stack on top. June and December. Both are worth showing up for.", tag: "Bi-Annual Fashion", bgColor: "bg-pink-50/60 border-pink-100" },
-  { icon: <Sparkle className="w-5 h-5 text-purple-500" />, title: "Nykaa Pink Friday Sale", timeline: "November", description: "Nykaa&apos;s biggest sale of the year, every November. Skincare, haircare, and makeup hit their lowest listed prices. One week. Stock moves fast.", tag: "Beauty & Wellness", bgColor: "bg-purple-50/60 border-purple-100" },
-  { icon: <Flag className="w-5 h-5 text-blue-500" />, title: "Republic Day & Independence Day Sales", timeline: "January 26 & August 15", description: "Reliable sale windows every January and August. Amazon, Flipkart, Ajio, and Tata CliQ all run platform-wide promos. Good timing for appliances and electronics.", tag: "National Events", bgColor: "bg-blue-50/60 border-blue-100" },
-  { icon: <Gift className="w-5 h-5 text-red-500" />, title: "Diwali & Peak Festive Season", timeline: "October – November", description: "The widest category coverage of the year. Home decor, ethnic wear, gifting, and more — every major platform runs concurrent promos. Stack codes early.", tag: "Mega Festival", bgColor: "bg-red-50/60 border-red-100" },
-  { icon: <Palette className="w-5 h-5 text-emerald-500" />, title: "Holi Sales", timeline: "March", description: "A growing sale window in March — spring fashion and beauty get the most action. Most people miss it because it&apos;s not as loud as the October events.", tag: "Spring Window", bgColor: "bg-emerald-50/60 border-emerald-100" },
+  { icon: <Flame className="w-5 h-5 text-orange-500" />, title: "Flipkart Big Billion Days & Amazon Great Indian Festival", timeline: "October", description: "The two biggest platforms run their flagship sales at the same time every October. Set your alarm - the best electronics and smartphone deals sell out in the first few hours. Grab a discount code before your cart fills up.", tag: "Deepest Discounts", bgColor: "bg-orange-50/60 border-orange-100", href: "/festival-offers/flipkartbigbilliondaysale-offers" },
+  { icon: <Shirt className="w-5 h-5 text-pink-500" />, title: "Myntra End of Reason Sale (EORS)", timeline: "June & December", description: "Twice a year, Myntra clears warehouse stock with genuine markdowns. The app-exclusive coupons stack on top. June and December. Both are worth showing up for.", tag: "Bi-Annual Fashion", bgColor: "bg-pink-50/60 border-pink-100", href: "/stores/myntra-coupon-code" },
+  { icon: <Sparkle className="w-5 h-5 text-purple-500" />, title: "Nykaa Pink Friday Sale", timeline: "November", description: "Nykaa&apos;s biggest sale of the year, every November. Skincare, haircare, and makeup hit their lowest listed prices. One week. Stock moves fast.", tag: "Beauty & Wellness", bgColor: "bg-purple-50/60 border-purple-100", href: "/stores/nykaa-coupon-code" },
+  { icon: <Flag className="w-5 h-5 text-blue-500" />, title: "Republic Day & Independence Day Sales", timeline: "January 26 & August 15", description: "Reliable sale windows every January and August. Amazon, Flipkart, Ajio, and Tata CliQ all run platform-wide promos. Good timing for appliances and electronics.", tag: "National Events", bgColor: "bg-blue-50/60 border-blue-100", href: "/festival-offers/republicday-sale" },
+  { icon: <Gift className="w-5 h-5 text-red-500" />, title: "Diwali & Peak Festive Season", timeline: "October – November", description: "The widest category coverage of the year. Home decor, ethnic wear, gifting, and more — every major platform runs concurrent promos. Stack codes early.", tag: "Mega Festival", bgColor: "bg-red-50/60 border-red-100", href: "/festival-offers/diwali-offers" },
+  { icon: <Palette className="w-5 h-5 text-emerald-500" />, title: "Holi Sales", timeline: "March", description: "A growing sale window in March — spring fashion and beauty get the most action. Most people miss it because it&apos;s not as loud as the October events.", tag: "Spring Window", bgColor: "bg-emerald-50/60 border-emerald-100", href: "/festival-offers/holi-offers" },
 ];
 
 const faqData = [
@@ -234,6 +234,173 @@ export default function Home() {
                   {idx < 3 && <div className="hidden lg:block h-10 w-px bg-[#E8E8F0] ml-auto" />}
                 </div>
               ))}
+            </div>
+          </div>
+        </section>
+
+        {/* ── TOP DEALS & OFFERS ── */}
+        <section className="bg-white py-10 border-b border-[#E8E8F0]">
+          <div className="max-w-7xl mx-auto px-6">
+            <div className="flex items-center justify-between mb-6">
+              <div>
+                <h2 className="text-2xl font-black text-[#1A1A2E]">Top Deals &amp; Offers</h2>
+                <p className="text-xs text-gray-500 font-medium mt-1">Handpicked top deals from India&apos;s most trusted stores</p>
+              </div>
+              <div className="flex items-center gap-2">
+                <button
+                  onClick={() => {
+                    const container = document.getElementById('top-deals-slider');
+                    if (container) container.scrollBy({ left: -380, behavior: 'smooth' });
+                  }}
+                  className="w-9 h-9 rounded-xl border border-[#E8E8F0] flex items-center justify-center text-gray-600 hover:bg-[#5B4FBE] hover:text-white hover:border-[#5B4FBE] transition-all shadow-sm"
+                  aria-label="Previous deals"
+                >
+                  <ChevronLeft size={18} />
+                </button>
+                <button
+                  onClick={() => {
+                    const container = document.getElementById('top-deals-slider');
+                    if (container) container.scrollBy({ left: 380, behavior: 'smooth' });
+                  }}
+                  className="w-9 h-9 rounded-xl border border-[#E8E8F0] flex items-center justify-center text-gray-600 hover:bg-[#5B4FBE] hover:text-white hover:border-[#5B4FBE] transition-all shadow-sm"
+                  aria-label="Next deals"
+                >
+                  <ChevronRight size={18} />
+                </button>
+              </div>
+            </div>
+
+            <div
+              id="top-deals-slider"
+              className="flex gap-4 overflow-x-auto pb-2"
+              style={{ scrollbarWidth: 'none', msOverflowStyle: 'none' }}
+            >
+              {[
+                {
+                  logo: 'https://res.cloudinary.com/dqjlffxja/image/upload/v1793116890/underrated_club_logo_r9juzr.webp',
+                  name: 'Underrated Club',
+                  discount: 'Up to 60% OFF',
+                  desc: 'Exclusive streetwear & sneaker drops at unbeatable prices',
+                  badge: 'Code: CREW10',
+                  badgeBg: '#f97316',
+                  cta: 'Get Coupon',
+                  href: '/stores/underrated-club-coupon-code',
+                },
+                {
+                  logo: 'https://res.cloudinary.com/dqjlffxja/image/upload/v1796484509/qnt-sports-logo_rfvhro.webp',
+                  name: 'QNT Sports',
+                  discount: 'Up to 55% OFF',
+                  desc: 'Premium sports nutrition & supplements at great discounts',
+                  badge: 'Code: CREW7',
+                  badgeBg: '#f97316',
+                  cta: 'Get Coupon',
+                  href: '/stores/qntsport-coupon-code',
+                },
+                {
+                  logo: 'https://res.cloudinary.com/dqjlffxja/image/upload/v1792834602/hotels-logo_ymdio2.webp',
+                  name: 'Hotels.com',
+                  discount: 'Up to 40% OFF',
+                  desc: 'Save big on hotel stays worldwide with exclusive member deals',
+                  badge: 'No Code Required',
+                  badgeBg: '#5B4FBE',
+                  cta: 'View Deal',
+                  href: '/stores/hotelcom-coupon-code',
+                },
+                {
+                  logo: 'https://res.cloudinary.com/dqjlffxja/image/upload/v1789605021/expedia-logo_oysjh1.webp',
+                  name: 'Expedia',
+                  discount: 'Up to 35% OFF',
+                  desc: 'Flights, hotels & holiday packages at lowest guaranteed prices',
+                  badge: 'No Code Required',
+                  badgeBg: '#5B4FBE',
+                  cta: 'View Deal',
+                  href: '/stores/expedia-coupon-code',
+                },
+                {
+                  logo: 'https://res.cloudinary.com/dqjlffxja/image/upload/v1786210525/amazon-logo_snb5za.jpg',
+                  name: 'Amazon',
+                  discount: 'Up to 70% OFF',
+                  desc: 'Electronics, fashion, home & more with lightning deals daily',
+                  badge: 'No Code Required',
+                  badgeBg: '#5B4FBE',
+                  cta: 'View Deal',
+                  href: '/stores/amazon-coupon-code',
+                },
+                {
+                  logo: 'https://res.cloudinary.com/dqjlffxja/image/upload/v1786929943/flipkart-logo_dyngc1.webp',
+                  name: 'Flipkart',
+                  discount: 'Up to 80% OFF',
+                  desc: 'India\'s biggest sale with deals on mobiles, appliances & more',
+                  badge: 'No Code Required',
+                  badgeBg: '#5B4FBE',
+                  cta: 'View Deal',
+                  href: '/stores/flipkart-coupon-code',
+                },
+                {
+                  logo: 'https://res.cloudinary.com/dqjlffxja/image/upload/v1786929943/myntra-logo_lbdivn.webp',
+                  name: 'Myntra',
+                  discount: 'Up to 75% OFF',
+                  desc: 'Fashion, beauty & lifestyle brands at End of Reason Sale prices',
+                  badge: 'No Code Required',
+                  badgeBg: '#5B4FBE',
+                  cta: 'View Deal',
+                  href: '/stores/myntra-coupon-code',
+                },
+              ].map((deal) => {
+                const hasCode = deal.badge.startsWith('Code:');
+                const codeValue = hasCode ? deal.badge.replace('Code: ', '') : '';
+                const [copied, setCopied] = useState(false);
+                const handleCopy = (e: React.MouseEvent) => {
+                  e.preventDefault();
+                  navigator.clipboard.writeText(codeValue).then(() => {
+                    setCopied(true);
+                    setTimeout(() => setCopied(false), 2000);
+                  });
+                };
+                return (
+                  <Link
+                    key={deal.name}
+                    href={deal.href}
+                    className="flex-shrink-0 w-72 rounded-2xl border border-[#E8E8F0] bg-white overflow-hidden hover:shadow-lg hover:border-[#5B4FBE] transition-all group"
+                  >
+                    {/* Logo area */}
+                    <div className="h-36 bg-[#F8F8FF] flex items-center justify-center p-4 border-b border-[#E8E8F0]">
+                      <img
+                        src={deal.logo}
+                        alt={deal.name}
+                        className="max-h-24 max-w-full object-contain"
+                      />
+                    </div>
+                    {/* Card body */}
+                    <div className="p-4 flex flex-col gap-2">
+                      <p className="text-xs font-black text-[#1A1A2E] uppercase tracking-wide">{deal.name}</p>
+                      <p className="text-base font-black text-[#5B4FBE]">{deal.discount}</p>
+                      <p className="text-xs text-gray-500 leading-snug">{deal.desc}</p>
+                      {hasCode ? (
+                        <div className="mt-1 flex items-center gap-2 border border-dashed border-[#5B4FBE] rounded-xl px-3 py-2">
+                          <span className="flex-1 text-sm font-black text-[#1A1A2E] tracking-widest">{codeValue}</span>
+                          <button
+                            onClick={handleCopy}
+                            className="text-xs font-bold text-[#5B4FBE] border border-[#5B4FBE] rounded-lg px-2 py-1 hover:bg-[#5B4FBE] hover:text-white transition-colors"
+                          >
+                            {copied ? 'Copied!' : 'Copy'}
+                          </button>
+                        </div>
+                      ) : (
+                        <span
+                          className="mt-1 inline-block self-start text-xs font-bold text-white px-3 py-1 rounded-full"
+                          style={{ backgroundColor: deal.badgeBg }}
+                        >
+                          {deal.badge}
+                        </span>
+                      )}
+                      <div className="mt-2 w-full text-center bg-[#FF6B35] group-hover:bg-[#e55a26] text-white text-xs font-black py-2 rounded-xl transition-colors">
+                        {deal.cta} →
+                      </div>
+                    </div>
+                  </Link>
+                );
+              })}
             </div>
           </div>
         </section>
@@ -533,6 +700,101 @@ export default function Home() {
           </div>
         </section>
 
+        {/* ── MEESHO DEALS BY CATEGORY ─────────────────────────────────── */}
+        <section className="bg-white py-10 border-b border-[#E8E8F0]">
+          <div className="max-w-7xl mx-auto px-6">
+            <div className="flex items-center justify-between mb-6">
+              <div>
+                <h2 className="text-2xl font-black text-[#1A1A2E]">Meesho Deals by Category</h2>
+                <p className="text-xs text-gray-500 font-medium mt-1">Explore top verified Meesho discounts across all categories</p>
+              </div>
+
+              {/* Navigation Buttons */}
+              <div className="flex items-center gap-2">
+                <button
+                  onClick={() => {
+                    const container = document.getElementById('meesho-categories-slider');
+                    if (container) container.scrollBy({ left: -380, behavior: 'smooth' });
+                  }}
+                  className="w-9 h-9 rounded-xl border border-[#E8E8F0] flex items-center justify-center text-gray-600 hover:bg-[#9B1D7B] hover:text-white hover:border-[#9B1D7B] transition-all shadow-sm"
+                  aria-label="Previous categories"
+                >
+                  <ChevronLeft size={18} />
+                </button>
+                <button
+                  onClick={() => {
+                    const container = document.getElementById('meesho-categories-slider');
+                    if (container) container.scrollBy({ left: 380, behavior: 'smooth' });
+                  }}
+                  className="w-9 h-9 rounded-xl border border-[#E8E8F0] flex items-center justify-center text-gray-600 hover:bg-[#9B1D7B] hover:text-white hover:border-[#9B1D7B] transition-all shadow-sm"
+                  aria-label="Next categories"
+                >
+                  <ChevronRight size={18} />
+                </button>
+              </div>
+            </div>
+
+            {/* Horizontal Scroll Slider - 3 Cards View */}
+            <div
+              id="meesho-categories-slider"
+              className="flex gap-6 overflow-x-auto scrollbar-hide scroll-smooth pb-4 pt-1 -mx-2 px-2"
+              style={{ scrollbarWidth: 'none', msOverflowStyle: 'none' }}
+            >
+              {[
+                { name: "Women's Fashion", href: "https://www.meesho.com/", img: "https://res.cloudinary.com/dqjlffxja/image/upload/v1798358705/meesho-womens-fashion_kyy90m.webp" },
+                { name: "Home & Kitchen", href: "https://www.meesho.com/", img: "https://res.cloudinary.com/dqjlffxja/image/upload/v1798358705/meesho-home-kitchen_te85am.webp" },
+                { name: "Jewellery & Accessories", href: "https://www.meesho.com/", img: "https://res.cloudinary.com/dqjlffxja/image/upload/v1798358705/meesho-jewellery-accesories_weaysi.webp" },
+                { name: "Men's Fashion", href: "https://www.meesho.com/", img: "https://res.cloudinary.com/dqjlffxja/image/upload/v1798358705/meesho-mens-fashion_tbse5f.webp" },
+                { name: "Beauty", href: "https://www.meesho.com/", img: "https://res.cloudinary.com/dqjlffxja/image/upload/v1798358705/meesho-beauty_rlczvn.webp" },
+                { name: "Kids & Baby", href: "https://www.meesho.com/", img: "https://res.cloudinary.com/dqjlffxja/image/upload/v1798358705/meesho-kids-baby_boakw2.webp" },
+              ].map((card, i) => (
+                <a
+                  key={i}
+                  href={card.href}
+                  target="_blank"
+                  rel="noopener noreferrer nofollow"
+                  className="shrink-0 w-[calc(33.333%-16px)] min-w-[340px] bg-white border border-[#E8E8F0] rounded-2xl overflow-hidden hover:shadow-lg hover:border-[#9B1D7B] transition-all group/card block flex flex-col"
+                >
+                  <div className="w-full overflow-hidden bg-gray-50 relative">
+                    <NextImage
+                      src={card.img}
+                      alt={card.name}
+                      width={600}
+                      height={332}
+                      sizes="340px"
+                      loading="lazy"
+                      className="w-full h-auto object-cover group-hover/card:scale-105 transition-transform duration-500 block"
+                      referrerPolicy="no-referrer"
+                    />
+                  </div>
+                  <div className="p-4 flex flex-col flex-grow justify-between bg-white border-t border-[#f0f0f0]">
+                    <div className="font-black text-base text-[#1A1A2E] line-clamp-1 group-hover/card:text-[#9B1D7B] transition-colors">
+                      {card.name}
+                    </div>
+                    <div className="mt-3 w-full bg-[#9B1D7B] hover:bg-[#7D1663] text-white font-extrabold text-xs py-2.5 px-4 rounded-xl flex items-center justify-center gap-1.5 transition-all shadow-sm group-hover/card:shadow-md">
+                      <span>View Deals</span>
+                      <ArrowRight size={14} />
+                    </div>
+                  </div>
+                </a>
+              ))}
+            </div>
+
+            {/* Bottom CTA */}
+            <div className="mt-8 flex justify-center">
+              <a
+                href="https://www.meesho.com/"
+                target="_blank"
+                rel="noopener noreferrer nofollow"
+                className="inline-flex items-center gap-2 bg-[#1A1A2E] hover:bg-[#2C2C40] text-white font-bold px-8 py-3 rounded-xl text-sm transition-all shadow-md hover:shadow-lg border border-[#9B1D7B]/30"
+              >
+                <span>Browse All Meesho Categories</span>
+                <ArrowRight size={16} className="text-[#9B1D7B]" />
+              </a>
+            </div>
+          </div>
+        </section>
+
         {/* ── PRODUCT CATEGORIES ────────────────────────────────────────── */}
         <section className="bg-white py-10 border-b border-[#E8E8F0]">
           <div className="max-w-7xl mx-auto px-6">
@@ -675,7 +937,7 @@ export default function Home() {
                   <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                     {["Ordering food on Zomato", "Buying electronics on Amazon", "Refreshing wardrobe on Myntra", "Booking flights on MakeMyTrip"].map((item, i) => (
                       <div key={i} className="flex items-center gap-3 bg-[#F8F8FF] p-3 rounded-xl border border-[#E8E8F0]">
-                        <CheckCircle className="w-5 h-5 text-[#22C55E] shrink-0" />
+                        <CheckCircle className="w-5 h-5 text-[#5B4FBE] shrink-0" />
                         <span className="text-sm font-bold text-[#1A1A2E]">{item}</span>
                       </div>
                     ))}
@@ -688,7 +950,7 @@ export default function Home() {
                     <h3 className="text-xl font-black mb-4 relative z-10">Zero Guesswork. Just Savings.</h3>
                     <p className="text-sm text-white/70 relative z-10 leading-relaxed mb-6">50,000 shoppers open Couponscrew before checkout. Not because we asked them to - because finding a dead code once is annoying.</p>
                     <div className="flex flex-wrap gap-6 relative z-10">
-                      <div><p className="text-2xl font-black text-[#22C55E]">10,000+</p><p className="text-[10px] font-black uppercase tracking-widest text-white/40">Verified Coupons</p></div>
+                      <div><p className="text-2xl font-black text-[#5B4FBE]">10,000+</p><p className="text-[10px] font-black uppercase tracking-widest text-white/40">Verified Coupons</p></div>
                       <div className="w-px h-10 bg-white/10" />
                       <div><p className="text-2xl font-black text-[#5B4FBE]">500+</p><p className="text-[10px] font-black uppercase tracking-widest text-white/40">Trusted Brands</p></div>
                     </div>
@@ -736,8 +998,8 @@ export default function Home() {
                 <p className="text-sm sm:text-base text-[#4A4A6A] leading-relaxed font-medium">Discounts are not random. Platforms run the deepest codes at predictable windows every year.</p>
               </div>
               <div className="bg-[#1A1A2E] text-white p-4 rounded-2xl shadow-md flex items-center gap-4 shrink-0 border border-white/10 md:max-w-xs">
-                <div className="w-10 h-10 bg-white/10 rounded-xl flex items-center justify-center text-[#22C55E] shrink-0"><Bookmark className="w-5 h-5 fill-current" /></div>
-                <div><p className="text-xs font-black uppercase tracking-wide text-[#22C55E]">Pro Saver Strategy</p><p className="text-[11px] text-white/70 mt-0.5 leading-normal">Bookmark this. The best codes disappear within hours of these windows opening.</p></div>
+                <div className="w-10 h-10 bg-white/10 rounded-xl flex items-center justify-center text-[#5B4FBE] shrink-0"><Bookmark className="w-5 h-5 fill-current" /></div>
+                <div><p className="text-xs font-black uppercase tracking-wide text-[#5B4FBE]">Pro Saver Strategy</p><p className="text-[11px] text-white/70 mt-0.5 leading-normal">Bookmark this. The best codes disappear within hours of these windows opening.</p></div>
               </div>
             </div>
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
@@ -752,19 +1014,126 @@ export default function Home() {
                     <div className="inline-flex items-center gap-1.5 text-sm font-extrabold text-[#5B4FBE] bg-[#F0EEFF] px-2.5 py-0.5 rounded-md mb-4"><Clock className="w-3.5 h-3.5" /> {event.timeline}</div>
                     <p className="text-sm text-[#4A4A6A] leading-relaxed font-medium">{event.description}</p>
                   </div>
-                  <div className="mt-6 pt-4 border-t border-dashed border-[#E8E8F0] flex items-center justify-between text-sm font-black uppercase tracking-wider text-[#1A1A2E]">
+                  <Link href={event.href} className="mt-6 pt-4 border-t border-dashed border-[#E8E8F0] flex items-center justify-between text-sm font-black uppercase tracking-wider text-[#1A1A2E] hover:text-[#5B4FBE] transition-colors">
                     <span>Track Active Status</span>
                     <div className="w-7 h-7 bg-[#F8F8FF] group-hover:bg-[#5B4FBE] group-hover:text-white rounded-full flex items-center justify-center transition-all"><ArrowRight className="w-4 h-4" /></div>
-                  </div>
+                  </Link>
                 </div>
               ))}
             </div>
             <div className="bg-white border border-[#E8E8F0] rounded-2xl p-4 flex flex-col sm:flex-row items-center justify-between gap-4">
               <div className="flex items-center gap-2"><p className="text-xs font-bold text-[#4A4A6A]">We check these dates and start building code pools in advance. Bookmark this so you&apos;re not scrambling when they open.</p></div>
-              <Link href="/stores" className="text-xs font-black text-[#5B4FBE] hover:underline uppercase tracking-wider shrink-0 flex items-center gap-1">View Upcoming Sales <ArrowRight className="w-3.5 h-3.5" /></Link>
+              <Link href="/festival-offers" className="text-xs font-black text-[#5B4FBE] hover:underline uppercase tracking-wider shrink-0 flex items-center gap-1">View Upcoming Sales <ArrowRight className="w-3.5 h-3.5" /></Link>
             </div>
           </div>
         </section>
+
+        <section className="bg-[#F6F5FB] py-16 md:py-24 relative overflow-hidden">
+  {/* Subtle Background Accents */}
+  <div className="absolute -top-24 -left-24 w-72 h-72 rounded-full bg-[#5B4FBE] opacity-5 pointer-events-none"></div>
+  <div className="absolute -bottom-24 -right-24 w-80 h-80 rounded-full bg-[#FF5722] opacity-5 pointer-events-none"></div>
+
+  <div className="max-w-7xl mx-auto px-5 sm:px-6 relative z-10">
+    <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+      {/* Left Column: Label + Heading + 3 Points + CTA */}
+      <div className="lg:col-span-7 space-y-7">
+        <div className="space-y-4">
+          <span className="inline-flex items-center gap-2 bg-[#5B4FBE]/10 border border-[#5B4FBE]/20 text-[#2D2570] text-xs font-bold tracking-wider uppercase px-4 py-1.5 rounded-full">
+            <Sparkles className="w-3.5 h-3.5 text-[#FF5722]" />
+            <span>FOR BRANDS</span>
+          </span>
+
+          <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold text-[#1A1A2E] leading-tight">
+            Partner with CouponsCrew
+          </h2>
+
+          <p className="text-[#1A1A2E]/75 text-base sm:text-lg leading-relaxed max-w-2xl">
+            Have a brand or an online store? Put your coupons and offers in front of shoppers who are looking to save before they pay.
+          </p>
+        </div>
+
+        {/* 3 Feature Points */}
+        <div className="space-y-4">
+          {[
+            {
+              icon: TicketPercent,
+              title: "List your offers",
+              description:
+                "Share your coupons and deals, and we show them on your store page with clear terms.",
+              iconStyle: "bg-[#5B4FBE]/10 text-[#5B4FBE] border-[#5B4FBE]/20",
+            },
+            {
+              icon: CalendarHeart,
+              title: "Run a sale campaign",
+              description:
+                "Plan offers around festive seasons and big sale events.",
+              iconStyle: "bg-[#FF5722]/10 text-[#FF5722] border-[#FF5722]/20",
+            },
+            {
+              icon: Gift,
+              title: "Share an exclusive code",
+              description:
+                "Give CouponsCrew shoppers a special reason to choose your brand.",
+              iconStyle: "bg-[#FFD700]/15 text-[#D97706] border-[#FFD700]/30",
+            },
+          ].map((item, idx) => {
+            const Icon = item.icon;
+            return (
+              <div
+                key={idx}
+                className="bg-white rounded-2xl p-4 sm:p-5 border border-[#2D2570]/10 shadow-xs hover:border-[#5B4FBE]/35 hover:shadow-md transition-all duration-300 flex items-start gap-4"
+              >
+                <div
+                  className={`w-11 h-11 rounded-xl border flex items-center justify-center shrink-0 mt-0.5 ${item.iconStyle}`}
+                >
+                  <Icon className="w-5 h-5" />
+                </div>
+                <div className="space-y-1">
+                  <h3 className="text-base sm:text-lg font-bold text-[#1A1A2E] leading-snug">
+                    {item.title}
+                  </h3>
+                  <p className="text-[#1A1A2E]/70 text-sm sm:text-base leading-relaxed">
+                    {item.description}
+                  </p>
+                </div>
+              </div>
+            );
+          })}
+        </div>
+
+        {/* Button + Text Link */}
+        <div className="flex flex-col sm:flex-row sm:items-center gap-4 sm:gap-6 pt-2">
+          <Link
+            href="/partner"
+            className="bg-[#FF5722] text-white px-7 py-3.5 rounded-full font-semibold hover:bg-orange-500 transition inline-flex items-center justify-center gap-2 shadow-lg shadow-orange-500/30 w-full sm:w-auto"
+          >
+            <span>Partner With Us</span>
+            <ArrowRight className="w-4 h-4 shrink-0" />
+          </Link>
+
+         
+        </div>
+      </div>
+
+      {/* Right Column: Image */}
+      <div className="lg:col-span-5">
+        <div className="relative rounded-3xl overflow-hidden bg-gradient-to-br from-[#1A1A2E] via-[#2D2570] to-[#5B4FBE] p-3 sm:p-4 shadow-2xl border border-[#2D2570]/15">
+          <div className="relative aspect-[4/3] sm:aspect-square lg:aspect-[4/5] w-full rounded-2xl overflow-hidden bg-white/10">
+            <img
+              src="/partner-with-us.webp"
+              alt="Brand team partnering with CouponsCrew to promote offers"
+              className="w-full h-full object-cover"
+            />
+            <div className="absolute inset-0 bg-gradient-to-t from-[#1A1A2E]/45 via-transparent to-transparent pointer-events-none"></div>
+          </div>
+
+          {/* Decorative corner glow */}
+          <div className="absolute -bottom-8 -right-8 w-28 h-28 rounded-full bg-[#FF5722]/30 blur-xl pointer-events-none"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
 
       </main>
 
@@ -878,7 +1247,7 @@ export default function Home() {
             <div className="absolute top-0 right-0 w-1/2 h-full bg-gradient-to-l from-[#5B4FBE]/20 to-transparent pointer-events-none" />
             <div className="flex flex-col sm:flex-row items-center justify-between gap-6 relative z-10">
               <div className="flex items-center gap-4 text-center sm:text-left">
-                <div className="w-12 h-12 bg-[#22C55E] rounded-2xl flex items-center justify-center shrink-0 shadow-lg shadow-[#22C55E]/20"><MessageCircle className="w-6 h-6 text-white" /></div>
+                <div className="w-12 h-12 bg-[#5B4FBE] rounded-2xl flex items-center justify-center shrink-0 shadow-lg shadow-[#5B4FBE]/20"><MessageCircle className="w-6 h-6 text-white" /></div>
                 <div><h3 className="text-lg font-black tracking-tight">Still have questions?</h3><p className="text-xs text-white/60 font-medium">We reply within 2 hours. Real person, no ticket queue.</p></div>
               </div>
               <Link href="/contact" className="bg-white text-[#1A1A2E] hover:bg-[#F0EEFF] px-6 py-3 rounded-xl text-xs font-black uppercase tracking-widest transition-all flex items-center gap-2 group">

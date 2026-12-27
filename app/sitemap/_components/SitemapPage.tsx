@@ -188,6 +188,7 @@ const COMPANY_LEGAL: SiteLink[] = [
   { label: 'About Us', href: '/about-us' },
   { label: 'Branding', href: '/branding' },
   { label: 'Contact', href: '/contact' },
+  { label: 'Partner With Us', href: '/partner-with-us' },
   { label: 'FAQ', href: '/faqs' },
   { label: 'Feedback', href: '/feedback' },
   { label: 'Privacy Policy', href: '/privacy-policy' },

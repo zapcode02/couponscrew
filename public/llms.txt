@@ -122,6 +122,14 @@ Couponscrew helps Indian shoppers find verified, working coupon codes, deals, an
 - [Republic Day Sale](https://www.couponscrew.com/festival-offers/republicday-sale): Verified Republic Day coupon codes and sale offers.
 - [Ramzan Offers](https://www.couponscrew.com/festival-offers/ramzan-offers): Verified Ramzan and Eid coupon codes and festive sale offers.
 - [Valentine's Day Offers](https://www.couponscrew.com/festival-offers/valentines-day-offers): Verified Valentine's Day coupon codes and sale offers.
+- [Flash Sale Offers](https://www.couponscrew.com/festival-offers/flash-sales): Live and upcoming flash sale deals and coupon codes from Amazon, Flipkart, Myntra, Meesho and Nykaa.
+- [OMG Sale Offers](https://www.couponscrew.com/festival-offers/omgsale-offers): Best Meesho OMG Sale deals and coupon codes — up to 80% off on fashion, beauty and home products.
+- [Paytm Sale Offers](https://www.couponscrew.com/festival-offers/paytm-sales): Best Paytm Mall sale deals and Paytm cashback offers on Amazon, Flipkart, Swiggy and Zomato.
+- [Holi Offers](https://www.couponscrew.com/festival-offers/holi-offers): Best Holi 2026 deals and coupon codes — Holi is on March 4, 2026.
+- [Amazon Prime Day Offers](https://www.couponscrew.com/festival-offers/amazonprimeday-offers): Best Amazon Prime Day 2026 deals, exclusive discounts and verified coupon codes.
+- [Independence Day Offers](https://www.couponscrew.com/festival-offers/independenceday-offers): Best Independence Day 2026 sale deals and coupon codes — August 15, 2026.
+- [Onam Offers](https://www.couponscrew.com/festival-offers/onam-offers): Best Onam 2026 deals and coupon codes — Thiruvonam on August 26, 2026.
+- [Raksha Bandhan Offers](https://www.couponscrew.com/festival-offers/rakshabandhan-sales): Best Raksha Bandhan 2026 gift deals and coupon codes — August 28, 2026.
 - [Product Categories](https://www.couponscrew.com/products/categories): Browse discounted products by category — Electronics, Home and Kitchen, Health and Household, Beauty and Personal Care, Sports and Outdoors, Toys and Games, Software, Video Games, Pet Supplies.
 - [Deals of the Day](https://www.couponscrew.com/deals-of-the-day): Daily-refreshed selection of the best verified coupon codes.
 - [Deals](https://www.couponscrew.com/deals): General deals listing across brands and products.
@@ -164,12 +172,14 @@ Couponscrew helps Indian shoppers find verified, working coupon codes, deals, an
 - [Man Matters Coupon Code](https://www.couponscrew.com/stores/manmatters-coupon-code): Verified Man Matters coupon codes and deals on hair fall kits, performance & wellness products.
 - [Gentlecoloring Coupon Code](https://www.couponscrew.com/stores/gentlecoloring-coupon-code): Verified Gentlecoloring coupon codes and deals at gentlecoloring.com.
 - [HOlguard Coupon Code](https://www.couponscrew.com/stores/holguard-coupon-code): Verified HOlguard coupon codes and deals at holguard.com.
+- [Meesho Coupon Code](https://www.couponscrew.com/stores/meesho-coupon-code): Verified Meesho coupon codes and deals on fashion, beauty, home and more with free delivery.
 
 ## About
 
 - [About Us](https://www.couponscrew.com/about-us): Company background, mission, and the manual coupon-verification process.
 - [Branding](https://www.couponscrew.com/branding): CouponsCrew brand identity, logo assets, color palette, typography, and usage guidelines.
 - [Contact](https://www.couponscrew.com/contact): How to reach the Couponscrew team.
+- [Partner With Us](https://www.couponscrew.com/partner-with-us): Partner with CouponsCrew to list your brand's coupons and reach millions of shoppers in India.
 - [FAQ](https://www.couponscrew.com/faqs): Answers to common questions about using coupons and the platform.
 - [Feedback](https://www.couponscrew.com/feedback): Share feedback, suggestions, or report an issue with the Couponscrew team.
 

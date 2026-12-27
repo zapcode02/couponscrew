@@ -232,15 +232,13 @@ export default function Footer() {
           {/* COL 2: Useful Links */}
           <div>
             <h3 className="text-white font-semibold text-sm tracking-wider uppercase mb-5 relative after:content-[''] after:absolute after:bottom-[-6px] after:left-0 after:w-8 after:h-[2px] after:bg-[#5B4FBE]">
-              Useful Links
+              Company
             </h3>
             <ul className="space-y-1 text-sm">
               <li><Link href="/about-us" className="text-gray-400 hover:text-white hover:pl-1 transition-all leading-8">About Us</Link></li>
               <li><Link href="/branding" className="text-gray-400 hover:text-white hover:pl-1 transition-all leading-8">Branding</Link></li>
               <li><Link href="/contact" className="text-gray-400 hover:text-white hover:pl-1 transition-all leading-8">Contact Us</Link></li>
-              <li><Link href="/privacy-policy" className="text-gray-400 hover:text-white hover:pl-1 transition-all leading-8">Privacy Policy</Link></li>
-              <li><Link href="/terms-conditions" className="text-gray-400 hover:text-white hover:pl-1 transition-all leading-8">Terms & Conditions</Link></li>
-              <li><Link href="/faqs" className="text-gray-400 hover:text-white hover:pl-1 transition-all leading-8">FAQ</Link></li>
+              <li><Link href="/partner-with-us" className="text-gray-400 hover:text-white hover:pl-1 transition-all leading-8">Partner With Us</Link></li>
               <li><Link href="/sitemap" className="text-gray-400 hover:text-white hover:pl-1 transition-all leading-8">Sitemap</Link></li>
               <li className="pt-2">
                 <Link
@@ -289,6 +287,15 @@ export default function Footer() {
         <div className="border-t border-gray-800 pt-8 mt-4 flex flex-col sm:flex-row items-center justify-center sm:justify-between gap-4 text-xs sm:text-sm text-gray-500">
           <div>
             © 2026 Couponscrew. All Rights Reserved.
+          </div>
+
+          {/* Legal links — centered */}
+          <div className="flex items-center gap-3">
+            <Link href="/privacy-policy" className="text-gray-500 hover:text-white transition-colors">Privacy Policy</Link>
+            <span className="text-gray-700">|</span>
+            <Link href="/terms-conditions" className="text-gray-500 hover:text-white transition-colors">Terms &amp; Conditions</Link>
+            <span className="text-gray-700">|</span>
+            <Link href="/faqs" className="text-gray-500 hover:text-white transition-colors">FAQs</Link>
           </div>
 
           {/* Language switcher — drives the hidden Google Translate widget */}

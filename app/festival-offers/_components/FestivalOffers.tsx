@@ -409,6 +409,14 @@ const getFestivalHref = (id: string) => {
     case 'republic-day': return '/festival-offers/republicday-sale';
     case 'ramzan': return '/festival-offers/ramzan-offers';
     case 'valentines-day': return '/festival-offers/valentines-day-offers';
+    case 'flash-sale': return '/festival-offers/flash-sales';
+    case 'omg-sale': return '/festival-offers/omgsale-offers';
+    case 'paytm-sale': return '/festival-offers/paytm-sales';
+    case 'holi': return '/festival-offers/holi-offers';
+    case 'amazon-prime-day': return '/festival-offers/amazonprimeday-offers';
+    case 'independence-day': return '/festival-offers/independenceday-offers';
+    case 'onam': return '/festival-offers/onam-offers';
+    case 'raksha-bandhan': return '/festival-offers/rakshabandhan-sales';
     default: return '#';
   }
 };
