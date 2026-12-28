@@ -206,6 +206,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${baseUrl}/blog/him-science-ranveer-singh-aman-gupta-launch-2026`, lastModified: new Date('2026-11-17'), changeFrequency: 'monthly', priority: 0.5 },
     { url: `${baseUrl}/blog/christmas-gift-ideas-india-2026-streetwear-fitness`, lastModified: new Date('2026-12-12'), changeFrequency: 'weekly', priority: 0.6 },
     { url: `${baseUrl}/blog/secret-santa-gift-ideas-under-budget`, lastModified: new Date('2026-12-19'), changeFrequency: 'weekly', priority: 0.6 },
+    { url: `${baseUrl}/blog/new-year-party-at-home-2027-food-grocery-offers`, lastModified: new Date('2026-12-28'), changeFrequency: 'weekly', priority: 0.6 },
     { url: `${baseUrl}/blog/indian-streetwear-cyber-monday-december-deals-2026`, lastModified: new Date('2026-11-28'), changeFrequency: 'weekly', priority: 0.6 },
     { url: `${baseUrl}/blog/black-friday-india-2026-best-deals`, lastModified: new Date('2026-11-24'), changeFrequency: 'weekly', priority: 0.6 },
     { url: `${baseUrl}/faqs`, lastModified: now, changeFrequency: 'weekly', priority: 0.6 },

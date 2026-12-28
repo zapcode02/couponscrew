@@ -20,6 +20,16 @@ import Footer from '../../../src/components/Footer';
 // ==========================================
 const posts = [
   {
+    slug: 'new-year-party-at-home-2027-food-grocery-offers',
+    title: 'New Year Party at Home 2027: Themes, Food & Savings',
+    category: 'Food and Grocery',
+    image: 'https://res.cloudinary.com/dqjlffxja/image/upload/v1798478299/new-year-party-at-home-2027-food-grocery-offers_opcohy.webp',
+    date: 'Dec 28, 2026',
+    readTime: '8 min read',
+    excerpt: 'Plan a New Year party at home in 2027 with theme ideas, a food checklist, grocery saving tips, US host names with IST timings and places to celebrate.',
+    tags: ['New Year', 'Food & Grocery', 'Party Ideas'],
+  },
+  {
     slug: 'secret-santa-gift-ideas-under-budget',
     title: 'Secret Santa Gift Ideas Under Budget in 2026',
     category: 'Shopping Guide',
