@@ -20,6 +20,16 @@ import Footer from '../../../src/components/Footer';
 // ==========================================
 const posts = [
   {
+    slug: 'fitness-resolution-2027-gym-budget-guide',
+    title: 'Fitness Resolution 2027: Gym Budget Guide for Beginners',
+    category: 'Exercise and Fitness',
+    image: '/blog/fitness-resolution-2027-gym-budget-guide.webp',
+    date: 'Dec 31, 2026',
+    readTime: '7 min read',
+    excerpt: 'Start the gym in 2027 without overspending. Compare gym fees in India, home workout options, a beginner week plan, gear to buy and ways to save money.',
+    tags: ['Fitness', 'Gym', 'Budget Guide'],
+  },
+  {
     slug: 'new-year-party-at-home-2027-food-grocery-offers',
     title: 'New Year Party at Home 2027: Themes, Food & Savings',
     category: 'Food and Grocery',

@@ -183,6 +183,7 @@ const BLOG_POSTS: SiteLink[] = [
   { label: 'Myntra Grand Wedding Sale 2026: Shaadi Season Ke Liye Best Deals — Up to 80% OFF', href: '/blog/myntra-grand-wedding-sale-2026' },
   { label: "Ranveer Singh & Aman Gupta Just Launched H.I.M — A Men's Skincare Brand for the Indian Man", href: '/blog/him-science-ranveer-singh-aman-gupta-launch-2026' },
   { label: 'New Year Party at Home 2027: Themes, Food & Savings', href: '/blog/new-year-party-at-home-2027-food-grocery-offers' },
+  { label: 'Fitness Resolution 2027: Gym Budget Guide for Beginners', href: '/blog/fitness-resolution-2027-gym-budget-guide' },
 ];
 
 const COMPANY_LEGAL: SiteLink[] = [
