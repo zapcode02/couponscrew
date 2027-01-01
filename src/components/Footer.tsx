@@ -239,6 +239,7 @@ export default function Footer() {
               <li><Link href="/branding" className="text-gray-400 hover:text-white hover:pl-1 transition-all leading-8">Branding</Link></li>
               <li><Link href="/contact" className="text-gray-400 hover:text-white hover:pl-1 transition-all leading-8">Contact Us</Link></li>
               <li><Link href="/partner-with-us" className="text-gray-400 hover:text-white hover:pl-1 transition-all leading-8">Partner With Us</Link></li>
+              <li><Link href="/cities" className="text-gray-400 hover:text-white hover:pl-1 transition-all leading-8">Cities Offers</Link></li>
               <li><Link href="/sitemap" className="text-gray-400 hover:text-white hover:pl-1 transition-all leading-8">Sitemap</Link></li>
               <li className="pt-2">
                 <Link
